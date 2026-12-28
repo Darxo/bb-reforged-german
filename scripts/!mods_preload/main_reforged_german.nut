@@ -32,3 +32,8 @@ local loadOrder = [
 	::includeFiles(::IO.enumerateFiles("mod_reforged_german/hooks"));
 	::includeFiles(::IO.enumerateFiles("mod_reforged_german/translations"));
 });
+
+// Hooks for functions that Reforged only creates while loading
+::ReforgedGerman.HooksMod.queue(">mod_reforged", function() {
+	::includeFiles(::IO.enumerateFiles("mod_reforged_german/after_hooks"));
+});
