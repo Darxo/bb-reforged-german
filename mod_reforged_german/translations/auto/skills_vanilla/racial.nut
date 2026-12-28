@@ -7,7 +7,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/alp_racial.nut
 	{
 		en = "Alp"
-		de = ""
+		de = "Alp"
 	}
 	{
 		// text = ::MSU.Text.colorNegative("50%") + " less melee piercing damage received"
@@ -113,7 +113,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/flesh_golem_racial.nut
 	{
 		en = "Flesh Golem"
-		de = ""
+		de = "Fleischgolem"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorizeMultWithText(this.m.InjuryThresholdMult) + " [Injury Threshold|Concept.InjuryThreshold]")
@@ -130,7 +130,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/ghost_racial.nut
 	{
 		en = "Ghost"
-		de = ""
+		de = "Geist"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("When being attacked, gain " + ::MSU.Text.colorPositive("+10") + " [Melee Defense|Concept.MeleeDefense] and [Ranged Defense|Concept.RangeDefense] for each tile between you and the attacker")
@@ -157,7 +157,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/golem_racial.nut
 	{
 		en = "Golem"
-		de = ""
+		de = "Golem"
 	}
 	{
 		// text = ::MSU.Text.colorNegative("90%") + " less fire damage received"
@@ -179,7 +179,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/lindwurm_racial.nut
 	{
 		en = "Lindwurm"
-		de = ""
+		de = "Lindwurm"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("Upon receiving a hit from an adjacent enemy that deals at least " + ::MSU.Text.colorPositive("11") + " damage to [Hitpoints|Concept.Hitpoints], apply [$ $|Skill+lindwurm_acid_effect] to them")
@@ -190,7 +190,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/schrat_racial.nut
 	{
 		en = "Schrat"
-		de = ""
+		de = "Schrat"
 	}
 	{
 		// if (this.getContainer().getActor().isArmedWithShield()) return (this.skill.getName() + " (Shielded)");
@@ -219,7 +219,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/serpent_racial.nut
 	{
 		en = "Serpent"
-		de = ""
+		de = "Schlange"
 	}
 	{
 		en = "This character is a serpent"
@@ -234,7 +234,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/skeleton_racial.nut
 	{
 		en = "Skeleton"
-		de = ""
+		de = "Skelett"
 	}
 	{
 		en = "Cannot receive [temporary injuries|Concept.InjuryTemporary]"
@@ -243,7 +243,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/spider_racial.nut
 	{
 		en = "Spider"
-		de = ""
+		de = "Spinne"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("[Resolve|Concept.Bravery] is increased by " + ::MSU.Text.colorPositive("+3") + " for every other ally on the battlefield of the same faction")
@@ -260,7 +260,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/unhold_racial.nut
 	{
 		en = "Unhold"
-		de = ""
+		de = "Unhold"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("At the start of each [turn|Concept.Turn], this character heals by " + ::MSU.Text.colorPositive("15%") + " of Maximum [Hitpoints|Concept.Hitpoints]")
@@ -302,7 +302,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/racial/vampire_racial.nut
 	{
 		en = "Vampire"
-		de = ""
+		de = "Vampir"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("Heal " + ::MSU.Text.colorPositive("100%") + " of [Hitpoint|Concept.Hitpoints] damage inflicted on enemies")

@@ -44,7 +44,7 @@ local pairs = [
 	// FILE: scripts/skills/racial/rf_goblin_racial.nut
 	{
 		en = "Goblin"
-		de = ""
+		de = "Goblin"
 	}
 	{
 		en = "This character is a goblin."
@@ -57,7 +57,7 @@ local pairs = [
 	// FILE: scripts/skills/racial/rf_goblin_wolfrider_racial.nut
 	{
 		en = "Riding a Wolf"
-		de = ""
+		de = "Reitet einen Wolf"
 	}
 	{
 		en = "This character is riding a wolf, which makes using weapons a little harder than usual."
@@ -78,7 +78,7 @@ local pairs = [
 	// FILE: scripts/skills/racial/rf_orc_racial.nut
 	{
 		en = "Orc"
-		de = ""
+		de = "Ork"
 	}
 	{
 		en = "This character is an orc."
@@ -93,7 +93,7 @@ local pairs = [
 	// FILE: scripts/skills/racial/rf_zombie_racial.nut
 	{
 		en = "Wiederganger"
-		de = ""
+		de = "Wiedergänger"
 	}
 	{
 		en = "This character is a wiederganger."

@@ -14,7 +14,7 @@ local pairs = [
 	// FILE: scripts/skills/special/rf_inspiring_presence_buff_effect.nut
 	{
 		en = "Feeling Inspired"
-		de = ""
+		de = "Inspiriert"
 	}
 	{
 		en = "This character started the turn in the presence of a highly inspiring character!"
@@ -29,7 +29,7 @@ local pairs = [
 	// FILE: scripts/skills/special/rf_naked.nut
 	{
 		en = "Naked"
-		de = ""
+		de = "Nackt"
 	}
 	{
 		en = "This character's private parts are fully exposed, making it a rather nervous situation to be in."
@@ -60,7 +60,7 @@ local pairs = [
 	// FILE: scripts/skills/special/rf_polearm_adjacency.nut
 	{
 		en = "Crowded"
-		de = ""
+		de = "Beengt"
 	}
 	{
 		en = "Long range melee weapons are harder to use in a crowded environment. When using such weapons, any melee attack with a base range of 2 or more tiles may have its hitchance reduced."

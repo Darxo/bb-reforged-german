@@ -7,7 +7,7 @@ local pairs = [
 	// FILE: scripts/skills/injury/rf_black_eye_injury.nut
 	{
 		en = "Black Eye"
-		de = ""
+		de = "Blaues Auge"
 	}
 	{
 		en = "A powerful blow to the eye socket left the area bruised, swollen, and discolored."
@@ -34,7 +34,7 @@ local pairs = [
 	// FILE: scripts/skills/injury/rf_dislocated_jaw_injury.nut
 	{
 		en = "Dislocated Jaw"
-		de = ""
+		de = "Ausgerenkter Kiefer"
 	}
 	{
 		en = "A forceful impact to the jaw caused it to become dislocated, making it painful to breathe or communicate."
@@ -55,7 +55,7 @@ local pairs = [
 	// FILE: scripts/skills/injury/rf_heat_stroke_injury.nut
 	{
 		en = "Heat Stroke"
-		de = ""
+		de = "Hitzschlag"
 	}
 	{
 		en = "Being exposed to intense heat caused this character's body temperature to soar to dangerous levels."
