@@ -110,7 +110,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/effects/fake_charmed_effect.nut
 	{
 		en = "Enthralled"
-		de = ""
+		de = "Willenlos"
 	}
 	{
 		en = "This character has been enthralled. They no longer have any control over their actions and are a puppet that has no choice but to obey his master."
@@ -256,7 +256,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/effects/nine_lives_effect.nut
 	{
 		en = "Heightened Reflexes (Nine Lives)"
-		de = ""
+		de = "Geschärfte Reflexe (Neun Leben)"
 	}
 	// FILE: mod_reforged/hooks/skills/effects/possessed_undead_effect.nut
 	{
@@ -339,7 +339,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/effects/swallowed_whole_effect.nut
 	{
 		en = "Full Belly"
-		de = ""
+		de = "Voller Bauch"
 	}
 	{
 		en = "This character has just devoured another character. The only way to free them is killing this character and slicing its belly open."

@@ -7,7 +7,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/return_favor_effect.nut
 	{
 		en = "Return Favor"
-		de = ""
+		de = "Gefallen erwidern"
 	}
 	{
 		en = "This character will return any missed melee attacks from adjacent attackers with a jolting bash."
@@ -51,7 +51,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_arrow_to_the_knee_debuff_effect.nut
 	{
 		en = "Took an Arrow to the Knee"
-		de = ""
+		de = "Pfeil im Knie"
 	}
 	{
 		en = "This character used to move around freely like you, but then he took arrow to the knee."
@@ -66,7 +66,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_banshee_potion_effect.nut
 	{
 		en = "Serene Mind"
-		de = ""
+		de = "Gelassener Geist"
 	}
 	{
 		en = "This character's humors are exceptionally stable allowing the mind to reflexively resist fear or grief while being highly attuned to positive emotions. Occasionally, they are observed tilting their head in a vacant trance captivated by a faint ringing in their skull."
@@ -89,7 +89,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_barrow_chant_debuff_effect.nut
 	{
 		en = "Affected by Barrow Chant"
-		de = ""
+		de = "Vom Grabgesang ergriffen"
 	}
 	{
 		en = "This character's ears are ringing with a chant full of dread."
@@ -114,7 +114,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_barrow_chant_effect.nut
 	{
 		en = "Barrow Chant"
-		de = ""
+		de = "Grabgesang"
 	}
 	{
 		en = "A low dreadful chant that appeases the dead but drags at the spirit of the living, choking off any surge of confidence."
@@ -139,7 +139,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_bearded_blade_effect.nut
 	{
 		en = "Bearded Blade"
-		de = ""
+		de = "Waffe einhaken"
 	}
 	{
 		en = "This character is prepared to use the axe's bearded blade to disarm an opponent."
@@ -166,7 +166,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_beckoned_effect.nut
 	{
 		en = "Beckoned"
-		de = ""
+		de = "Herbeigelockt"
 	}
 	{
 		// return ::Reforged.Mod.Tooltips.parseString("This character has been beckoned. He no longer has any control over his actions and will slowly move towards his caller. Wears off in " + ::MSU.Text.colorNegative(this.m.TurnsLeft) + " turn(s) or until he reaches his caller.\n\nThe higher a character\'s [Resolve|Concept.Bravery], the higher the chance to resist being beckoned.");
@@ -191,7 +191,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_between_the_eyes_effect.nut
 	{
 		en = "Between the Eyes"
-		de = ""
+		de = "Zwischen die Augen"
 	}
 	{
 		en = "This character is prepared to land his next attack right between the target's eyes."
@@ -222,7 +222,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_bone_platings_effect.nut
 	{
 		en = "Bone Plating"
-		de = ""
+		de = "Knochenplatten"
 	}
 	{
 		en = "Completely absorbs the next hit to the body which doesn't ignore armor"
@@ -237,7 +237,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_centurion_command_effect.nut
 	{
 		en = "Centurion Command"
-		de = ""
+		de = "Befehl des Centurios"
 	}
 	{
 		en = "This character is in the presence of a Centurion."
@@ -252,7 +252,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_cheap_trick_effect.nut
 	{
 		en = "Cheap Trick"
-		de = ""
+		de = "Billiger Trick"
 	}
 	{
 		en = "Perform a quick and deceptive move to catch opponents off-guard, allowing for a higher chance of landing a hit but at the cost of power."
@@ -277,12 +277,12 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_commanded_effect.nut
 	{
 		en = "Commanded by an ally"
-		de = ""
+		de = "Von Verbündetem befehligt"
 	}
 	// FILE: scripts/skills/effects/rf_covered_by_ally_effect.nut
 	{
 		en = "Covered by Ally"
-		de = ""
+		de = "Von Verbündetem gedeckt"
 	}
 	{
 		en = "This character has received temporary cover from a shield-wielding ally, gaining protection from attacks of opportunity."
@@ -291,7 +291,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_covering_ally_effect.nut
 	{
 		en = "Covering an Ally"
-		de = ""
+		de = "Deckt Verbündeten"
 	}
 	{
 		en = "This character is using the shield to help an ally move ignoring [Zone of Control|Concept.ZoneOfControl]. This takes up significant effort, resulting in reduced combat effectiveness."
@@ -330,7 +330,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_decanus_command_effect.nut
 	{
 		en = "Decanus Command"
-		de = ""
+		de = "Befehl des Decanus"
 	}
 	{
 		en = "This character is in the presence of a Decanus."
@@ -343,7 +343,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_deep_impact_effect.nut
 	{
 		en = "Deep Impact"
-		de = ""
+		de = "Bis ins Mark"
 	}
 	{
 		en = "This character has received a very heavy blow, significantly reducing combat effectiveness."
@@ -388,7 +388,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_dented_armor_effect.nut
 	{
 		en = "Dented Armor"
-		de = ""
+		de = "Verbeulte Rüstung"
 	}
 	{
 		en = "This character's armor has been dented severely, restricting mobility."
@@ -415,7 +415,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_dismantled_effect.nut
 	{
 		en = "Dismantled Armor"
-		de = ""
+		de = "Zerlegte Rüstung"
 	}
 	{
 		en = "This character's armor is falling apart, causing increased damage to go through armor for the remainder of the combat."
@@ -442,7 +442,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_dodge_potion_effect.nut
 	{
 		en = "Phantom Draught"
-		de = ""
+		de = "Phantomtrank"
 	}
 	{
 		en = "Thanks to a draught prepared with the essence of spirits, this character finds it easier to quickly move out of the way of incoming strikes."
@@ -467,7 +467,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_draugr_restless_effect.nut
 	{
 		en = "Restless"
-		de = ""
+		de = "Ruhelos"
 	}
 	{
 		en = "This Barrowkin has become restless, moving faster and striking with relentless fury."
@@ -492,7 +492,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_encumbrance_effect.nut
 	{
 		en = "Encumbrance"
-		de = ""
+		de = "Überlastung"
 	}
 	{
 		en = "This character's armor's weight is too much. Encumbrance has 4 levels and it increases when the total remaining Fatigue after gear is less than 50, 40, 30, 20. Only applies when the total penalty to Fatigue from head and body armor is at least -20."
@@ -519,7 +519,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_ethereal_shroud_effect.nut
 	{
 		en = "Ethereal Shroud"
-		de = ""
+		de = "Ätherische Hülle"
 	}
 	{
 		en = "A shroud of ethereal mist surrounds this character."
@@ -532,7 +532,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_faction_banner_effect.nut
 	{
 		en = "For the realm!"
-		de = ""
+		de = "Für unser Haus!"
 	}
 	{
 		en = "With their noble house's glorious battle standard nearby, this character feels compelled to push onward and spit danger in the face."
@@ -545,7 +545,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_falcon_released_effect.nut
 	{
 		en = "Falcon Released"
-		de = ""
+		de = "Falke freigelassen"
 	}
 	{
 		en = "This character has gained a heightened understanding of the battlefield thanks to a friendly falcon."
@@ -560,7 +560,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_follow_up_effect.nut
 	{
 		en = "Follow Up"
-		de = ""
+		de = "Folgeangriff"
 	}
 	{
 		en = "Every time an enemy gets hit in this character's attack range by an ally, this character perform a free attack against that enemy with reduced damage."
@@ -599,7 +599,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_from_all_sides_effect.nut
 	{
 		en = "From all Sides"
-		de = ""
+		de = "Von allen Seiten"
 	}
 	{
 		en = "This character is receiving attacks which seem to be coming from all sides - very confusing!"
@@ -626,7 +626,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_frostbound_effect.nut
 	{
 		en = "Frostbound"
-		de = ""
+		de = "Frosthauch"
 	}
 	{
 		en = "A deathly cold emanates from this character, sapping the living warmth from those who draw breath nearby."
@@ -657,7 +657,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_grave_chill_effect.nut
 	{
 		en = "Grave Chill"
-		de = ""
+		de = "Grabeskälte"
 	}
 	{
 		en = "This character feels a chill running up their spine, making it very hard to take any physical action."
@@ -702,7 +702,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_grieving_malaise_effect.nut
 	{
 		en = "Grieving Malaise"
-		de = ""
+		de = "Quälende Trauer"
 	}
 	{
 		en = "This character has been afflicted with feelings of deep-rooted agonizing grief."
@@ -727,7 +727,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_hold_steady_effect.nut
 	{
 		en = "Holding Steady"
-		de = ""
+		de = "Hält stand"
 	}
 	{
 		en = "This character is holding his ground against the enemy's onslaught."
@@ -764,7 +764,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_hooked_shield_effect.nut
 	{
 		en = "Hooked Shield"
-		de = ""
+		de = "Eingehakter Schild"
 	}
 	{
 		en = "This character's shield has been hooked and pulled away, making it difficult to use the shield properly."
@@ -805,7 +805,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_inspired_by_champion_effect.nut
 	{
 		en = "Inspired by nearby Champion"
-		de = ""
+		de = "Vom Champion inspiriert"
 	}
 	{
 		en = "This character feels braver in the presence of a glorious champion."
@@ -820,7 +820,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_legatus_command_effect.nut
 	{
 		en = "Legatus Command"
-		de = ""
+		de = "Befehl des Legatus"
 	}
 	{
 		en = "This character is in the presence of a Legatus."
@@ -847,7 +847,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_mentors_presence_effect.nut
 	{
 		en = "Mentor's Presence"
-		de = ""
+		de = "In Gegenwart des Dienstherrn"
 	}
 	{
 		en = "This character is in the presence of his mentor."
@@ -878,7 +878,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_numbness_effect.nut
 	{
 		en = "Numbness"
-		de = ""
+		de = "Taube Glieder"
 	}
 	{
 		en = "This character feels numb in the limbs."
@@ -911,7 +911,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_old_swordmaster_scenario_avatar_effect.nut
 	{
 		en = "Swordmaster's Finesse"
-		de = ""
+		de = "Finesse des Schwertmeisters"
 	}
 	{
 		en = "This character is a renowned swordmaster - literally the stuff of legends. This effect becomes stronger with each level. However, as time passes by, old age may cause some attributes to suffer."
@@ -980,7 +980,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_old_swordmaster_scenario_exhausted_effect.nut
 	{
 		en = "Exhausted"
-		de = ""
+		de = "Völlig erschöpft"
 	}
 	{
 		en = "This character is exhausted after having participated in a battle."
@@ -1030,7 +1030,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_old_swordmaster_scenario_recruit_effect.nut
 	{
 		en = "Swordmaster's Training"
-		de = ""
+		de = "Ausbildung beim Schwertmeister"
 	}
 	{
 		en = "This character is being trained by a highly accomplished swordmaster, and gains increased combat effectiveness when wielding a sword. This effect becomes stronger with each level."
@@ -1057,7 +1057,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_onslaught_effect.nut
 	{
 		en = "Onslaught"
-		de = ""
+		de = "Sturmangriff"
 	}
 	{
 		en = "This character is ready to push forward through the enemy's ranks."
@@ -1082,7 +1082,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_rattled_effect.nut
 	{
 		en = "Rattled"
-		de = ""
+		de = "Erschüttert"
 	}
 	{
 		en = "This character has been rattled to the bones making it harder to fight effectively."
@@ -1097,7 +1097,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_retribution_effect.nut
 	{
 		en = "Retribution"
-		de = ""
+		de = "Vergeltung"
 	}
 	{
 		en = "This character hits significantly harder after taking a hit from an enemy."
@@ -1122,7 +1122,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_sanguine_curse_effect.nut
 	{
 		en = "Sanguine Curse"
-		de = ""
+		de = "Blutfluch"
 	}
 	{
 		en = "This character has received a curse that drains their blood and stamina over time."
@@ -1159,7 +1159,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_sapling_harvest_effect.nut
 	{
 		en = "Sapling Harvest"
-		de = ""
+		de = "Setzlingsernte"
 	}
 	{
 		// return ::Reforged.Mod.Tooltips.parseString("Whenever this character receives " + ::MSU.Text.colorPositive((this.m.DamageThreshold * 100.0) + "%") + " or more damage to [Hitpoints|Concept.Hitpoints] from a single hit, spawn a Sapling on an adjacent tile, if possible.");
@@ -1170,7 +1170,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_sprint_effect.nut
 	{
 		en = "Sprinting"
-		de = ""
+		de = "Sprintend"
 	}
 	{
 		en = "This character is running fast."
@@ -1195,7 +1195,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_take_aim_effect.nut
 	{
 		en = "Taking Aim"
-		de = ""
+		de = "Anvisierend"
 	}
 	{
 		en = "This character is expending significant effort into taking a better aim."
@@ -1222,7 +1222,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_trip_artist_effect.nut
 	{
 		en = "Trip Artist"
-		de = ""
+		de = "Stolperkünstler"
 	}
 	{
 		en = "This character is a master of fighting while using nets in the offhand."
@@ -1267,7 +1267,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_unnerving_presence_effect.nut
 	{
 		en = "Unnerving Presence"
-		de = ""
+		de = "Unheimliche Ausstrahlung"
 	}
 	{
 		en = "This character has an aura of intense dread around him that gnaws at the sanity of those who dare come close."
@@ -1288,7 +1288,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_warmth_potion_effect.nut
 	{
 		en = "Fireblood Tonic"
-		de = ""
+		de = "Feuerblut-Tonikum"
 	}
 	{
 		en = "Energy radiates from the within this character thanks to having ingested a fiery concoction."
@@ -1307,7 +1307,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_whimpering_veil_effect.nut
 	{
 		en = "Whimpering Veil"
-		de = ""
+		de = "Wimmernder Schleier"
 	}
 	{
 		en = "Mourn with me."
@@ -1338,7 +1338,7 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_worn_down_effect.nut
 	{
 		en = "Worn Down"
-		de = ""
+		de = "Zermürbt"
 	}
 	{
 		en = "This character is feeling worn down after receiving rather tiring attacks."
