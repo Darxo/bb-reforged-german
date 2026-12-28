@@ -7,63 +7,63 @@ local pairs = [
 	// FILE: mod_reforged/config/config.nut
 	{
 		en = "Brigands"
-		de = ""
+		de = "Banditen"
 	}
 	{
 		en = "Brigand"
-		de = ""
+		de = "Bandit"
 	}
 	{
 		en = "Barbarians"
-		de = ""
+		de = "Barbaren"
 	}
 	{
 		en = "Barbarian"
-		de = ""
+		de = "Barbar"
 	}
 	{
 		en = "Nomads"
-		de = ""
+		de = "Nomaden"
 	}
 	{
 		en = "Nomad"
-		de = ""
+		de = "Nomade"
 	}
 	{
 		en = "Orcs"
-		de = ""
+		de = "Orks"
 	}
 	{
 		en = "Orc"
-		de = ""
+		de = "Ork"
 	}
 	{
 		en = "Goblins"
-		de = ""
+		de = "Goblins"
 	}
 	{
 		en = "Goblin"
-		de = ""
+		de = "Goblin"
 	}
 	{
 		en = "Ancient Dead"
-		de = ""
+		de = "Antike Tote"
 	}
 	{
 		en = "Undead"
-		de = ""
+		de = "Untote"
 	}
 	{
 		en = "Barrowkin"
-		de = ""
+		de = "Draugr"
 	}
 	{
 		en = "Beasts"
-		de = ""
+		de = "Bestien"
 	}
 	{
 		en = "Beast"
-		de = ""
+		de = "Bestie"
 	}
 	// FILE: mod_reforged/config/globals.nut
 	{
@@ -89,25 +89,25 @@ local pairs = [
 	// FILE: mod_reforged/config/perk_defs.nut
 	{
 		en = "Locked because this character has already spent a perk point"
-		de = ""
+		de = "Gesperrt, weil dieser Charakter schon einen Talentpunkt ausgegeben hat"
 	}
 	{
 		en = "Locked because this character does not have access to at least 2 weapon perk groups"
-		de = ""
+		de = "Gesperrt, weil dieser Charakter nicht mindestens 2 Waffen-Talentgruppen hat"
 	}
 	{
 		en = "Locked until this character has unlocked at least 1 weapon perk"
-		de = ""
+		de = "Gesperrt, bis dieser Charakter mindestens 1 Waffentalent erlernt hat"
 	}
 	{
 		en = "Locked because this character already has another Swordmaster perk"
-		de = ""
+		de = "Gesperrt, weil dieser Charakter schon ein anderes Schwertmeister-Talent hat"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("Locked because this character has the " + ::Reforged.NestedTooltips.getNestedPerkName(poison) + " perk")
 		mode = "pattern"
-		en = "Locked because this character has the <::Reforged.NestedTooltips.getNestedPerkName(poison)> perk"
-		de = ""
+		en = "Locked because this character has the [<perk:str>|Perk+<id:word>] perk"
+		de = "Gesperrt, weil dieser Charakter das Talent [$ $|Perk+<id>] hat"
 	}
 	// FILE: mod_reforged/config/text/text.nut
 	{
@@ -271,13 +271,13 @@ local pairs = [
 	}
 	{
 		en = "a day"
-		de = ""
+		de = "einen Tag"
 	}
 	{
 		// return daysAndHalf + " days";
 		mode = "pattern"
-		en = "<daysAndHalf> days"
-		de = ""
+		en = "<n:int> days"
+		de = "<n> Tage"
 	}
 	{
 		// return this.getNumberAsText(daysAndHalf.tointeger()) + " and a half days";
@@ -287,68 +287,68 @@ local pairs = [
 	}
 	{
 		en = "a long while"
-		de = ""
+		de = "eine ganze Weile"
 	}
 	{
 		en = "another week or so"
-		de = ""
+		de = "etwa eine Woche"
 	}
 	{
 		en = "several more days"
-		de = ""
+		de = "mehrere Tage"
 	}
 	{
 		en = "a couple more days"
-		de = ""
+		de = "ein paar Tage"
 	}
 	{
 		en = "another day or so"
-		de = ""
+		de = "etwa einen Tag"
 	}
 	{
 		en = "less than a day"
-		de = ""
+		de = "weniger als einen Tag"
 	}
 	{
 		en = "a long time ago"
-		de = ""
+		de = "vor langer Zeit"
 	}
 	{
 		en = "a week or so ago"
-		de = ""
+		de = "vor etwa einer Woche"
 	}
 	{
 		en = "several days ago"
-		de = ""
+		de = "vor mehreren Tagen"
 	}
 	{
 		en = "a couple days ago"
-		de = ""
+		de = "vor ein paar Tagen"
 	}
 	{
 		en = "yesterday"
-		de = ""
+		de = "gestern"
 	}
 	{
 		en = "today"
-		de = ""
+		de = "heute"
 	}
 	// FILE: mod_reforged/hooks/config/character.nut
 	{
 		en = "Spent"
-		de = ""
+		de = "Verbraucht"
 	}
 	{
 		en = "Slowing Down"
-		de = ""
+		de = "Wird langsamer"
 	}
 	{
 		en = "Measured"
-		de = ""
+		de = "Bedächtig"
 	}
 	{
 		en = "Primed"
-		de = ""
+		de = "Bereit"
 	}
 	// FILE: mod_reforged/hooks/config/items.nut
 	{

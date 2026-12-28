@@ -12,12 +12,12 @@ local pairs = [
 	// FILE: mod_reforged/hooks/entity/tactical/enemies/kraken.nut
 	{
 		en = "Beast of Beasts"
-		de = ""
+		de = "Bestie aller Bestien"
 	}
 	// FILE: mod_reforged/hooks/entity/tactical/humans/militia_guest.nut
 	{
 		en = "the Militiaman"
-		de = ""
+		de = "der Milizionär"
 	}
 	// FILE: mod_reforged/hooks/entity/tactical/player.nut
 	{
@@ -49,38 +49,38 @@ local pairs = [
 	// FILE: mod_reforged/hooks/entity/world/location.nut
 	{
 		en = "No garrison"
-		de = ""
+		de = "Keine Garnison"
 	}
 	{
 		en = "This location has fortifications"
-		de = ""
+		de = "Dieser Ort ist befestigt"
 	}
 	{
 		// text = garrisonScore >= 100.0 ? "Scouted" : (isCampingNearby ? "Scouting" : "Camp nearby to scout the garrison")
 		en = "Scouted"
-		de = ""
+		de = "Ausgekundschaftet"
 	}
 	{
 		// text = garrisonScore >= 100.0 ? "Scouted" : (isCampingNearby ? "Scouting" : "Camp nearby to scout the garrison")
 		en = "Scouting"
-		de = ""
+		de = "Wird ausgekundschaftet"
 	}
 	{
 		// text = garrisonScore >= 100.0 ? "Scouted" : (isCampingNearby ? "Scouting" : "Camp nearby to scout the garrison")
 		en = "Camp nearby to scout the garrison"
-		de = ""
+		de = "Lagere in der Nähe, um die Garnison auszukundschaften"
 	}
 	{
 		// text = format("Faction: %i%%", ::Math.floor(factionScore).tointeger())
 		mode = "pattern"
-		en = "Faction: <::Math.floor(factionScore).tointeger()>%%"
-		de = ""
+		en = "Faction: <n:int>%"
+		de = "Fraktion: <n>%"
 	}
 	{
 		// text = format("Garrison: %i%%", ::Math.floor(garrisonScore).tointeger())
 		mode = "pattern"
-		en = "Garrison: <::Math.floor(garrisonScore).tointeger()>%%"
-		de = ""
+		en = "Garrison: <n:int>%"
+		de = "Garnison: <n>%"
 	}
 	{
 		// Name = format("<span style=\"color:%s\">Unknown garrison</span>", ::Const.UI.Color.NegativeValue),
@@ -129,14 +129,14 @@ local pairs = [
 	// FILE: mod_reforged/hooks/entity/world/locations/legendary/black_monolith_location.nut
 	{
 		en = "Black Monolith"
-		de = ""
+		de = "Schwarzer Monolith"
 	}
 	// FILE: mod_reforged/hooks/entity/world/settlement.nut
 	{
 		// text = format("You were there %s", ::Reforged.Text.getDaysAgoAsText(::World.getTime().Days - this.getFlags().get("RF_LastVisitDay")))
 		mode = "pattern"
-		en = "You were there <::Reforged.Text.getDaysAgoAsText(::World.getTime().Days-this.getFlags().get(RF_LastVisitDay))>"
-		de = ""
+		en = "You were there <when:str>"
+		de = "Du warst <when:t> dort"
 	}
 	{
 		en = " and noticed"
@@ -160,46 +160,46 @@ local pairs = [
 	{
 		// str = format("Is likely %s by now", stackedSituations.len() == 1 || (contracts.len() == 0 && i == 0) ? "finished" : "partially resolved");
 		en = "Is likely finished by now"
-		de = ""
+		de = "Ist wahrscheinlich schon vorbei"
 	}
 	{
 		// str = format("Is likely %s by now", stackedSituations.len() == 1 || (contracts.len() == 0 && i == 0) ? "finished" : "partially resolved");
 		en = "Is likely partially resolved by now"
-		de = ""
+		de = "Ist wahrscheinlich schon teilweise gelöst"
 	}
 	{
 		// str = format("Is expected to %s " + ::Reforged.Text.getDaysRemainingText(d), stackedSituations.len() == 1 || (contracts.len() == 0 && i == 0) ? "last" : "be partially resolved in");
 		mode = "pattern"
-		en = "<format(Is expected to %s  + ::Reforged.Text.getDaysRemainingText(d), last)>"
-		de = ""
+		en = "Is expected to last <time:str>"
+		de = "Dauert voraussichtlich noch <time:t>"
 	}
 	{
 		// str = format("Is expected to %s " + ::Reforged.Text.getDaysRemainingText(d), stackedSituations.len() == 1 || (contracts.len() == 0 && i == 0) ? "last" : "be partially resolved in");
 		mode = "pattern"
-		en = "<format(Is expected to %s  + ::Reforged.Text.getDaysRemainingText(d), be partially resolved in)>"
-		de = ""
+		en = "Is expected to be partially resolved in <time:str>"
+		de = "Dauert voraussichtlich noch <time:t>, bis es teilweise gelöst ist"
 	}
 	// FILE: mod_reforged/hooks/entity/world/settlements/buildings/tavern_building.nut
 	{
 		en = "The patrons talk about this and that."
-		de = ""
+		de = "Die Gäste reden über dies und das."
 	}
 	// FILE: mod_reforged/hooks/entity/world/world_entity.nut
 	{
 		// text = ::World.Retinue.hasFollower("follower.agent") ? "Relevant contracts" : "Known relevant contracts",
 		en = "Relevant contracts"
-		de = ""
+		de = "Zugehörige Aufträge"
 	}
 	{
 		// text = ::World.Retinue.hasFollower("follower.agent") ? "Relevant contracts" : "Known relevant contracts",
 		en = "Known relevant contracts"
-		de = ""
+		de = "Bekannte zugehörige Aufträge"
 	}
 	{
 		// text = format("Cost / Strength / Combats: %i / %i / %i", cost.tointeger(), strength.tointeger(), this.getFlags().has("RF_NumCombats") ? this.getFlags().get("RF_NumCombats") : 0)
 		mode = "pattern"
-		en = "Cost / Strength / Combats: <cost.tointeger()> / <strength.tointeger()> / <this.getFlags().get(RF_NumCombats)>"
-		de = ""
+		en = "Cost / Strength / Combats: <n1:int> / <n2:int> / <n3:int>"
+		de = "Kosten / Stärke / Kämpfe: <n1> / <n2> / <n3>"
 	}
 	{
 		// text = format("Cost / Strength / Combats: %i / %i / %i", cost.tointeger(), strength.tointeger(), this.getFlags().has("RF_NumCombats") ? this.getFlags().get("RF_NumCombats") : 0)
@@ -210,8 +210,8 @@ local pairs = [
 	{
 		// text = format("Spawned on Day: %i", this.getFlags().has("RF_SpawnDay") ? this.getFlags().get("RF_SpawnDay") : 0)
 		mode = "pattern"
-		en = "Spawned on Day: <this.getFlags().get(RF_SpawnDay)>"
-		de = ""
+		en = "Spawned on Day: <n:int>"
+		de = "Erschienen an Tag: <n>"
 	}
 	{
 		// text = format("Spawned on Day: %i", this.getFlags().has("RF_SpawnDay") ? this.getFlags().get("RF_SpawnDay") : 0)
@@ -222,8 +222,8 @@ local pairs = [
 	{
 		// text = "Spawnlist: " + spawnListID
 		mode = "pattern"
-		en = "Spawnlist: <spawnListID>"
-		de = ""
+		en = "Spawnlist: <id:str>"
+		de = "Spawn-Liste: <id>"
 	}
 	// FILE: scripts/entity/tactical/enemies/rf_bandit_baron.nut
 	{
@@ -233,14 +233,14 @@ local pairs = [
 	// FILE: scripts/entity/tactical/enemies/rf_draugr.nut
 	{
 		en = "Corpse"
-		de = ""
+		de = "Leiche"
 	}
 	// FILE: scripts/entity/tactical/enemies/rf_zombie_hero.nut
 	{
 		// this.m.Name = "Headless " + ::Const.Strings.EntityName[this.m.Type];
 		mode = "pattern"
-		en = "Headless <::Const.Strings.EntityName[this.m.Type]>"
-		de = ""
+		en = "Headless <name:str>"
+		de = "Kopfloser <name:t>"
 	}
 	// FILE: scripts/entity/tactical/enemies/rf_zombie_orc.nut
 	{
@@ -252,55 +252,55 @@ local pairs = [
 	// FILE: scripts/entity/tactical/humans/rf_heralds_bodyguard.nut
 	{
 		en = "Guard's Repel"
-		de = ""
+		de = "Zurückdrängen der Wache"
 	}
 	{
 		// text = ::MSU.Text.colorNegative("This skill is only available to " + entityNamePlural + " using a " + weapon.getName())
 		mode = "pattern"
-		en = "<::MSU.Text.colorNegative(This skill is only available to  + entityNamePlural +  using a  + weapon.getName())>"
-		de = ""
+		en = "<open:tag>This skill is only available to <units:str> using a <weapon:word><close:tag>"
+		de = "<open>Nur für <units:t> mit der Waffe '<weapon>' verfügbar<close>"
 	}
 	// FILE: scripts/entity/tactical/objects/rf_barrows.nut
 	{
 		en = "Barrow"
-		de = ""
+		de = "Hügelgrab"
 	}
 	{
 		en = "Presumably the last resting place of someone who died long ago."
-		de = ""
+		de = "Vermutlich die letzte Ruhestätte von jemandem, der vor langer Zeit gestorben ist."
 	}
 	{
 		// ret.push({ id = 10, type = "text", icon = "ui/icons/special.png", text = this.isSpent() ? "Empty" : "Contains a corpse" });
 		en = "Empty"
-		de = ""
+		de = "Leer"
 	}
 	{
 		// ret.push({ id = 10, type = "text", icon = "ui/icons/special.png", text = this.isSpent() ? "Empty" : "Contains a corpse" });
 		en = "Contains a corpse"
-		de = ""
+		de = "Enthält eine Leiche"
 	}
 	// FILE: scripts/entity/tactical/objects/rf_barrows_horns.nut
 	{
 		en = "Large horns and bones"
-		de = ""
+		de = "Große Hörner und Knochen"
 	}
 	{
 		en = "The remains of large animals."
-		de = ""
+		de = "Die Überreste großer Tiere."
 	}
 	// FILE: scripts/entity/tactical/objects/rf_barrows_large.nut
 	{
 		en = "Runestone"
-		de = ""
+		de = "Runenstein"
 	}
 	{
 		en = "A large stone with runes carved into it."
-		de = ""
+		de = "Ein großer Stein, in den Runen gemeißelt sind."
 	}
 	// FILE: scripts/entity/world/locations/rf_bandit_fort_location.nut
 	{
 		en = "A stone fortress where elite bandits train, plan their raids and revel in luxury from their plundered treasures."
-		de = ""
+		de = "Eine steinerne Festung, in der die Elite der Banditen trainiert, Raubzüge plant und im Luxus ihrer geplünderten Schätze schwelgt."
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

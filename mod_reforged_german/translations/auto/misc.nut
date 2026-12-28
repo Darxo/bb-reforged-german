@@ -8,8 +8,8 @@ local pairs = [
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorizeValue(this.getRenownOnSuccess(), {AddSign = true}) + " [Renown|Concept.BusinessReputation]")
 		mode = "pattern"
-		en = "<::MSU.Text.colorizeValue(this.getRenownOnSuccess(), {AddSign=true})> [Renown|Concept.BusinessReputation]"
-		de = ""
+		en = "<v1:val_tag> [Renown|Concept.BusinessReputation]"
+		de = "<v1> [Ruhm|Concept.BusinessReputation]"
 	}
 	// FILE: mod_reforged/hooks/crafting/blueprints/acid_flask_blueprint.nut
 	{
@@ -22,12 +22,12 @@ local pairs = [
 	{
 		// id = 10, type = "hint", icon = this.getUIBanner(), text = "Relations: " + this.getPlayerRelationAsText()
 		mode = "pattern"
-		en = "Relations: <this.getPlayerRelationAsText()>"
-		de = ""
+		en = "Relations: <relation:str>"
+		de = "Beziehungen: <relation:t>"
 	}
 	{
 		en = "Known settlements:"
-		de = ""
+		de = "Bekannte Siedlungen:"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("[%s|Obj+%s]", _s.getName(), ::Reforged.Mod.Tooltips.parseObject(_s)))
@@ -38,11 +38,11 @@ local pairs = [
 	// FILE: mod_reforged/hooks/factions/faction_manager.nut
 	{
 		en = "Barrowkin"
-		de = ""
+		de = "Draugr"
 	}
 	{
 		en = "Beckoned"
-		de = ""
+		de = "Herbeigelockt"
 	}
 	// FILE: mod_reforged/hooks/retinue/followers/blacksmith_follower.nut
 	{
@@ -52,12 +52,12 @@ local pairs = [
 	// FILE: mod_reforged/hooks/retinue/followers/drill_sergeant_follower.nut
 	{
 		en = "Makes your men gain 40% more experience at level 1, with 4% less at each further level"
-		de = ""
+		de = "Deine Männer erhalten auf Level 1 40% mehr Erfahrung. Mit jedem weiteren Level sinkt dieser Bonus um 4%"
 	}
 	// FILE: mod_reforged/hooks/retinue/followers/lookout_follower.nut
 	{
 		en = "Doubles the speed of scouting hidden garrisons while camping"
-		de = ""
+		de = "Verborgene Garnisonen werden beim Lagern doppelt so schnell ausgekundschaftet"
 	}
 	// FILE: mod_reforged/mod_conflicts.nut
 	{

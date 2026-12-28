@@ -12,7 +12,7 @@ local pairs = [
 	{
 		// local characterString = ::MSU.isNull(this.getCharacter()) ? "someone" : format("[%s|Tooltip+%s]", this.getCharacter().getName(), ::Reforged.Mod.Tooltips.parseTooltip([{id = 1, type = "title", text = this.getCharacter().getName()}]));
 		en = "someone"
-		de = ""
+		de = "jemandem"
 	}
 	{
 		// local characterString = ::MSU.isNull(this.getCharacter()) ? "someone" : format("[%s|Tooltip+%s]", this.getCharacter().getName(), ::Reforged.Mod.Tooltips.parseTooltip([{id = 1, type = "title", text = this.getCharacter().getName()}]));
@@ -92,7 +92,7 @@ local pairs = [
 	}
 	{
 		en = "there"
-		de = ""
+		de = "dort"
 	}
 	{
 		// ret += ::Const.Strings.TerrainShort[originRegion.Type] + " region of " + originRegion.Name;
@@ -103,7 +103,7 @@ local pairs = [
 	{
 		// ret += ::MSU.isEqual(::World.State.getCurrentTown(), origin) ? "here" : ::Reforged.NestedTooltips.getNestedWorldEntityName(origin);
 		en = "here"
-		de = ""
+		de = "hier"
 	}
 	{
 		// ret += format(" about %s %s of ", ::Reforged.Text.getDaysAndHalf(this.RF_getDaysRequiredToTravel(this.RF_getTile(origin), this.getHome().getTile()) * ::World.getTime().SecondsPerDay), ::Const.Strings.Direction8[this.getHome().getTile().getDirection8To(this.RF_getTile(origin))]);
@@ -114,13 +114,13 @@ local pairs = [
 	{
 		// text = daysRemaining < 0 ? "Is likely no longer available" : "Will be available for " + ::Reforged.Text.getDaysRemainingText(daysRemaining)
 		en = "Is likely no longer available"
-		de = ""
+		de = "Wahrscheinlich nicht mehr verfügbar"
 	}
 	{
 		// text = daysRemaining < 0 ? "Is likely no longer available" : "Will be available for " + ::Reforged.Text.getDaysRemainingText(daysRemaining)
 		mode = "pattern"
-		en = "Will be available for <::Reforged.Text.getDaysRemainingText(daysRemaining)>"
-		de = ""
+		en = "Will be available for <time:str>"
+		de = "Voraussichtlich noch <time:t> verfügbar"
 	}
 	{
 		// id = 100, type = "rf_image", image = ::String.replace(this.getUIDifficultySmall(), "difficulty", "rf_difficulty") + "_tooltip.png", cssClass = "rf-contract-difficulty-tooltip"
@@ -131,32 +131,32 @@ local pairs = [
 	{
 		// strs.push(advance + " crowns in advance");
 		mode = "pattern"
-		en = "<advance> crowns in advance"
-		de = ""
+		en = "<n1:int> crowns in advance"
+		de = "<n1> Kronen im Voraus"
 	}
 	{
 		// strs.push(completion + " crowns on completion");
 		mode = "pattern"
-		en = "<completion> crowns on completion"
-		de = ""
+		en = "<n1:int> crowns on completion"
+		de = "<n1> Kronen bei Abschluss"
 	}
 	{
 		// strs.push(perCount + " crowns per head");
 		mode = "pattern"
-		en = "<perCount> crowns per head"
-		de = ""
+		en = "<n1:int> crowns per head"
+		de = "<n1> Kronen pro Kopf"
 	}
 	{
 		// local str = format("%s %s", this.isNegotiated() ? "You negotiated this contract for" : "Offering", strs[0]);
 		mode = "pattern"
-		en = "You negotiated this contract for <strs[0]>"
-		de = ""
+		en = "You negotiated this contract for <pay:str>"
+		de = "Ausgehandelte Bezahlung: <pay:t>"
 	}
 	{
 		// local str = format("%s %s", this.isNegotiated() ? "You negotiated this contract for" : "Offering", strs[0]);
 		mode = "pattern"
-		en = "Offering <strs[0]>"
-		de = ""
+		en = "Offering <pay:str>"
+		de = "Bezahlung: <pay:t>"
 	}
 	{
 		en = " and "
@@ -209,8 +209,8 @@ local pairs = [
 		//  ::MSU.isEqual(::World.State.getCurrentTown(), this.getHome()) ? "here" : ::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())
 		// )
 		mode = "pattern"
-		en = "Against <::Reforged.NestedTooltips.getNestedFactionName(::World.FactionManager.getFaction(this.m.Flags.get(EnemyNobleHouse)))> about <::Reforged.Text.getDaysAndHalf(this.RF_getDaysRequiredToTravel(this.RF_getTile(this.getHome()), this.m.WarcampTile)*::World.getTime().SecondsPerDay)> <::Const.Strings.Direction8[this.getHome().getTile().getDirection8To(this.m.WarcampTile)]> of here"
-		de = ""
+		en = "Against [<house:str>|Faction+<id:int>] about <time:str> <dir:word> of <town:str>"
+		de = "Gegen [<house>|Faction+<id>], etwa <time:t> <dir:t> von <town:t?>"
 	}
 	{
 		// format("Against %s about %s %s of %s",
@@ -259,8 +259,8 @@ local pairs = [
 	{
 		// return ::Reforged.Mod.Tooltips.parseString(format("Against %s", ::Reforged.NestedTooltips.getNestedFactionName(::World.FactionManager.getFaction(this.m.Flags.get("FeudingHouseID")))));
 		mode = "pattern"
-		en = "Against <::Reforged.NestedTooltips.getNestedFactionName(::World.FactionManager.getFaction(this.m.Flags.get(FeudingHouseID)))>"
-		de = ""
+		en = "Against [<house:str>|Faction+<id:int>]"
+		de = "Gegen [<house>|Faction+<id>]"
 	}
 	// FILE: mod_reforged/hooks/contracts/contracts/raid_caravan_contract.nut
 	{
@@ -275,8 +275,8 @@ local pairs = [
 		//  ::Const.Strings.Direction8[interceptStart.getTile().getDirection8To(interceptDest.getTile())]
 		// )
 		mode = "pattern"
-		en = "Of <::Reforged.NestedTooltips.getNestedFactionName(::World.FactionManager.getFaction(this.m.Flags.get(EnemyNobleHouse)))> that is going from <::Reforged.NestedTooltips.getNestedWorldEntityName(interceptStart)> about <::Reforged.Text.getDaysAndHalf(this.RF_getDaysRequiredToTravel(this.getHome().getTile(), interceptStart.getTile())*::World.getTime().SecondsPerDay)> <::Const.Strings.Direction8[this.getHome().getTile().getDirection8To(interceptStart.getTile())]> of here to <::Reforged.NestedTooltips.getNestedWorldEntityName(interceptDest)> about <::Reforged.Text.getDaysAndHalf(this.RF_getDaysRequiredToTravel(interceptStart.getTile(), interceptDest.getTile())*::World.getTime().SecondsPerDay)> <::Const.Strings.Direction8[interceptStart.getTile().getDirection8To(interceptDest.getTile())]> from there"
-		de = ""
+		en = "Of [<house:str>|Faction+<id:int>] that is going from [<start:str>|WorldEntity+<id1:int>] about <time1:str> <dir1:word> of <town:str> to [<goal:str>|WorldEntity+<id2:int>] about <time2:str> <dir2:word> from there"
+		de = "Gehört zu [<house>|Faction+<id>]. Unterwegs von [<start>|WorldEntity+<id1>], etwa <time1:t> <dir1:t> von <town:t?>, nach [<goal>|WorldEntity+<id2>], etwa <time2:t> <dir2:t> von dort"
 	}
 	{
 		// format("Of %s that is going from %s about %s %s of %s to %s about %s %s from there",
@@ -303,8 +303,8 @@ local pairs = [
 		//  ::MSU.isEqual(::World.State.getCurrentTown(), this.getHome()) ? "here" : ::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())
 		// )
 		mode = "pattern"
-		en = "<::Reforged.NestedTooltips.getNestedWorldEntityName(this.m.Destination)> near <::Reforged.NestedTooltips.getNestedWorldEntityName(this.m.Settlement)> about <::Reforged.Text.getDaysAndHalf(this.RF_getDaysRequiredToTravel(this.getHome().getTile(), this.m.Settlement.getTile())*::World.getTime().SecondsPerDay)> <::Const.Strings.Direction8[this.getHome().getTile().getDirection8To(this.m.Destination.getTile())]> of here"
-		de = ""
+		en = "[<name:str>|WorldEntity+<id1:int>] near [<place:str>|WorldEntity+<id2:int>] about <time:str> <dir:word> of <town:str>"
+		de = "[<name>|WorldEntity+<id1>] bei [<place>|WorldEntity+<id2>], etwa <time:t> <dir:t> von <town:t?>"
 	}
 	{
 		// format("%s near %s about %s %s of %s",
@@ -326,8 +326,8 @@ local pairs = [
 		//  ::MSU.isEqual(::World.State.getCurrentTown(), this.getHome()) ? "nearby" : "near " + ::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())
 		// )
 		mode = "pattern"
-		en = "Ruined [<this.m.Location.getRealName()>|WorldEntity+<this.m.Location.getID()>] nearby"
-		de = ""
+		en = "Ruined [<name:str>|WorldEntity+<id:int>] nearby"
+		de = "Hier in der Nähe, zerstört: [<name:t?>|WorldEntity+<id>]"
 	}
 	{
 		// format("Ruined [%s|WorldEntity+%i] %s",
@@ -336,28 +336,28 @@ local pairs = [
 		//  ::MSU.isEqual(::World.State.getCurrentTown(), this.getHome()) ? "nearby" : "near " + ::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())
 		// )
 		mode = "pattern"
-		en = "Ruined [<this.m.Location.getRealName()>|WorldEntity+<this.m.Location.getID()>] near <::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())>"
-		de = ""
+		en = "Ruined [<name:str>|WorldEntity+<id:int>] near <town:str>"
+		de = "In der Nähe von <town>, zerstört: [<name:t?>|WorldEntity+<id>]"
 	}
 	// FILE: mod_reforged/hooks/contracts/contracts/return_item_contract.nut
 	{
 		en = "Return Stolen Item"
-		de = ""
+		de = "Diebesgut zurückholen"
 	}
 	{
 		en = "We're paid %reward_completion% to return it, and that's what we'll do."
-		de = ""
+		de = "Wir bekommen %reward_completion% dafür, es zurückzubringen, also tun wir das auch."
 	}
 	{
 		// return ::Reforged.Mod.Tooltips.parseString(format("Follow the thieves\' tracks around %s", ::MSU.isEqual(::World.State.getCurrentTown(), this.getHome()) ? "here" : ::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())));
 		en = "Follow the thieves' tracks around here"
-		de = ""
+		de = "Folge den Spuren der Diebe hier in der Umgebung"
 	}
 	{
 		// return ::Reforged.Mod.Tooltips.parseString(format("Follow the thieves\' tracks around %s", ::MSU.isEqual(::World.State.getCurrentTown(), this.getHome()) ? "here" : ::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())));
 		mode = "pattern"
-		en = "Follow the thieves' tracks around <::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())>"
-		de = ""
+		en = "Follow the thieves' tracks around <town:str>"
+		de = "Folge den Spuren der Diebe in der Umgebung von <town>"
 	}
 	// FILE: mod_reforged/hooks/contracts/contracts/siege_fortification_contract.nut
 	{
@@ -369,8 +369,8 @@ local pairs = [
 		//  ::MSU.isEqual(::World.State.getCurrentTown(), this.getHome()) ? "here" : ::Reforged.NestedTooltips.getNestedWorldEntityName(this.getHome())
 		// )
 		mode = "pattern"
-		en = "Against <::Reforged.NestedTooltips.getNestedFactionName(::World.FactionManager.getFaction(this.m.Flags.get(RivalHouseID)))> at <::Reforged.NestedTooltips.getNestedWorldEntityName(this.getOrigin())> about <::Reforged.Text.getDaysAndHalf(this.RF_getDaysRequiredToTravel(this.getHome().getTile(), this.getOrigin().getTile())*::World.getTime().SecondsPerDay)> <::Const.Strings.Direction8[this.getHome().getTile().getDirection8To(this.getOrigin().getTile())]> of here"
-		de = ""
+		en = "Against [<house:str>|Faction+<id:int>] at [<place:str>|WorldEntity+<id2:int>] about <time:str> <dir:word> of <town:str>"
+		de = "Gegen [<house>|Faction+<id>] bei [<place>|WorldEntity+<id2>], etwa <time:t> <dir:t> von <town:t?>"
 	}
 	{
 		// format("Against %s at %s about %s %s of %s",
