@@ -22,6 +22,7 @@ local loadOrder = [
 	">mod_msu",
 	">mod_nested_tooltips",
 	">mod_rosetta",
+	">mod_upd",
 	">mod_vanilla_german",
 	"<mod_reforged",	// Reforged builds some of its texts while loading, so our hooks and translations must be active before that
 ];
