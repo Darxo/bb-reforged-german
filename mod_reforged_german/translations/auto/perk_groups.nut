@@ -43,222 +43,222 @@ local pairs = [
 	// FILE: scripts/mods/mod_reforged/perk_group_collections/pgc_rf_armor.nut
 	{
 		en = "Armor"
-		de = ""
+		de = "Rüstung"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_group_collections/pgc_rf_exclusive_1.nut
 	{
 		en = "Exclusive"
-		de = ""
+		de = "Exklusiv"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_group_collections/pgc_rf_fighting_style.nut
 	{
 		en = "Fighting Style"
-		de = ""
+		de = "Kampfstil"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_group_collections/pgc_rf_shared_1.nut
 	{
 		en = "Shared"
-		de = ""
+		de = "Gemeinsam"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_group_collections/pgc_rf_weapon.nut
 	{
 		en = "Weapon"
-		de = ""
+		de = "Waffe"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_agile.nut
 	{
 		en = "Agile"
-		de = ""
+		de = "Gewandt"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_axe.nut
 	{
 		en = "Axe"
-		de = ""
+		de = "Axt"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_bow.nut
 	{
 		en = "Bow"
-		de = ""
+		de = "Bogen"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_cleaver.nut
 	{
 		en = "Cleaver"
-		de = ""
+		de = "Hackmesser"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_crossbow.nut
 	{
 		en = "Crossbow"
-		de = ""
+		de = "Armbrust"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_dagger.nut
 	{
 		en = "Dagger"
-		de = ""
+		de = "Dolch"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_fast.nut
 	{
 		en = "Fast"
-		de = ""
+		de = "Flink"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_flail.nut
 	{
 		en = "Flail"
-		de = ""
+		de = "Flegel"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_hammer.nut
 	{
 		en = "Hammer"
-		de = ""
+		de = "Hammer"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_heavy_armor.nut
 	{
 		en = "Heavy Armor"
-		de = ""
+		de = "Schwere Rüstung"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_knave.nut
 	{
 		en = "Knave"
-		de = ""
+		de = "Gauner"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_laborer.nut
 	{
 		en = "Laborer"
-		de = ""
+		de = "Arbeiter"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_light_armor.nut
 	{
 		en = "Light Armor"
-		de = ""
+		de = "Leichte Rüstung"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_mace.nut
 	{
 		en = "Mace"
-		de = ""
+		de = "Kolben"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_medium_armor.nut
 	{
 		en = "Medium Armor"
-		de = ""
+		de = "Mittlere Rüstung"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_militia.nut
 	{
 		en = "Militia"
-		de = ""
+		de = "Milizionär"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_noble.nut
 	{
 		en = "Noble"
-		de = ""
+		de = "Adliger"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_pauper.nut
 	{
 		en = "Pauper"
-		de = ""
+		de = "Niemand"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_polearm.nut
 	{
 		en = "Polearm"
-		de = ""
+		de = "Stangenwaffe"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_power.nut
 	{
 		en = "Powerful Strikes"
-		de = ""
+		de = "Wuchtige Schläge"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_raider.nut
 	{
 		en = "Raider"
-		de = ""
+		de = "Plünderer"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_ranged.nut
 	{
 		en = "Ranged Combat"
-		de = ""
+		de = "Fernkampf"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_shield.nut
 	{
 		en = "Shield"
-		de = ""
+		de = "Schild"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_soldier.nut
 	{
 		en = "Soldier"
-		de = ""
+		de = "Soldat"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_spear.nut
 	{
 		en = "Spear"
-		de = ""
+		de = "Speer"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_swift.nut
 	{
 		en = "Swift Strikes"
-		de = ""
+		de = "Schnelle Schläge"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_sword.nut
 	{
 		en = "Sword"
-		de = ""
+		de = "Schwert"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_swordmaster.nut
 	{
 		en = "Swordmaster"
-		de = ""
+		de = "Schwertmeister"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_tactician.nut
 	{
 		en = "Tactician"
-		de = ""
+		de = "Taktiker"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_throwing.nut
 	{
 		en = "Throwing"
-		de = ""
+		de = "Wurfwaffe"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_tough.nut
 	{
 		en = "Tough"
-		de = ""
+		de = "Zäh"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_trained.nut
 	{
 		en = "Trained"
-		de = ""
+		de = "Ausgebildet"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_trapper.nut
 	{
 		en = "Trapper"
-		de = ""
+		de = "Fallensteller"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_unstoppable.nut
 	{
 		en = "Unstoppable"
-		de = ""
+		de = "Unaufhaltsam"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_vicious.nut
 	{
 		en = "Vicious"
-		de = ""
+		de = "Brutal"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_vigorous.nut
 	{
 		en = "Vigorous"
-		de = ""
+		de = "Kraftvoll"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/pg_rf_wildling.nut
 	{
 		en = "Wildling"
-		de = ""
+		de = "Wildling"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/special/pg_special_rf_back_to_basics.nut
 	{
 		en = "Special Perks"
-		de = ""
+		de = "Besondere Talente"
 	}
 	// FILE: scripts/mods/mod_reforged/perk_groups/special/pg_special_rf_leadership.nut
 	{
 		en = "Leadership"
-		de = ""
+		de = "Anführer"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

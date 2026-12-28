@@ -743,7 +743,7 @@ local pairs = [
 	// FILE: scripts/skills/perks/perk_rf_strength_in_numbers.nut
 	{
 		en = "Strength in Numbers"
-		de = ""
+		de = "Gemeinsam stark"
 	}
 	{
 		en = "This character's martial prowess increases when fighting adjacent to allies."
@@ -1064,7 +1064,7 @@ local pairs = [
 	}
 	{
 		en = "Crossbow"
-		de = ""
+		de = "Armbrust"
 	}
 	// FILE: scripts/skills/perks/perk_rf_whirling_death.nut
 	{

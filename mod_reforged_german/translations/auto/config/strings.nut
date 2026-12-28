@@ -7,219 +7,219 @@ local pairs = [
 	// FILE: mod_reforged/hooks/config/strings.nut
 	{
 		en = "Angler"
-		de = ""
+		de = "Angler"
 	}
 	{
 		en = "Battle Fervor"
-		de = ""
+		de = "Kampfeifer"
 	}
 	{
 		en = "Back to Basics"
-		de = ""
+		de = "Zurück zu den Grundlagen"
 	}
 	{
 		en = "Calculated Strikes"
-		de = ""
+		de = "Kalkulierte Treffer"
 	}
 	{
 		en = "Cheap Trick"
-		de = ""
+		de = "Billiger Trick"
 	}
 	{
 		en = "Command"
-		de = ""
+		de = "Befehlen"
 	}
 	{
 		en = "Skirmisher"
-		de = ""
+		de = "Plänkler"
 	}
 	{
 		en = "Bear Down"
-		de = ""
+		de = "Bedrängen"
 	}
 	{
 		en = "Bestial Vigor"
-		de = ""
+		de = "Bestialische Kraft"
 	}
 	{
 		en = "Between the Eyes"
-		de = ""
+		de = "Zwischen die Augen"
 	}
 	{
 		en = "Between the Ribs"
-		de = ""
+		de = "Zwischen die Rippen"
 	}
 	{
 		en = "Blitzkrieg"
-		de = ""
+		de = "Blitzkrieg"
 	}
 	{
 		en = "Bloodlust"
-		de = ""
+		de = "Blutlust"
 	}
 	{
 		en = "Death Dealer"
-		de = ""
+		de = "Todbringer"
 	}
 	{
 		en = "Bolster"
-		de = ""
+		de = "Bestärken"
 	}
 	{
 		en = "Bone Breaker"
-		de = ""
+		de = "Knochen brechen"
 	}
 	{
 		en = "Bully"
-		de = ""
+		de = "Drangsalieren"
 	}
 	{
 		en = "Bulwark"
-		de = ""
+		de = "Bollwerk"
 	}
 	{
 		en = "Finesse"
-		de = ""
+		de = "Finesse"
 	}
 	{
 		en = "Centurion"
-		de = ""
+		de = "Centurio"
 	}
 	{
 		en = "Combo"
-		de = ""
+		de = "Kombination"
 	}
 	{
 		en = "Concussive Strikes"
-		de = ""
+		de = "Betäubende Treffer"
 	}
 	{
 		en = "Decanus"
-		de = ""
+		de = "Decanus"
 	}
 	{
 		en = "Decisive"
-		de = ""
+		de = "Zielstrebig"
 	}
 	{
 		en = "Deep Cuts"
-		de = ""
+		de = "Tiefe Schnitte"
 	}
 	{
 		en = "Deep Impact"
-		de = ""
+		de = "Bis ins Mark"
 	}
 	{
 		en = "Dent Armor"
-		de = ""
+		de = "Rüstung verbeulen"
 	}
 	{
 		en = "Discovered Talent"
-		de = ""
+		de = "Entdeckte Begabung"
 	}
 	{
 		en = "Dismantle"
-		de = ""
+		de = "Zerlegen"
 	}
 	{
 		en = "Dismemberment"
-		de = ""
+		de = "Zerstückeln"
 	}
 	{
 		en = "Double Strike"
-		de = ""
+		de = "Doppelschlag"
 	}
 	{
 		en = "Dynamic Duo"
-		de = ""
+		de = "Dynamisches Duo"
 	}
 	{
 		en = "En Garde"
-		de = ""
+		de = "En Garde"
 	}
 	{
 		en = "Entrenched"
-		de = ""
+		de = "Verschanzt"
 	}
 	{
 		en = "Exploit Opening"
-		de = ""
+		de = "Blöße ausnutzen"
 	}
 	{
 		en = "Exude Confidence"
-		de = ""
+		de = "Zuversicht ausstrahlen"
 	}
 	{
 		en = "Failed Potential"
-		de = ""
+		de = "Unerfülltes Potenzial"
 	}
 	{
 		en = "Family Pride"
-		de = ""
+		de = "Familienstolz"
 	}
 	{
 		en = "Fencer"
-		de = ""
+		de = "Fechter"
 	}
 	{
 		en = "Feral Rage"
-		de = ""
+		de = "Animalische Wut"
 	}
 	{
 		en = "Flail Spinner"
-		de = ""
+		de = "Flegelschwinger"
 	}
 	{
 		en = "Flaming Arrows"
-		de = ""
+		de = "Brandpfeile"
 	}
 	{
 		en = "Follow Up"
-		de = ""
+		de = "Folgeangriff"
 	}
 	{
 		en = "Formidable Approach"
-		de = ""
+		de = "Respektabstand"
 	}
 	{
 		en = "Fresh and Furious"
-		de = ""
+		de = "Energiegeladen"
 	}
 	{
 		en = "From all Sides"
-		de = ""
+		de = "Von allen Seiten"
 	}
 	{
 		en = "Fruits of Labor"
-		de = ""
+		de = "Früchte der Arbeit"
 	}
 	{
 		en = "Ghostlike"
-		de = ""
+		de = "Geisterhaft"
 	}
 	{
 		en = "Hale and Hearty"
-		de = ""
+		de = "Kerngesund"
 	}
 	{
 		en = "Trickster's Purses"
-		de = ""
+		de = "Trickreiche Taschen"
 	}
 	{
 		en = "Hip Shooter"
-		de = ""
+		de = "Aus der Hüfte"
 	}
 	{
 		en = "Hold Steady"
-		de = ""
+		de = "Standhalten"
 	}
 	{
 		en = "Hybridization"
-		de = ""
+		de = "Hybridkämpfer"
 	}
 	{
 		en = "Supporter"
-		de = ""
+		de = "Unterstützer"
 	}
 	{
 		en = "Inspiring Presence"
@@ -227,251 +227,251 @@ local pairs = [
 	}
 	{
 		en = "Iron Sights"
-		de = ""
+		de = "Kimme und Korn"
 	}
 	{
 		en = "Kingfisher"
-		de = ""
+		de = "Königsfischer"
 	}
 	{
 		en = "King of all Weapons"
-		de = ""
+		de = "König aller Waffen"
 	}
 	{
 		en = "Legatus"
-		de = ""
+		de = "Legatus"
 	}
 	{
 		en = "Leverage"
-		de = ""
+		de = "Hebelwirkung"
 	}
 	{
 		en = "Line Breaker"
-		de = ""
+		de = "Linienbrecher"
 	}
 	{
 		en = "Poise"
-		de = ""
+		de = "Beweglich"
 	}
 	{
 		en = "Long Reach"
-		de = ""
+		de = "Langer Arm"
 	}
 	{
 		en = "Man of Steel"
-		de = ""
+		de = "Mann aus Stahl"
 	}
 	{
 		en = "Marksmanship"
-		de = ""
+		de = "Schießkunst"
 	}
 	{
 		en = "Mauler"
-		de = ""
+		de = "Schlächter"
 	}
 	{
 		en = "Menacing"
-		de = ""
+		de = "Einschüchternd"
 	}
 	{
 		en = "Mentor"
-		de = ""
+		de = "Dienstherr"
 	}
 	{
 		en = "Nailed It"
-		de = ""
+		de = "Volltreffer"
 	}
 	{
 		en = "Offhand Training"
-		de = ""
+		de = "Nebenhand-Training"
 	}
 	{
 		en = "Opportunist"
-		de = ""
+		de = "Opportunist"
 	}
 	{
 		en = "Passing Step"
-		de = ""
+		de = "Passierschritt"
 	}
 	{
 		en = "Pattern Recognition"
-		de = ""
+		de = "Mustererkennung"
 	}
 	{
 		en = "Phalanx"
-		de = ""
+		de = "Phalanx"
 	}
 	{
 		en = "Professional"
-		de = ""
+		de = "Professionell"
 	}
 	{
 		en = "Promised Potential"
-		de = ""
+		de = "Schlummerndes Potenzial"
 	}
 	{
 		en = "Onslaught"
-		de = ""
+		de = "Sturmangriff"
 	}
 	{
 		en = "Rattle"
-		de = ""
+		de = "Erschüttern"
 	}
 	{
 		en = "Realized Potential"
-		de = ""
+		de = "Entfaltetes Potenzial"
 	}
 	{
 		en = "Rebuke"
-		de = ""
+		de = "Lektion erteilen"
 	}
 	{
 		en = "Rising Star"
-		de = ""
+		de = "Aufgehender Stern"
 	}
 	{
 		en = "Sanguinary"
-		de = ""
+		de = "Blutrünstig"
 	}
 	{
 		en = "Savage Strength"
-		de = ""
+		de = "Rohe Gewalt"
 	}
 	{
 		en = "Second Wind"
-		de = ""
+		de = "Zweiter Wind"
 	}
 	{
 		en = "Shield Sergeant"
-		de = ""
+		de = "Schild-Hauptmann"
 	}
 	{
 		en = "Small Target"
-		de = ""
+		de = "Kleines Ziel"
 	}
 	{
 		en = "Soul Link"
-		de = ""
+		de = "Seelenbund"
 	}
 	{
 		en = "Steady Brace"
-		de = ""
+		de = "Im Anschlag"
 	}
 	{
 		en = "Strength in Numbers"
-		de = ""
+		de = "Gemeinsam stark"
 	}
 	{
 		en = "Survival Instinct"
-		de = ""
+		de = "Überlebenswille"
 	}
 	{
 		en = "Sweeping Strikes"
-		de = ""
+		de = "Weit ausholen"
 	}
 	{
 		en = "Swift Stabs"
-		de = ""
+		de = "Flinke Stiche"
 	}
 	{
 		en = "Blade Dancer"
-		de = ""
+		de = "Klingentänzer"
 	}
 	{
 		en = "Grappler"
-		de = ""
+		de = "Ringer"
 	}
 	{
 		en = "Juggernaut"
-		de = ""
+		de = "Urgewalt"
 	}
 	{
 		en = "Metzger"
-		de = ""
+		de = "Metzger"
 	}
 	{
 		en = "Precise"
-		de = ""
+		de = "Präzise"
 	}
 	{
 		en = "Reaper"
-		de = ""
+		de = "Schnitter"
 	}
 	{
 		en = "Versatile Swordsman"
-		de = ""
+		de = "Vielseitiger Schwertkämpfer"
 	}
 	{
 		en = "Target Practice"
-		de = ""
+		de = "Zielübungen"
 	}
 	{
 		en = "Tempo"
-		de = ""
+		de = "Tempo"
 	}
 	{
 		en = "Terrifying Visage"
-		de = ""
+		de = "Schreckliches Antlitz"
 	}
 	{
 		en = "The Rush of Battle"
-		de = ""
+		de = "Kampfrausch"
 	}
 	{
 		en = "Through the Gaps"
-		de = ""
+		de = "Durch die Lücken"
 	}
 	{
 		en = "Through the Ranks"
-		de = ""
+		de = "Durch die Reihen"
 	}
 	{
 		en = "Trick Shooter"
-		de = ""
+		de = "Kunstschütze"
 	}
 	{
 		en = "Trip Artist"
-		de = ""
+		de = "Stolperkünstler"
 	}
 	{
 		en = "Unstoppable"
-		de = ""
+		de = "Unaufhaltsam"
 	}
 	{
 		en = "Vanquisher"
-		de = ""
+		de = "Bezwinger"
 	}
 	{
 		en = "Retribution"
-		de = ""
+		de = "Vergeltung"
 	}
 	{
 		en = "Vengeful Spite"
-		de = ""
+		de = "Rachsucht"
 	}
 	{
 		en = "Vigilant"
-		de = ""
+		de = "Wachsam"
 	}
 	{
 		en = "Vigorous Assault"
-		de = ""
+		de = "Schwungvoller Angriff"
 	}
 	{
 		en = "Weapon Master"
-		de = ""
+		de = "Waffen-Meister"
 	}
 	{
 		en = "Wear Them Down"
-		de = ""
+		de = "Zermürben"
 	}
 	{
 		en = "Wears it Well"
-		de = ""
+		de = "Packesel"
 	}
 	{
 		en = "Whirling Death"
-		de = ""
+		de = "Wirbelnder Tod"
 	}
 	{
 		en = "Specialize in heavy armor!"
@@ -765,7 +765,7 @@ local pairs = [
 	}
 	{
 		en = "Axe"
-		de = ""
+		de = "Axt"
 	}
 	{
 		// "Skills build up " + ::MSU.Text.colorPositive("25%") + " less [Fatigue|Concept.Fatigue].",
@@ -797,7 +797,7 @@ local pairs = [
 	}
 	{
 		en = "Bow"
-		de = ""
+		de = "Bogen"
 	}
 	{
 		// "[Vision|Concept.SightDistance] and maximum shooting range with bows is increased by " + ::MSU.Text.colorPositive("+1") + "."
@@ -815,7 +815,7 @@ local pairs = [
 	}
 	{
 		en = "Cleaver"
-		de = ""
+		de = "Hackmesser"
 	}
 	{
 		en = "Gain the [$ $|Perk+perk_rf_bloodlust] perk."
@@ -869,7 +869,7 @@ local pairs = [
 	}
 	{
 		en = "Dagger"
-		de = ""
+		de = "Dolch"
 	}
 	{
 		en = "Attacks from daggers against targets who act after you in the current [round|Concept.Round] ignore all of the target's [reach advantage|Concept.ReachAdvantage]."
@@ -885,7 +885,7 @@ local pairs = [
 	}
 	{
 		en = "Flail"
-		de = ""
+		de = "Flegel"
 	}
 	{
 		en = "[$ $|Skill+lash_skill] and [$ $|Skill+hail_skill] ignore the defense bonus granted by shields but not by [$ $|Skill+shieldwall_effect]."
@@ -917,7 +917,7 @@ local pairs = [
 	}
 	{
 		en = "Hammer"
-		de = ""
+		de = "Hammer"
 	}
 	{
 		// "[$ $|Skill+crush_armor] and [$ $|Skill+demolish_armor_skill] inflict " + ::MSU.Text.colorPositive("33%") + " more damage against armor and apply the [$ $|Skill+rf_dented_armor_effect] effect.",
@@ -945,7 +945,7 @@ local pairs = [
 	}
 	{
 		en = "Mace"
-		de = ""
+		de = "Kolben"
 	}
 	{
 		en = "Gain the [$ $|Perk+perk_rf_bear_down] perk."
@@ -967,7 +967,7 @@ local pairs = [
 	}
 	{
 		en = "Polearm"
-		de = ""
+		de = "Stangenwaffe"
 	}
 	{
 		en = "Gain the [$ $|Perk+perk_rf_bolster] perk."
@@ -995,7 +995,7 @@ local pairs = [
 	}
 	{
 		en = "Spear"
-		de = ""
+		de = "Speer"
 	}
 	{
 		en = "[$ $|Skill+spearwall] is no longer disabled once an opponent manages to overcome it. Instead, [$ $|Skill+spearwall] can still be used and continues to give free attacks on any further opponent attempting to enter the [Zone of Control|Concept.ZoneOfControl]"
@@ -1017,7 +1017,7 @@ local pairs = [
 	}
 	{
 		en = "Sword"
-		de = ""
+		de = "Schwert"
 	}
 	{
 		en = "[$ $|Skill+riposte] no longer has a penalty to hitchance."
@@ -1203,7 +1203,7 @@ local pairs = [
 	}
 	{
 		en = "Shield"
-		de = ""
+		de = "Schild"
 	}
 	{
 		// "The shield defense bonus is increased by " + ::MSU.Text.colorPositive("25%") + ". This also applies to the additional defense bonus of the [$ $|Skill+shieldwall] skill.",
