@@ -31,7 +31,7 @@ local pairs = [
 	}
 	{
 		en = "Effects"
-		de = ""
+		de = "Effekte"
 	}
 	{
 		// local extraData = "entityId:" + _actor.getID();
@@ -41,15 +41,15 @@ local pairs = [
 	}
 	{
 		en = "Traits"
-		de = ""
+		de = "Eigenschaften"
 	}
 	{
 		en = "Perks"
-		de = ""
+		de = "Talente"
 	}
 	{
 		en = "Equipped Items"
-		de = ""
+		de = "Ausgerüstete Gegenstände"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("[%s|Item+%s,itemId:%s,itemOwner:entity,entityId:%i]", mainhandItem.getName(), mainhandItem.ClassName, mainhandItem.getInstanceID(), actorID))
@@ -71,7 +71,7 @@ local pairs = [
 	}
 	{
 		en = "Items in bag"
-		de = ""
+		de = "Gegenstände in der Tasche"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("[%s|Item+%s,itemId:%s,itemOwner:entity,entityId:%i]", bagItem.getName(), bagItem.ClassName, bagItem.getInstanceID(), actorID))
@@ -81,7 +81,7 @@ local pairs = [
 	}
 	{
 		en = "Items on ground"
-		de = ""
+		de = "Gegenstände auf dem Boden"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("[%s|Item+%s,itemId:%s,itemOwner:ground,entityId:%i]", groundItem.getName(), groundItem.ClassName, groundItem.getInstanceID(), _actor.getID()))
@@ -91,7 +91,7 @@ local pairs = [
 	}
 	{
 		en = "Actives"
-		de = ""
+		de = "Aktive Fähigkeiten"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("%s (%s, %s)", ::Reforged.NestedTooltips.getNestedSkillName(skill, extraData), ::MSU.Text.colorNegative(skill.getActionPointCost()), ::MSU.Text.colorPositive(skill.getFatigueCost())))
@@ -207,7 +207,7 @@ local pairs = [
 	}
 	{
 		en = "an attack"
-		de = ""
+		de = "einem Angriff"
 	}
 	{
 		// return ::Reforged.NestedTooltips.getNestedSkillName(_skillRef.get(), "entityId:" + _owner.getID());
@@ -218,8 +218,8 @@ local pairs = [
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("%s to hit with %s", ::MSU.Text.colorPositive(entry.ToHit + "%"), skillLink(entry.ToHitSkill, subject)))
 		mode = "pattern"
-		en = "<::MSU.Text.colorPositive(entry.ToHit + %)> to hit with <skillLink(entry.ToHitSkill, subject)>"
-		de = ""
+		en = "<v1:val_tag> to hit with <skill:str>"
+		de = "<v1> Trefferchance mit <skill:t?>"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("%s to be hit by %s%s", ::MSU.Text.colorNegative(entry.ToBeHit + "%"), skillLink(entry.ToBeHitSkill, enemy), this.getNextTurnSuffix(enemy)))
@@ -230,14 +230,14 @@ local pairs = [
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("[Attacks on movement|Concept.ZoneOfControl] when %s leaves his tile: %s to hit with %s", subjectName, ::MSU.Text.colorNegative(entry.LeaveAttack.Hitchance + "%"), skillLink(entry.LeaveAttack.Skill, enemy)))
 		mode = "pattern"
-		en = "[Attacks on movement|Concept.ZoneOfControl] when <subjectName> leaves his tile: <::MSU.Text.colorNegative(entry.LeaveAttack.Hitchance + %)> to hit with <skillLink(entry.LeaveAttack.Skill, enemy)>"
-		de = ""
+		en = "[Attacks on movement|Concept.ZoneOfControl] when <name:str> leaves his tile: <v1:val_tag> to hit with <skill:str>"
+		de = "[Gelegenheits-Angriffe|Concept.ZoneOfControl], wenn <name> sein Feld verlässt: <v1> Trefferchance mit <skill:t?>"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("Attacks on arrival at the previewed tile: %s to hit with %s", ::MSU.Text.colorNegative(entry.ArriveAttack.Hitchance + "%"), skillLink(entry.ArriveAttack.Skill, enemy)))
 		mode = "pattern"
-		en = "Attacks on arrival at the previewed tile: <::MSU.Text.colorNegative(entry.ArriveAttack.Hitchance + %)> to hit with <skillLink(entry.ArriveAttack.Skill, enemy)>"
-		de = ""
+		en = "Attacks on arrival at the previewed tile: <v1:val_tag> to hit with <skill:str>"
+		de = "Angriffe bei der Ankunft auf dem gewählten Feld: <v1> Trefferchance mit <skill:t?>"
 	}
 	{
 		// return _enemy.isTurnDone() ? " (next turn)" : "";
@@ -247,30 +247,30 @@ local pairs = [
 	// FILE: mod_reforged/hooks/states/tactical_state.nut
 	{
 		en = "Paused"
-		de = ""
+		de = "Pause"
 	}
 	{
 		// data.Subheader = "(Press " + ::Reforged.Mod.Keybinds.getKeybind("Tactical_PauseAI").getKeyCombinationsCapitalized() + " to unpause)";
 		mode = "pattern"
-		en = "(Press <::Reforged.Mod.Keybinds.getKeybind(Tactical_PauseAI).getKeyCombinationsCapitalized()> to unpause)"
-		de = ""
+		en = "(Press <key:str> to unpause)"
+		de = "(Zum Fortsetzen <key> drücken)"
 	}
 	// FILE: mod_reforged/hooks/states/world_state.nut
 	{
 		en = "Cancel"
-		de = ""
+		de = "Abbrechen"
 	}
 	{
 		// local text = numOther + " other enemy type" + (numOther == 1 ? "" : "s");
 		mode = "pattern"
-		en = "<numOther> other enemy type"
-		de = ""
+		en = "<n:int> other enemy type"
+		de = "<n> weiterer Gegnertyp"
 	}
 	{
 		// local text = numOther + " other enemy type" + (numOther == 1 ? "" : "s");
 		mode = "pattern"
-		en = "<numOther> other enemy types"
-		de = ""
+		en = "<n:int> other enemy types"
+		de = "<n> weitere Gegnertypen"
 	}
 	{
 		// lastRow.Name += " and " + text;
@@ -281,48 +281,48 @@ local pairs = [
 	// FILE: mod_reforged/hooks/ui/screens/tactical/modules/turn_sequence_bar/turn_sequence_bar.nut
 	{
 		en = "Wait Round"
-		de = ""
+		de = "Runde abwarten"
 	}
 	{
 		en = "Have all your characters use 'Wait' on this round?"
-		de = ""
+		de = "Sollen alle deine Charaktere in dieser Runde 'Warten' einsetzen?"
 	}
 	// FILE: mod_reforged/hooks/ui/screens/tooltip/tooltip_events.nut
 	{
 		en = "Experience"
-		de = ""
+		de = "Erfahrung"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("Characters gain experience in battle and if a character has accumulated sufficient experience, he\'ll [level up|Concept.Level].\n\nExperience is gained upon an enemy\'s death, no matter what caused the death, as long as your company dealt some damage to that enemy, and is proportional to the fraction of the total damage dealt to that enemy by your company. Of this experience, " + (::Const.XP.XPForKillerPct * 100) + "% is shared proportionally between the brothers who did damage. The other " + (100 - ::Const.XP.XPForKillerPct * 100) + "% is shared equally among all members of the company.")
 		mode = "pattern"
-		en = "Characters gain experience in battle and if a character has accumulated sufficient experience, he'll [level up|Concept.Level].\n\nExperience is gained upon an enemy's death, no matter what caused the death, as long as your company dealt some damage to that enemy, and is proportional to the fraction of the total damage dealt to that enemy by your company. Of this experience, <::Const.XP.XPForKillerPct*100>% is shared proportionally between the brothers who did damage. The other <100-::Const.XP.XPForKillerPct*100>% is shared equally among all members of the company."
-		de = ""
+		en = "Characters gain experience in battle and if a character has accumulated sufficient experience, he'll [level up|Concept.Level].\n\nExperience is gained upon an enemy's death, no matter what caused the death, as long as your company dealt some damage to that enemy, and is proportional to the fraction of the total damage dealt to that enemy by your company. Of this experience, <n1:int>% is shared proportionally between the brothers who did damage. The other <n2:int>% is shared equally among all members of the company."
+		de = "Charaktere sammeln in der Schlacht Erfahrung. Wer genug davon hat, [steigt ein Level auf|Concept.Level].\n\nErfahrung gibt es für jeden toten Gegner, egal woran er gestorben ist, solange deine Kompanie ihm Schaden zugefügt hat. Je größer der Anteil deiner Kompanie am gesamten Schaden, desto mehr Erfahrung gibt es. <n1>% davon werden unter den Brüdern aufgeteilt, die Schaden verursacht haben, je nach ihrem Anteil. Die übrigen <n2>% gehen zu gleichen Teilen an alle Mitglieder der Kompanie."
 	}
 	{
 		// local veteranPerksText = ::Reforged.Config.VeteranPerksLevelStep == 0 ? "no longer gain perk points" : format("gain perk points every %s", ::Reforged.Config.VeteranPerksLevelStep == 1 ? "level" : ::Reforged.Config.VeteranPerksLevelStep + " levels");
 		en = "no longer gain perk points"
-		de = ""
+		de = "erhalten keine Talentpunkte mehr"
 	}
 	{
 		// local veteranPerksText = ::Reforged.Config.VeteranPerksLevelStep == 0 ? "no longer gain perk points" : format("gain perk points every %s", ::Reforged.Config.VeteranPerksLevelStep == 1 ? "level" : ::Reforged.Config.VeteranPerksLevelStep + " levels");
 		en = "gain perk points every level"
-		de = ""
+		de = "erhalten auf jedem Level einen Talentpunkt"
 	}
 	{
 		// local veteranPerksText = ::Reforged.Config.VeteranPerksLevelStep == 0 ? "no longer gain perk points" : format("gain perk points every %s", ::Reforged.Config.VeteranPerksLevelStep == 1 ? "level" : ::Reforged.Config.VeteranPerksLevelStep + " levels");
 		mode = "pattern"
-		en = "gain perk points every <::Reforged.Config.VeteranPerksLevelStep> levels"
-		de = ""
+		en = "gain perk points every <n:int> levels"
+		de = "erhalten alle <n> Level einen Talentpunkt"
 	}
 	{
 		en = "Level"
-		de = ""
+		de = "Level"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("A character\'s level measures [experience|Concept.Experience] in battle. Characters rise in levels as they gain experience and are able to increase their [attributes|Concept.CharacterAttribute] and gain [perks|Concept.Perk] that make them better at the mercenary profession.\n\nBeyond the " + ::Const.XP.MaxLevelWithPerkpoints + "th level, characters are veterans and " + veteranPerksText + ". They can still improve their attributes but the attribute gain per level is small.")
 		mode = "pattern"
-		en = "A character's level measures [experience|Concept.Experience] in battle. Characters rise in levels as they gain experience and are able to increase their [attributes|Concept.CharacterAttribute] and gain [perks|Concept.Perk] that make them better at the mercenary profession.\n\nBeyond the <::Const.XP.MaxLevelWithPerkpoints>th level, characters are veterans and <veteranPerksText>. They can still improve their attributes but the attribute gain per level is small."
-		de = ""
+		en = "A character's level measures [experience|Concept.Experience] in battle. Characters rise in levels as they gain experience and are able to increase their [attributes|Concept.CharacterAttribute] and gain [perks|Concept.Perk] that make them better at the mercenary profession.\n\nBeyond the <n:int>th level, characters are veterans and <perks:str>. They can still improve their attributes but the attribute gain per level is small."
+		de = "Das Level zeigt, wie viel [Kampferfahrung|Concept.Experience] ein Charakter hat. Mit wachsender Erfahrung steigen Charaktere auf, steigern ihre [Attribute|Concept.CharacterAttribute] und erhalten [Talente|Concept.Perk], die sie zu besseren Söldnern machen.\n\nAb dem <n>. Level gelten Charaktere als Veteranen und <perks:t>. Sie können ihre Attribute weiter steigern, aber nur noch um kleine Werte pro Level."
 	}
 	{
 		en = "See also: Morale."
@@ -330,19 +330,19 @@ local pairs = [
 	}
 	{
 		en = "See also: [Morale|Concept.Morale]."
-		de = ""
+		de = "Siehe auch: [Moral|Concept.Morale]."
 	}
 	{
 		// entry.text += ::Reforged.Mod.Tooltips.parseString("\n\nEach point of [current|Concept.CurrentAttribute] defense above " + ::Const.Tactical.Settings.AttributeDefenseSoftCap + " counts as half a point.");
 		mode = "pattern"
-		en = "\n\nEach point of [current|Concept.CurrentAttribute] defense above <::Const.Tactical.Settings.AttributeDefenseSoftCap> counts as half a point."
-		de = ""
+		en = "\n\nEach point of [current|Concept.CurrentAttribute] defense above <n:int> counts as half a point."
+		de = "\n\nJeder Punkt der [aktuellen|Concept.CurrentAttribute] Abwehr über <n> zählt nur halb."
 	}
 	{
 		// text = "Press " + keys + " to toggle comparison with equipped item"
 		mode = "pattern"
-		en = "Press <keys> to toggle comparison with equipped item"
-		de = ""
+		en = "Press <keys:str> to toggle comparison with equipped item"
+		de = "<keys> drücken, um den Vergleich mit dem ausgerüsteten Gegenstand ein- oder auszublenden"
 	}
 	{
 		// local subjectExtraData = "entityId:" + _entity.getID();
@@ -365,48 +365,48 @@ local pairs = [
 	{
 		// text = format("Chances %s and %s:", ::MSU.Text.colorPositive("to hit"), ::MSU.Text.colorNegative("to be hit"))
 		mode = "pattern"
-		en = "Chances <::MSU.Text.colorPositive(to hit)> and <::MSU.Text.colorNegative(to be hit)>:"
-		de = ""
+		en = "Chances <open1:tag>to hit<close1:tag> and <open2:tag>to be hit<close2:tag>:"
+		de = "Chancen, <open1>zu treffen<close1> und <open2>getroffen zu werden<close2>:"
 	}
 	{
 		// text = "Opponents with a hit chance of " + ::MSU.Text.colorNegative(collapseThreshold + "%") + " or less"
 		mode = "pattern"
-		en = "Opponents with a hit chance of <::MSU.Text.colorNegative(collapseThreshold + %)> or less"
-		de = ""
+		en = "Opponents with a hit chance of <v1:val_tag> or less"
+		de = "Gegner mit höchstens <v1> Trefferchance"
 	}
 	{
 		// text = ::MSU.Text.colorNegative(_attack.Hitchance + "%") + " chance to hit with " + ::Reforged.Mod.Tooltips.parseString(::Reforged.NestedTooltips.getNestedSkillName(_attack.Skill.get(), "entityId:" + _actor.getID()))
 		mode = "pattern"
-		en = "<::MSU.Text.colorNegative(_attack.Hitchance + %)> chance to hit with <::Reforged.Mod.Tooltips.parseString(::Reforged.NestedTooltips.getNestedSkillName(_attack.Skill.get(), entityId: + _actor.getID()))>"
-		de = ""
+		en = "<v1:val_tag> chance to hit with <skill:str>"
+		de = "<v1> Trefferchance mit <skill>"
 	}
 	{
 		en = "Will be [attacked on movement|Concept.ZoneOfControl] by:"
-		de = ""
+		de = "Wird [beim Verlassen des Felds angegriffen|Concept.ZoneOfControl] von:"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("Evading these attacks builds " + ::MSU.Text.colorizeValue(_snapshot.ZOCFatigue, {InvertColor = true}) + " [Fatigue|Concept.Fatigue]")
 		mode = "pattern"
-		en = "Evading these attacks builds <::MSU.Text.colorizeValue(_snapshot.ZOCFatigue, {InvertColor=true})> [Fatigue|Concept.Fatigue]"
-		de = ""
+		en = "Evading these attacks builds <v1:val_tag> [Fatigue|Concept.Fatigue]"
+		de = "Diesen Angriffen auszuweichen, verursacht <v1> [Erschöpfung|Concept.Fatigue]"
 	}
 	{
 		// text = ::MSU.Text.colorNegative("Will be attacked on arrival by:"),
 		mode = "pattern"
-		en = "<::MSU.Text.colorNegative(Will be attacked on arrival by:)>"
-		de = ""
+		en = "<open:tag>Will be attacked on arrival by:<close:tag>"
+		de = "<open>Wird bei der Ankunft angegriffen von:<close>"
 	}
 	{
 		// text = "Fatigue Recovery: " + ::MSU.Text.colorizeValue(c.getFatigueRecoveryRate(), {AddSign = true})
 		mode = "pattern"
-		en = "Fatigue Recovery: <::MSU.Text.colorizeValue(c.getFatigueRecoveryRate(), {AddSign=true})>"
-		de = ""
+		en = "Fatigue Recovery: <v1:str>"
+		de = "Erschöpfungs-Abbau: <v1>"
 	}
 	{
 		// text = "Item Weight: " + ::MSU.Text.colorNegative(::Math.abs(-1 * entity.getItems().getStaminaModifier()))
 		mode = "pattern"
-		en = "Item Weight: <::MSU.Text.colorNegative(::Math.abs(-1*entity.getItems().getStaminaModifier()))>"
-		de = ""
+		en = "Item Weight: <v1:val_tag>"
+		de = "Gewicht der Ausrüstung: <v1>"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("[Ignore when attacking|Concept.ReachIgnoreOffensive]: ") + ::MSU.Text.colorizeValue(entity.getCurrentProperties().OffensiveReachIgnore)
@@ -423,14 +423,14 @@ local pairs = [
 	{
 		// text = "Base: " + ::MSU.Text.colorizeValue(baseValue, {AddSign = baseValue < 0})
 		mode = "pattern"
-		en = "Base: <::MSU.Text.colorizeValue(baseValue, {AddSign=baseValue<0})>"
-		de = ""
+		en = "Base: <v1:str>"
+		de = "Grundwert: <v1>"
 	}
 	{
 		// text = "Modifier: " + ::MSU.Text.colorizeValue(currentValue - baseValue, {AddSign = true})
 		mode = "pattern"
-		en = "Modifier: <::MSU.Text.colorizeValue(currentValue-baseValue, {AddSign=true})>"
-		de = ""
+		en = "Modifier: <v1:str>"
+		de = "Modifikator: <v1>"
 	}
 	// FILE: mod_reforged/hooks/ui/screens/world/world_town_screen.nut
 	{
