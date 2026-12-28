@@ -7,400 +7,400 @@ local pairs = [
 	// FILE: mod_reforged/hooks/config/faction_bandits.nut
 	{
 		en = "Brigand Pillager"
-		de = ""
+		de = "Banditen Brandschatzer"
 	}
 	{
 		en = "Brigand Pillagers"
-		de = ""
+		de = "Banditen Brandschatzer"
 	}
 	{
 		en = "Brigand Marauder"
-		de = ""
+		de = "Banditen Marodeur"
 	}
 	{
 		en = "Brigand Marauders"
-		de = ""
+		de = "Banditen Marodeure"
 	}
 	{
 		en = "Brigand Vandal"
-		de = ""
+		de = "Banditen Vandale"
 	}
 	{
 		en = "Brigand Vandals"
-		de = ""
+		de = "Banditen Vandalen"
 	}
 	{
 		en = "Brigand Outlaw"
-		de = ""
+		de = "Banditen Gesetzloser"
 	}
 	{
 		en = "Brigand Outlaws"
-		de = ""
+		de = "Banditen Gesetzlose"
 	}
 	{
 		en = "Brigand Highwayman"
-		de = ""
+		de = "Banditen Wegelagerer"
 	}
 	{
 		en = "Brigand Highwaymen"
-		de = ""
+		de = "Banditen Wegelagerer"
 	}
 	{
 		en = "Brigand Sharpshooter"
-		de = ""
+		de = "Banditen Scharfschütze"
 	}
 	{
 		en = "Brigand Sharpshooters"
-		de = ""
+		de = "Banditen Scharfschützen"
 	}
 	{
 		en = "Robber Baron"
-		de = ""
+		de = "Raubritter"
 	}
 	{
 		en = "Robber Barons"
-		de = ""
+		de = "Raubritter"
 	}
 	{
 		en = "Wardog"
-		de = ""
+		de = "Kriegshund"
 	}
 	{
 		en = "Warhound"
-		de = ""
+		de = "Schlachthund"
 	}
 	// FILE: mod_reforged/hooks/config/faction_beasts.nut
 	{
 		en = "Direwolf"
-		de = ""
+		de = "Düsterwolf"
 	}
 	{
 		en = "Hyena"
-		de = ""
+		de = "Hyäne"
 	}
 	{
 		en = "Lindwurm"
-		de = ""
+		de = "Lindwurm"
 	}
 	{
 		en = "Serpent"
-		de = ""
+		de = "Schlange"
 	}
 	{
 		en = "Spider"
-		de = ""
+		de = "Spinne"
 	}
 	{
 		en = "Unhold"
-		de = ""
+		de = "Unhold"
 	}
 	// FILE: mod_reforged/hooks/config/faction_civilian.nut
 	{
 		en = "Mercenary"
-		de = ""
+		de = "Söldner"
 	}
 	{
 		en = "Oathbringer"
-		de = ""
+		de = "Eidbringer"
 	}
 	{
 		en = "Swordmaster"
-		de = ""
+		de = "Schwertmeister"
 	}
 	// FILE: mod_reforged/hooks/config/faction_military.nut
 	{
 		en = "Footman"
-		de = ""
+		de = "Fußsoldat"
 	}
 	{
 		en = "Heavy Footman"
-		de = ""
+		de = "Schwerer Fußsoldat"
 	}
 	{
 		en = "Heavy Footmen"
-		de = ""
+		de = "Schwere Fußsoldaten"
 	}
 	{
 		en = "Billman"
-		de = ""
+		de = "Hippenträger"
 	}
 	{
 		en = "Halberdier"
-		de = ""
+		de = "Hellebardier"
 	}
 	{
 		en = "Halberdiers"
-		de = ""
+		de = "Hellebardiere"
 	}
 	{
 		en = "Arbalester"
-		de = ""
+		de = "Arbalestenschütze"
 	}
 	{
 		en = "Crossbowman"
-		de = ""
+		de = "Armbrustschütze"
 	}
 	{
 		en = "Crossbowmen"
-		de = ""
+		de = "Armbrustschützen"
 	}
 	{
 		en = "Arbalesters"
-		de = ""
+		de = "Arbalestenschützen"
 	}
 	{
 		en = "Man at Arms"
-		de = ""
+		de = "Gewappneter"
 	}
 	{
 		en = "Men at Arms"
-		de = ""
+		de = "Gewappnete"
 	}
 	{
 		en = "Greatsword"
-		de = ""
+		de = "Großschwert"
 	}
 	{
 		en = "Fencer"
-		de = ""
+		de = "Fechter"
 	}
 	{
 		en = "Fencers"
-		de = ""
+		de = "Fechter"
 	}
 	{
 		en = "Knight"
-		de = ""
+		de = "Ritter"
 	}
 	{
 		en = "Anointed Knight"
-		de = ""
+		de = "Geweihter Ritter"
 	}
 	{
 		en = "Anointed Knights"
-		de = ""
+		de = "Geweihte Ritter"
 	}
 	{
 		en = "Squire"
-		de = ""
+		de = "Knappe"
 	}
 	{
 		en = "Squires"
-		de = ""
+		de = "Knappen"
 	}
 	{
 		en = "Sergeant"
-		de = ""
+		de = "Feldwebel"
 	}
 	{
 		en = "Marshal"
-		de = ""
+		de = "Marschall"
 	}
 	{
 		en = "Marshals"
-		de = ""
+		de = "Marschälle"
 	}
 	{
 		en = "Herald"
-		de = ""
+		de = "Herold"
 	}
 	{
 		en = "Heralds"
-		de = ""
+		de = "Herolde"
 	}
 	{
 		en = "Herald's Bodyguard"
-		de = ""
+		de = "Leibwächter des Herolds"
 	}
 	{
 		en = "Herald's Bodyguards"
-		de = ""
+		de = "Leibwächter des Herolds"
 	}
 	{
 		en = "Noble"
-		de = ""
+		de = "Adliger"
 	}
 	// FILE: mod_reforged/hooks/config/faction_southern.nut
 	{
 		en = "Conscript"
-		de = ""
+		de = "Zwangsrekrut"
 	}
 	{
 		en = "Gunner"
-		de = ""
+		de = "Büchsenschütze"
 	}
 	{
 		en = "Officer"
-		de = ""
+		de = "Offizier"
 	}
 	{
 		en = "Gladiator"
-		de = ""
+		de = "Gladiator"
 	}
 	{
 		en = "Assassin"
-		de = ""
+		de = "Assassine"
 	}
 	{
 		en = "Executioner"
-		de = ""
+		de = "Henker"
 	}
 	// FILE: mod_reforged/hooks/config/faction_undead.nut
 	{
 		en = "Ancient Triarius"
-		de = ""
+		de = "Antiker Triarius"
 	}
 	{
 		en = "Ancient Triarii"
-		de = ""
+		de = "Antike Triarii"
 	}
 	{
 		en = "Ancient Praetorian"
-		de = ""
+		de = "Antiker Prätorianer"
 	}
 	{
 		en = "Ancient Praetorians"
-		de = ""
+		de = "Antike Prätorianer"
 	}
 	{
 		en = "Ancient Honor Guard"
-		de = ""
+		de = "Antiker Ehrengardist"
 	}
 	{
 		en = "Ancient Honor Guards"
-		de = ""
+		de = "Antike Ehrengardisten"
 	}
 	{
 		en = "Ancient Decanus"
-		de = ""
+		de = "Antiker Decanus"
 	}
 	{
 		en = "Ancient Decani"
-		de = ""
+		de = "Antike Decani"
 	}
 	{
 		en = "Ancient Centurion"
-		de = ""
+		de = "Antiker Centurio"
 	}
 	{
 		en = "Ancient Centurions"
-		de = ""
+		de = "Antike Centurionen"
 	}
 	{
 		en = "Ancient Legatus"
-		de = ""
+		de = "Antiker Legatus"
 	}
 	{
 		en = "Ancient Legati"
-		de = ""
+		de = "Antike Legati"
 	}
 	{
 		en = "Necrosavant Lord"
-		de = ""
+		de = "Nekrosavant Lord"
 	}
 	{
 		en = "Necrosavant Lords"
-		de = ""
+		de = "Nekrosavant Lords"
 	}
 	{
 		en = "Barrowkin Thrall"
-		de = ""
+		de = "Draugr Knecht"
 	}
 	{
 		en = "Barrowkin Thralls"
-		de = ""
+		de = "Draugr Knechte"
 	}
 	{
 		en = "Barrowkin Drengr"
-		de = ""
+		de = "Draugr Krieger"
 	}
 	{
 		en = "Barrowkin Huskarl"
-		de = ""
+		de = "Draugr Huskarl"
 	}
 	{
 		en = "Barrowkin Huskarls"
-		de = ""
+		de = "Draugr Huskarle"
 	}
 	{
 		en = "Barrowkin Hero"
-		de = ""
+		de = "Draugr Held"
 	}
 	{
 		en = "Barrowkin Heroes"
-		de = ""
+		de = "Draugr Helden"
 	}
 	{
 		en = "Barrow Seer"
-		de = ""
+		de = "Draugr Seher"
 	}
 	{
 		en = "Barrow Seers"
-		de = ""
+		de = "Draugr Seher"
 	}
 	{
 		en = "Necromancer"
-		de = ""
+		de = "Nekromant"
 	}
 	{
 		en = "Fallen Knight"
-		de = ""
+		de = "Gefallener Ritter"
 	}
 	{
 		en = "Fallen Knights"
-		de = ""
+		de = "Gefallene Ritter"
 	}
 	{
 		en = "Fallen Hero"
-		de = ""
+		de = "Gefallener Held"
 	}
 	{
 		en = "Fallen Heroes"
-		de = ""
+		de = "Gefallene Helden"
 	}
 	{
 		en = "Hollenhund"
-		de = ""
+		de = "Höllenhund"
 	}
 	{
 		en = "Hollenhunds"
-		de = ""
+		de = "Höllenhunde"
 	}
 	{
 		en = "Klagmutter"
-		de = ""
+		de = "Klagemutter"
 	}
 	{
 		en = "Klagmutters"
-		de = ""
+		de = "Klagemütter"
 	}
 	{
 		en = "Wiederganger Orc Young"
-		de = ""
+		de = "Wiedergänger Ork Junge"
 	}
 	{
 		en = "Wiederganger Orc Berserker"
-		de = ""
+		de = "Wiedergänger Ork Berserker"
 	}
 	{
 		en = "Wiederganger Orc Berserkers"
-		de = ""
+		de = "Wiedergänger Ork Berserker"
 	}
 	{
 		en = "Wiederganger Orc Warrior"
-		de = ""
+		de = "Wiedergänger Ork Krieger"
 	}
 	{
 		en = "Wiederganger Orc Warriors"
-		de = ""
+		de = "Wiedergänger Ork Krieger"
 	}
 	{
 		en = "Wiederganger Orc Warlord"
-		de = ""
+		de = "Wiedergänger Ork Kriegsherr"
 	}
 	{
 		en = "Wiederganger Orc Warlords"
-		de = ""
+		de = "Wiedergänger Ork Kriegsherren"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
