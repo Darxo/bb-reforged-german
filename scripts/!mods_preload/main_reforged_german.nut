@@ -1,0 +1,34 @@
+::ReforgedGerman <- {
+	ID = "mod_reforged_german",
+	Name = "Reforged Deutsch",
+	Version = "0.1.0",
+	Rosetta = {		// Passed to ::Rosetta.add() by every translation file
+		mod = {id = "mod_reforged", version = "0.10.0"},
+		author = "Darxo",
+		lang = "de",
+	},
+}
+
+::ReforgedGerman.HooksMod <- ::Hooks.register(::ReforgedGerman.ID, ::ReforgedGerman.Version, ::ReforgedGerman.Name);
+::ReforgedGerman.HooksMod.require([
+	"mod_msu >= 1.9.0",
+	"mod_nested_tooltips >= 0.5.7",
+	"mod_rosetta >= 0.6.0",
+	"mod_vanilla_german >= 1.0.0",	// Registers German in Rosetta and activates it
+	"mod_reforged >= 0.10.0",
+]);
+
+local loadOrder = [
+	">mod_msu",
+	">mod_nested_tooltips",
+	">mod_rosetta",
+	">mod_vanilla_german",
+	"<mod_reforged",	// Reforged builds some of its texts while loading, so our hooks and translations must be active before that
+];
+
+::ReforgedGerman.HooksMod.queue(loadOrder, function() {
+	::ReforgedGerman.Mod <- ::MSU.Class.Mod(::ReforgedGerman.ID, ::ReforgedGerman.Version, ::ReforgedGerman.Name);
+
+	::includeFiles(::IO.enumerateFiles("mod_reforged_german/hooks"));
+	::includeFiles(::IO.enumerateFiles("mod_reforged_german/translations"));
+});
