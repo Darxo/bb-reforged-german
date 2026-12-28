@@ -7,7 +7,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_adjust_dented_armor_ally_skill.nut
 	{
 		en = "Adjust Ally's Dented Armor"
-		de = ""
+		de = "Rüstung des Verbündeten ausbeulen"
 	}
 	{
 		en = "Adjust an ally's dented armor."
@@ -26,7 +26,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_adjust_dented_armor_skill.nut
 	{
 		en = "Adjust Dented Armor"
-		de = ""
+		de = "Rüstung ausbeulen"
 	}
 	{
 		en = "Adjust your dented armor. While this is an exhausting and time consuming task, it may be worthwhile to regain your mobility."
@@ -35,7 +35,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_ancestral_summons_skill.nut
 	{
 		en = "Ancestral Summons"
-		de = ""
+		de = "Ahnen beschwören"
 	}
 	{
 		en = "Call upon a buried Barrowkin to rise and join you in battle."
@@ -58,7 +58,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_arrow_to_the_knee_skill.nut
 	{
 		en = "Arrow to the Knee"
-		de = ""
+		de = "Pfeil ins Knie"
 	}
 	{
 		en = "A debilitating shot aimed at the knees of your target to cripple their ability to move and defend themselves. Can only be used against targets who can receive leg [injuries|Concept.InjuryTemporary]."
@@ -83,7 +83,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_bearded_blade_skill.nut
 	{
 		en = "Bearded Blade"
-		de = ""
+		de = "Waffe einhaken"
 	}
 	{
 		en = "Prepare to use the bearded blade of your axe to disarm your opponent."
@@ -102,7 +102,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_beckon_skill.nut
 	{
 		en = "Beckon"
-		de = ""
+		de = "Herbeilocken"
 	}
 	{
 		en = "Beckon your victim, forcing him to give up all thought and come towards you. The higher a character's [Resolve|Concept.Bravery], the higher the chance to resist being beckoned."
@@ -145,7 +145,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_bestial_vigor_skill.nut
 	{
 		en = "Bestial Vigor"
-		de = ""
+		de = "Bestialische Kraft"
 	}
 	{
 		en = "Unleash your beastly vigor to shake off the effects of Fatigue and push your body beyond limits!"
@@ -172,7 +172,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_between_the_eyes_skill.nut
 	{
 		en = "Between the Eyes"
-		de = ""
+		de = "Zwischen die Augen"
 	}
 	{
 		en = "Attempt to land your next attack right between your target's eyes."
@@ -187,7 +187,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_blitzkrieg_skill.nut
 	{
 		en = "Blitzkrieg"
-		de = ""
+		de = "Blitzkrieg"
 	}
 	{
 		en = "Order your men to attack as fast as possible!"
@@ -216,7 +216,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_cheap_trick_skill.nut
 	{
 		en = "Cheap Trick"
-		de = ""
+		de = "Billiger Trick"
 	}
 	{
 		en = "Deceive your enemies and strike with precision, sacrificing power for accuracy with your next attack this [turn|Concept.Turn]."
@@ -243,7 +243,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_cleaving_split_skill.nut
 	{
 		en = "Cleaving Split"
-		de = ""
+		de = "Zerfleischendes Spalten"
 	}
 	{
 		en = "A wide-swinging overhead attack performed for maximum reach rather than force that can hit two tiles in a straight line."
@@ -266,7 +266,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_cleaving_swing_skill.nut
 	{
 		en = "Cleaving Swing"
-		de = ""
+		de = "Zerfleischendes Schwingen"
 	}
 	{
 		en = "Swinging the weapon in a wide arc that hits three adjacent tiles in counter-clockwise order. Be careful around your own men unless you want to relieve your payroll!"
@@ -279,7 +279,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_command_skill.nut
 	{
 		en = "Command"
-		de = ""
+		de = "Befehlen"
 	}
 	{
 		en = "Command an ally to act now!\nCannot be used on fleeing or stunned allies."
@@ -322,7 +322,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_cover_ally_skill.nut
 	{
 		en = "Cover Ally"
-		de = ""
+		de = "Verbündeten decken"
 	}
 	{
 		en = "Cover an adjacent ally, allowing them to move one tile ignoring [Zone of Control|Concept.ZoneOfControl] on their turn. Your Melee Skill, Melee Defense, Ranged Skill, and Ranged Defense will be reduced while providing cover, and if you get stunned or rooted or are no longer adjacent to the target, the cover will be lost."
@@ -359,7 +359,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_deep_impact_skill.nut
 	{
 		en = "Deep Impact"
-		de = ""
+		de = "Bis ins Mark"
 	}
 	{
 		en = "Hit them where it hurts the most."
@@ -402,7 +402,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_dynamic_duo_select_partner_skill.nut
 	{
 		en = "Select Partner"
-		de = ""
+		de = "Partner wählen"
 	}
 	{
 		en = "Select a partner for your [$ $|Perk+perk_rf_dynamic_duo] perk."
@@ -419,7 +419,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_dynamic_duo_shuffle_skill.nut
 	{
 		en = "Shuffle"
-		de = ""
+		de = "Fliegender Wechsel"
 	}
 	{
 		en = "Once per turn, switch places with your partner, provided neither you nor your partner is [$ $|Skill+stunned_effect] or rooted."
@@ -490,7 +490,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_en_garde_toggle_skill.nut
 	{
 		en = "Toggle En Garde"
-		de = ""
+		de = "En Garde umschalten"
 	}
 	{
 		en = "Toggle your [$ $|Perk+perk_rf_en_garde] perk to be enabled or disabled."
@@ -511,7 +511,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_encourage_skill.nut
 	{
 		en = "Encourage"
-		de = ""
+		de = "Ermutigen"
 	}
 	{
 		en = "Encourage an ally to raise their current [Morale|Concept.Morale]. Cannot be used on [fleeing|Concept.Morale] or [$ $|Skill+stunned_effect] allies."
@@ -534,7 +534,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_ethereal_bite_skill.nut
 	{
 		en = "Ethereal Bite"
-		de = ""
+		de = "Ätherischer Biss"
 	}
 	{
 		en = "Gnaw at your victims' flesh, ignoring any physical obstruction."
@@ -551,7 +551,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_flaming_arrows_skill.nut
 	{
 		en = "Flaming Arrow"
-		de = ""
+		de = "Brandpfeil"
 	}
 	{
 		en = "An arrow with a flammable load which does additional fire damage and lights the target tile on fire, but is unwieldy to shoot."
@@ -570,7 +570,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_follow_up_skill.nut
 	{
 		en = "Follow Up"
-		de = ""
+		de = "Folgeangriff"
 	}
 	{
 		en = "Prepare to attack any target in your attack range who gets hit by an ally."
@@ -597,7 +597,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_gain_ground_skill.nut
 	{
 		en = "Gain Ground"
-		de = ""
+		de = "Boden gewinnen"
 	}
 	{
 		en = "Keep going! Immediately after killing an adjacent target you may move into their tile ignoring [Zone of Control|Concept.ZoneOfControl]."
@@ -623,7 +623,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_gouge_skill.nut
 	{
 		en = "Gouge"
-		de = ""
+		de = "Zerfurchen"
 	}
 	{
 		en = "A well-placed gouging attack that is likely to inflict debilitating [injuries|Concept.InjuryTemporary]."
@@ -654,7 +654,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_great_cleave_skill.nut
 	{
 		en = "Great Cleave"
-		de = ""
+		de = "Gewaltiges Zerfleischen"
 	}
 	// FILE: scripts/skills/actives/rf_halberd_impale_skill.nut
 	{
@@ -666,12 +666,12 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_halberd_sunder_skill.nut
 	{
 		en = "Sunder"
-		de = ""
+		de = "Zerschlagen"
 	}
 	// FILE: scripts/skills/actives/rf_heavy_cleave_skill.nut
 	{
 		en = "Heavy Cleave"
-		de = ""
+		de = "Schweres Zerfleischen"
 	}
 	{
 		en = "A large overhead cleaving attack that can inflict [$ $|Skill+bleeding_effect] wounds if there is no armor absorbing the blow and if the target is able to bleed at all."
@@ -684,7 +684,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_hew_skill.nut
 	{
 		en = "Hew"
-		de = ""
+		de = "Niederhauen"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(format("Has %s [Reach|Concept.Reach]", ::MSU.Text.colorizeValue(this.m.ReachAdd, {AddSign = true})))
@@ -695,7 +695,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_hold_steady_skill.nut
 	{
 		en = "Hold Steady"
-		de = ""
+		de = "Standhalten"
 	}
 	{
 		en = "Order your men to hold their ground!"
@@ -724,7 +724,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_hook_shield_skill.nut
 	{
 		en = "Hook Shield"
-		de = ""
+		de = "Schild einhaken"
 	}
 	{
 		en = "An attack specifically aimed at hooking an opponent's shield. Can only be used against targets that carry a shield. If successful, will reduce the efficacy of the target's shield."
@@ -771,12 +771,12 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_line_breaker_onslaught_skill.nut
 	{
 		en = "Line Breaker (Onslaught)"
-		de = ""
+		de = "Linienbrecher (Sturmangriff)"
 	}
 	// FILE: scripts/skills/actives/rf_line_breaker_skill.nut
 	{
 		en = "Line Breaker"
-		de = ""
+		de = "Linienbrecher"
 	}
 	{
 		en = "Push through the ranks of your enemies by knocking back a target and taking its place, all in one action."
@@ -785,7 +785,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_move_under_cover_skill.nut
 	{
 		en = "Move Under Cover"
-		de = ""
+		de = "Unter Deckung bewegen"
 	}
 	{
 		en = "Use the cover provided by a shield-bearing ally to move 1 tile ignoring [Zone of Control|Concept.ZoneOfControl] and without triggering free attacks."
@@ -794,7 +794,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_net_pull_skill.nut
 	{
 		en = "Net Pull"
-		de = ""
+		de = "Ins Netz ziehen"
 	}
 	{
 		en = "Use your net to pull a target close and ensnare them."
@@ -861,7 +861,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_onslaught_skill.nut
 	{
 		en = "Onslaught"
-		de = ""
+		de = "Sturmangriff"
 	}
 	{
 		en = "Order your men to push through the enemy lines!"
@@ -876,7 +876,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_passing_step_skill.nut
 	{
 		en = "Passing Step"
-		de = ""
+		de = "Passierschritt"
 	}
 	{
 		en = "Move around your opponents combining skillful footwork with the flow of your weapon's swings."
@@ -930,7 +930,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_perforate_sword_thrust_skill.nut
 	{
 		en = "Perforate Thrust"
-		de = ""
+		de = "Durchstechender Stoß"
 	}
 	{
 		en = "Turned into a pincushion"
@@ -939,7 +939,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_pocket_sand_skill.nut
 	{
 		en = "Throw Pocket Sand"
-		de = ""
+		de = "Taschensand werfen"
 	}
 	{
 		// text = "Remaining uses: " + ::MSU.Text.colorNegative("0")
@@ -960,7 +960,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_pummel_skill.nut
 	{
 		en = "Pummel"
-		de = ""
+		de = "Zurückhämmern"
 	}
 	{
 		en = "Use a heavy attack to knock back your target and take their place, all in one action."
@@ -983,7 +983,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_sanguine_curse_skill.nut
 	{
 		en = "Sanguine Curse"
-		de = ""
+		de = "Blutfluch"
 	}
 	{
 		en = "Apply a curse that drains the target of their [Hitpoints|Concept.Hitpoints] and [Stamina|Concept.Fatigue]."
@@ -1000,7 +1000,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_schrat_small_root_skill.nut
 	{
 		en = "Root"
-		de = ""
+		de = "Verwurzeln"
 	}
 	{
 		en = "Envelop an enemy with your body and limbs to pin them in place."
@@ -1023,7 +1023,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_shield_bash_skill.nut
 	{
 		en = "Shield Bash"
-		de = ""
+		de = "Schildstoß"
 	}
 	{
 		en = "Bash your shield into your opponent to push them off balance and disorient them."
@@ -1048,7 +1048,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_sling_item_dummy_skill.nut
 	{
 		en = "Sling Item"
-		de = ""
+		de = "Gegenstand schleudern"
 	}
 	{
 		en = "Propel utility items from your bag, e.g. bombs, pots and flasks, using your sling."
@@ -1061,7 +1061,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_sprint_skill.nut
 	{
 		en = "Sprint"
-		de = ""
+		de = "Sprinten"
 	}
 	{
 		en = "Get to your destination as fast as possible!"
@@ -1074,7 +1074,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_sword_thrust_skill.nut
 	{
 		en = "Sword Thrust"
-		de = ""
+		de = "Schwertstoß"
 	}
 	{
 		en = "A well placed thrust attack targeted at the gaps in the target's armor. Hard to hit, but can bypass the target's armor advantage."
@@ -1226,7 +1226,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_swordmaster_stance_half_swording_skill.nut
 	{
 		en = "Stance: Half Swording"
-		de = ""
+		de = "Haltung: Halbschwert"
 	}
 	{
 		en = "Switch to a half-sword grip to allow for precise piercing attacks through your target's armor."
@@ -1253,7 +1253,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_swordmaster_stance_meisterhau_skill.nut
 	{
 		en = "Stance: Meisterhau"
-		de = ""
+		de = "Haltung: Meisterhau"
 	}
 	{
 		en = "Readying yourself for the master strikes known as the Meisterhäu allows you to strike and defend at the same time."
@@ -1270,7 +1270,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_swordmaster_stance_reverse_grip_skill.nut
 	{
 		en = "Stance: Reverse Grip"
-		de = ""
+		de = "Haltung: Mordhau"
 	}
 	{
 		en = "Grab your sword in a reverse grip to use it like a mace."
@@ -1330,7 +1330,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_take_aim_skill.nut
 	{
 		en = "Take Aim"
-		de = ""
+		de = "Anvisieren"
 	}
 	{
 		en = "Put additional effort into getting a better aim to hit targets behind cover with a Crossbow or to reach farther targets with a Handgonne."
@@ -1349,7 +1349,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_throw_grave_chill_bomb_skill.nut
 	{
 		en = "Throw Gravedust Pot"
-		de = ""
+		de = "Grabstaubbombe werfen"
 	}
 	{
 		en = "Throw a fragile pot filled with nefarious dust towards a target, where it will shatter and release its contents. The dust will affect any target who inhales it - friend and foe alike."
@@ -1372,7 +1372,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_vampire_bite_skill.nut
 	{
 		en = "Bite"
-		de = ""
+		de = "Biss"
 	}
 	{
 		en = "Use your fangs to bite into and feed on your target."
@@ -1391,7 +1391,7 @@ local pairs = [
 	// FILE: scripts/skills/actives/rf_wail_skill.nut
 	{
 		en = "Wail"
-		de = ""
+		de = "Wehklagen"
 	}
 	{
 		en = "Unleash your inner turmoil as an agonizing wail."

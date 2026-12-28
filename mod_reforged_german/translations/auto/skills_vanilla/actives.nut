@@ -709,7 +709,7 @@ local pairs = [
 	}
 	{
 		en = "Smash Shield"
-		de = ""
+		de = "Schild zertrümmern"
 	}
 	{
 		en = "An attack specifically aimed at an opponent's shield. Can only be used against targets that carry a shield. Will always hit and do damage to the shield, while tiring the target."
@@ -771,7 +771,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/actives/tail_slam_big_skill.nut
 	{
 		en = "Tail Thresh"
-		de = ""
+		de = "Dreschender Schweif"
 	}
 	{
 		en = "Swing your tail in a reckless round swing, threshing all the targets around you, friend and foe alike!"
@@ -789,7 +789,7 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/actives/tail_slam_split_skill.nut
 	{
 		en = "Tail Split"
-		de = ""
+		de = "Spaltender Schweif"
 	}
 	{
 		en = "Slam your tail in a wide-swinging overhead attack that can hit two tiles in a straight line."
