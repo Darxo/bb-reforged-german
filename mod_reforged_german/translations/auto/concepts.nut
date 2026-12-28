@@ -668,7 +668,7 @@ local pairs = [
 	}
 	{
 		en = "A disabled character is unable to act and will skip their [turn|Concept.Turn].\n\nExamples of [effects|Concept.StatusEffect] which can cause a character to become disabled include [$ $|Skill+stunned_effect] and [$ $|Skill+sleeping_effect]."
-		de = ""
+		de = "Ein handlungsunfähiger Charakter kann nichts tun und setzt seinen [Zug|Concept.Turn] aus.\n\nBeispiele für [Effekte|Concept.StatusEffect], die einen Charakter handlungsunfähig machen, sind [$ $|Skill+stunned_effect] und [$ $|Skill+sleeping_effect]."
 	}
 	{
 		en = "Rooted"
@@ -676,7 +676,7 @@ local pairs = [
 	}
 	{
 		en = "A rooted character is stuck in place - unable to move or be moved from their position.\n\nExamples of [effects|Concept.StatusEffect] which can cause a character to become rooted include [$ $|Skill+net_effect] and [$ $|Skill+web_effect]."
-		de = ""
+		de = "Ein festgehaltener Charakter sitzt fest. Er kann sich nicht bewegen und auch nicht von seinem Feld bewegt werden.\n\nBeispiele für [Effekte|Concept.StatusEffect], die einen Charakter festhalten, sind [$ $|Skill+net_effect] und [$ $|Skill+web_effect]."
 	}
 	{
 		en = "Wait"
@@ -685,19 +685,19 @@ local pairs = [
 	{
 		// Wait = ::MSU.Class.BasicTooltip("Wait", ::Reforged.Mod.Tooltips.parseString(format("If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn].%s", ::Const.CharacterProperties.InitiativeAfterWaitMult == 1.0 ? "" : "\n\nUsing Wait causes your [turn order|Concept.Turn] in the next [round|Concept.Round] to be calculated with " + ::MSU.Text.colorizeMult(::Const.CharacterProperties.InitiativeAfterWaitMult) + " " + (::Const.CharacterProperties.InitiativeAfterWaitMult > 1.0 ? "more" : "less") + " [Initiative|Concept.Initiative]."))),
 		en = "If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn]."
-		de = ""
+		de = "Bist du in einer [Runde|Concept.Round] nicht der letzte Charakter in der [Zugreihenfolge|Concept.Turn], kannst du die Aktion 'Warten' nutzen. Damit rückst du ans Ende der aktuellen [Zugreihenfolge|Concept.Turn] und bist vor dem Ende der [Runde|Concept.Round] noch einmal am Zug.\n\nDu kannst nur einmal pro [Zug|Concept.Turn] warten."
 	}
 	{
 		// Wait = ::MSU.Class.BasicTooltip("Wait", ::Reforged.Mod.Tooltips.parseString(format("If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn].%s", ::Const.CharacterProperties.InitiativeAfterWaitMult == 1.0 ? "" : "\n\nUsing Wait causes your [turn order|Concept.Turn] in the next [round|Concept.Round] to be calculated with " + ::MSU.Text.colorizeMult(::Const.CharacterProperties.InitiativeAfterWaitMult) + " " + (::Const.CharacterProperties.InitiativeAfterWaitMult > 1.0 ? "more" : "less") + " [Initiative|Concept.Initiative]."))),
 		mode = "pattern"
-		en = "If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn].\n\nUsing Wait causes your [turn order|Concept.Turn] in the next [round|Concept.Round] to be calculated with <::MSU.Text.colorizeMult(::Const.CharacterProperties.InitiativeAfterWaitMult)> more [Initiative|Concept.Initiative]."
-		de = ""
+		en = "If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn].\n\nUsing Wait causes your [turn order|Concept.Turn] in the next [round|Concept.Round] to be calculated with <v1:val_tag> more [Initiative|Concept.Initiative]."
+		de = "Bist du in einer [Runde|Concept.Round] nicht der letzte Charakter in der [Zugreihenfolge|Concept.Turn], kannst du die Aktion 'Warten' nutzen. Damit rückst du ans Ende der aktuellen [Zugreihenfolge|Concept.Turn] und bist vor dem Ende der [Runde|Concept.Round] noch einmal am Zug.\n\nDu kannst nur einmal pro [Zug|Concept.Turn] warten.\n\nWenn du wartest, wird deine Position in der [Zugreihenfolge|Concept.Turn] der nächsten [Runde|Concept.Round] mit <v1> mehr [Initiative|Concept.Initiative] berechnet."
 	}
 	{
 		// Wait = ::MSU.Class.BasicTooltip("Wait", ::Reforged.Mod.Tooltips.parseString(format("If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn].%s", ::Const.CharacterProperties.InitiativeAfterWaitMult == 1.0 ? "" : "\n\nUsing Wait causes your [turn order|Concept.Turn] in the next [round|Concept.Round] to be calculated with " + ::MSU.Text.colorizeMult(::Const.CharacterProperties.InitiativeAfterWaitMult) + " " + (::Const.CharacterProperties.InitiativeAfterWaitMult > 1.0 ? "more" : "less") + " [Initiative|Concept.Initiative]."))),
 		mode = "pattern"
-		en = "If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn].\n\nUsing Wait causes your [turn order|Concept.Turn] in the next [round|Concept.Round] to be calculated with <::MSU.Text.colorizeMult(::Const.CharacterProperties.InitiativeAfterWaitMult)> less [Initiative|Concept.Initiative]."
-		de = ""
+		en = "If you are not the last character in the [turn order|Concept.Turn] in a [round|Concept.Round], you may use the Wait action. This moves you to the end of the current [turn order|Concept.Turn], allowing you to act again before the end of the [round|Concept.Round].\n\nYou can only use Wait once per [turn|Concept.Turn].\n\nUsing Wait causes your [turn order|Concept.Turn] in the next [round|Concept.Round] to be calculated with <v1:val_tag> less [Initiative|Concept.Initiative]."
+		de = "Bist du in einer [Runde|Concept.Round] nicht der letzte Charakter in der [Zugreihenfolge|Concept.Turn], kannst du die Aktion 'Warten' nutzen. Damit rückst du ans Ende der aktuellen [Zugreihenfolge|Concept.Turn] und bist vor dem Ende der [Runde|Concept.Round] noch einmal am Zug.\n\nDu kannst nur einmal pro [Zug|Concept.Turn] warten.\n\nWenn du wartest, wird deine Position in der [Zugreihenfolge|Concept.Turn] der nächsten [Runde|Concept.Round] mit <v1> weniger [Initiative|Concept.Initiative] berechnet."
 	}
 	{
 		en = "Perk"
@@ -705,7 +705,7 @@ local pairs = [
 	}
 	{
 		en = "As characters gain levels, they unlock perk points which can be spent to unlock powerful perks. Perks grant a character permanent bonuses or unlock new skills for use. The character's current [perk tier|Concept.PerkTier] increases by 1 each time a perk point is spent."
-		de = ""
+		de = "Wenn Charaktere im Level aufsteigen, erhalten sie Talentpunkte, mit denen sie mächtige Talente freischalten. Talente geben einem Charakter permanente Boni oder schalten neue Fähigkeiten frei. Jeder ausgegebene Talentpunkt erhöht die aktuelle [Talent-Stufe|Concept.PerkTier] des Charakters um 1."
 	}
 	{
 		en = "Status Effect"
@@ -713,7 +713,7 @@ local pairs = [
 	}
 	{
 		en = "Status effects are positive or negative effects on a character, which are mostly temporary. A status effect can have various effects ranging from increasing/decreasing [attributes|Concept.CharacterAttribute] to unlocking new abilities."
-		de = ""
+		de = "Statuseffekte sind positive oder negative Effekte auf einem Charakter und meist temporär. Sie können vieles bewirken, vom Erhöhen oder Verringern von [Attributen|Concept.CharacterAttribute] bis zum Freischalten neuer Fähigkeiten."
 	}
 	{
 		en = "Injury"
@@ -721,7 +721,7 @@ local pairs = [
 	}
 	{
 		en = "If sufficient damage is dealt to [Hitpoints|Concept.Hitpoints] during combat, characters can sustain an injury. Injuries are [status effects|Concept.StatusEffect] that confer various maluses.\n\nInjuries sustained during combat are [temporary|Concept.InjuryTemporary], and will heal over time. Such injuries can be treated at a Temple for faster healing.\n\nIf a character is killed during combat, they have a chance to be struck down instead of being killed and survive the battle with a [permanent injury|Concept.InjuryPermanent]"
-		de = ""
+		de = "Erleidet ein Charakter im Kampf genug Schaden an [Lebenspunkten|Concept.Hitpoints], kann er sich eine Verletzung zuziehen. Verletzungen sind [Statuseffekte|Concept.StatusEffect], die verschiedene Nachteile mit sich bringen.\n\nVerletzungen aus dem Kampf sind [temporär|Concept.InjuryTemporary] und heilen mit der Zeit. In einem Tempel kann man sie behandeln lassen, damit sie schneller heilen.\n\nWird ein Charakter im Kampf getötet, besteht die Chance, dass er stattdessen nur niedergestreckt wird und die Schlacht mit einer [permanenten Verletzung|Concept.InjuryPermanent] überlebt"
 	}
 	{
 		en = "Temporary Injury"
@@ -729,7 +729,7 @@ local pairs = [
 	}
 	{
 		en = "Temporary injuries are received during combat when the damage to [Hitpoints|Concept.Hitpoints] received by a character exceeds the injury threshold. These injuries heal over time, but can be treated at a Temple for faster healing."
-		de = ""
+		de = "Temporäre Verletzungen entstehen im Kampf, wenn der erlittene Schaden an [Lebenspunkten|Concept.Hitpoints] die Verletzungs-Schwelle übersteigt. Sie heilen mit der Zeit. In einem Tempel kann man sie behandeln lassen, damit sie schneller heilen."
 	}
 	{
 		en = "Permanent Injury"
@@ -737,7 +737,7 @@ local pairs = [
 	}
 	{
 		en = "Permanent injuries are received when a character is 'struck down' during combat instead of being killed. These injuries, and the maluses they incur, are forever."
-		de = ""
+		de = "Permanente Verletzungen entstehen, wenn ein Charakter im Kampf 'niedergestreckt' wird, statt zu sterben. Diese Verletzungen und ihre Nachteile bleiben für immer."
 	}
 	{
 		en = "Injury Threshold"
@@ -746,8 +746,8 @@ local pairs = [
 	{
 		// InjuryThreshold = ::MSU.Class.BasicTooltip("Injury Threshold", ::Reforged.Mod.Tooltips.parseString("If the damage received to [Hitpoints|Concept.Hitpoints] is at least " + ::MSU.Text.colorNegative(::Const.Combat.InjuryMinDamage) + " and is greater than a certain percentage of the maximum [Hitpoints|Concept.Hitpoints], the character receives an [injury|Concept.InjuryTemporary]. This percentage can be modified by certain [perks|Concept.Perk] or traits of both the attacker and the target.\n\nCertain [injuries|Concept.InjuryTemporary] require this percentage to be at least a certain value before they can be inflicted, with heavier [injuries|Concept.InjuryTemporary] requiring a higher percentage.\n\nFor example the threshold for [$ $|Skill+cut_arm_injury] is " + ::MSU.Text.colorNegative(getThresholdForInjury("injury/cut_arm_injury") + "%") + " and that of [$ $|Skill+split_hand_injury] is " + ::MSU.Text.colorNegative(getThresholdForInjury("injury/split_hand_injury") + "%") + ".")),
 		mode = "pattern"
-		en = "If the damage received to [Hitpoints|Concept.Hitpoints] is at least <::MSU.Text.colorNegative(::Const.Combat.InjuryMinDamage)> and is greater than a certain percentage of the maximum [Hitpoints|Concept.Hitpoints], the character receives an [injury|Concept.InjuryTemporary]. This percentage can be modified by certain [perks|Concept.Perk] or traits of both the attacker and the target.\n\nCertain [injuries|Concept.InjuryTemporary] require this percentage to be at least a certain value before they can be inflicted, with heavier [injuries|Concept.InjuryTemporary] requiring a higher percentage.\n\nFor example the threshold for [$ $|Skill+cut_arm_injury] is <::MSU.Text.colorNegative(getThresholdForInjury(injury/cut_arm_injury) + %)> and that of [$ $|Skill+split_hand_injury] is <::MSU.Text.colorNegative(getThresholdForInjury(injury/split_hand_injury) + %)>."
-		de = ""
+		en = "If the damage received to [Hitpoints|Concept.Hitpoints] is at least <v1:val_tag> and is greater than a certain percentage of the maximum [Hitpoints|Concept.Hitpoints], the character receives an [injury|Concept.InjuryTemporary]. This percentage can be modified by certain [perks|Concept.Perk] or traits of both the attacker and the target.\n\nCertain [injuries|Concept.InjuryTemporary] require this percentage to be at least a certain value before they can be inflicted, with heavier [injuries|Concept.InjuryTemporary] requiring a higher percentage.\n\nFor example the threshold for [$ $|Skill+cut_arm_injury] is <v2:val_tag> and that of [$ $|Skill+split_hand_injury] is <v3:val_tag>."
+		de = "Beträgt der erlittene Schaden an [Lebenspunkten|Concept.Hitpoints] mindestens <v1> und übersteigt er einen bestimmten Prozentsatz der maximalen [Lebenspunkte|Concept.Hitpoints], erleidet der Charakter eine [Verletzung|Concept.InjuryTemporary]. Manche [Talente|Concept.Perk] und Eigenschaften des Angreifers und des Ziels verändern diesen Prozentsatz.\n\nBestimmte [Verletzungen|Concept.InjuryTemporary] entstehen erst ab einem gewissen Prozentsatz. Je schwerer die [Verletzung|Concept.InjuryTemporary], desto höher ist er.\n\nZum Beispiel liegt die Schwelle für [$ $|Skill+cut_arm_injury] bei <v2> und die für [$ $|Skill+split_hand_injury] bei <v3>."
 	}
 	{
 		en = "Reach"
@@ -756,8 +756,8 @@ local pairs = [
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("Reach is a depiction of how far a character\'s attacks can reach, making melee combat easier against targets with shorter reach.\n\n[Melee skill|Concept.MeleeSkill] is increased when attacking opponents with shorter reach, and reduced against opponents with longer reach. Reach has diminishing returns, starting at " + ::Reforged.Reach.BonusPerReach + " and dropping by 1 to a minimum of 1. It only applies when attacking a target adjacent to you or up to 2 tiles away with nothing between you and the target.\n\nAfter a successful hit, the target\'s [Reach Advantage|Concept.ReachAdvantage] is lost until the attacker waits or ends their turn.\n\nShields can negate some or all of the target\'s [Reach Advantage|Concept.ReachAdvantage]. Characters who are rooted have their Reach halved. Those without a melee attack have no Reach.")
 		mode = "pattern"
-		en = "Reach is a depiction of how far a character's attacks can reach, making melee combat easier against targets with shorter reach.\n\n[Melee skill|Concept.MeleeSkill] is increased when attacking opponents with shorter reach, and reduced against opponents with longer reach. Reach has diminishing returns, starting at <::Reforged.Reach.BonusPerReach> and dropping by 1 to a minimum of 1. It only applies when attacking a target adjacent to you or up to 2 tiles away with nothing between you and the target.\n\nAfter a successful hit, the target's [Reach Advantage|Concept.ReachAdvantage] is lost until the attacker waits or ends their turn.\n\nShields can negate some or all of the target's [Reach Advantage|Concept.ReachAdvantage]. Characters who are rooted have their Reach halved. Those without a melee attack have no Reach."
-		de = ""
+		en = "Reach is a depiction of how far a character's attacks can reach, making melee combat easier against targets with shorter reach.\n\n[Melee skill|Concept.MeleeSkill] is increased when attacking opponents with shorter reach, and reduced against opponents with longer reach. Reach has diminishing returns, starting at <n1:int> and dropping by 1 to a minimum of 1. It only applies when attacking a target adjacent to you or up to 2 tiles away with nothing between you and the target.\n\nAfter a successful hit, the target's [Reach Advantage|Concept.ReachAdvantage] is lost until the attacker waits or ends their turn.\n\nShields can negate some or all of the target's [Reach Advantage|Concept.ReachAdvantage]. Characters who are rooted have their Reach halved. Those without a melee attack have no Reach."
+		de = "Die Schlagweite gibt an, wie weit die Angriffe eines Charakters reichen. Sie macht den Nahkampf gegen Ziele mit geringerer Schlagweite leichter.\n\nBei Angriffen auf Gegner mit geringerer Schlagweite ist der Wert [Nahkampf|Concept.MeleeSkill] erhöht, gegen Gegner mit größerer Schlagweite ist er verringert. Jeder weitere Punkt Unterschied zählt dabei weniger: Der erste zählt <n1>, jeder weitere 1 weniger, aber mindestens 1. Das gilt nur bei Angriffen auf Ziele, die an dich angrenzen oder bis zu 2 Felder entfernt sind, wenn nichts zwischen euch steht.\n\nNach einem erfolgreichen Treffer verliert das Ziel seinen [Schlagweiten-Vorteil|Concept.ReachAdvantage], bis der Angreifer wartet oder seinen Zug beendet.\n\nSchilde können den [Schlagweiten-Vorteil|Concept.ReachAdvantage] des Ziels ganz oder teilweise aufheben. Wer festgehalten wird, hat nur die halbe Schlagweite. Wer keinen Nahkampfangriff hat, hat keine Schlagweite."
 	}
 	{
 		en = "Offensive Reach Ignore"
@@ -765,7 +765,7 @@ local pairs = [
 	}
 	{
 		en = "This represents the amount of [Reach Disadvantage|Concept.ReachDisadvantage] that a character can ignore when attacking a target with higher [Reach|Concept.Reach]."
-		de = ""
+		de = "Gibt an, wie viel [Schlagweiten-Nachteil|Concept.ReachDisadvantage] ein Charakter ignoriert, wenn er ein Ziel mit größerer [Schlagweite|Concept.Reach] angreift."
 	}
 	{
 		en = "Defensive Reach Ignore"
@@ -773,7 +773,7 @@ local pairs = [
 	}
 	{
 		en = "This represents the amount of [Reach Disadvantage|Concept.ReachDisadvantage] that a character can ignore when defending against an attacker who has higher [Reach|Concept.Reach]."
-		de = ""
+		de = "Gibt an, wie viel [Schlagweiten-Nachteil|Concept.ReachDisadvantage] ein Charakter ignoriert, wenn er sich gegen einen Angreifer mit größerer [Schlagweite|Concept.Reach] verteidigt."
 	}
 	{
 		en = "Reach Advantage"
@@ -781,7 +781,7 @@ local pairs = [
 	}
 	{
 		en = "A character is considered to have Reach Advantage when their [Reach|Concept.Reach] is greater than that of the other character during an attack. The Reach Advantage in this case refers to the difference in the two characters' [Reach|Concept.Reach] values.\n\nIf a character has a shield equipped, the shield can help negate the Reach Advantage of an attacker, and with the [$ $|Perk+perk_duelist] perk, can also help negate that of a target."
-		de = ""
+		de = "Ein Charakter hat einen Schlagweiten-Vorteil, wenn seine [Schlagweite|Concept.Reach] bei einem Angriff größer ist als die des anderen Charakters. Die Höhe des Schlagweiten-Vorteils ist der Unterschied zwischen den [Schlagweiten|Concept.Reach] der beiden.\n\nEin ausgerüsteter Schild kann helfen, den Schlagweiten-Vorteil eines Angreifers aufzuheben, und mit dem Talent [$ $|Perk+perk_duelist] auch den eines Ziels."
 	}
 	{
 		en = "Reach Disadvantage"
@@ -789,7 +789,7 @@ local pairs = [
 	}
 	{
 		en = "A character is considered to have Reach Disadvantage when their [Reach|Concept.Reach] is lower than that of the other character during an attack. The Reach Disadvantage in this case refers to the difference in the two characters' [Reach|Concept.Reach] values."
-		de = ""
+		de = "Ein Charakter hat einen Schlagweiten-Nachteil, wenn seine [Schlagweite|Concept.Reach] bei einem Angriff geringer ist als die des anderen Charakters. Die Höhe des Schlagweiten-Nachteils ist der Unterschied zwischen den [Schlagweiten|Concept.Reach] der beiden."
 	}
 	{
 		en = "Perk Tier"
@@ -797,7 +797,7 @@ local pairs = [
 	}
 	{
 		en = "[Perks|Concept.Perk] are distributed in a character's perk tree across 7 rows which are known as tiers. A character must have spent at least as many perk points as the tier-1 to be able to access the perks on that tier."
-		de = ""
+		de = "Die [Talente|Concept.Perk] im Talentbaum eines Charakters sind auf 7 Reihen verteilt, die Stufen heißen. Um ein Talent einer Stufe wählen zu können, muss der Charakter mindestens so viele Talentpunkte ausgegeben haben wie die Stufe minus 1."
 	}
 	{
 		en = "Stacking Multiplicatively"
@@ -805,7 +805,7 @@ local pairs = [
 	}
 	{
 		en = "Values can stack multiplicatively or [additively|Concept.StackAdditively]. Multiplicative stacking means that the values are multiplied.\n\nFor example, imagine a value of 100. Two skills that both increase this by 40% and stack multiplicatively increase the value by a total of 1.4 x 1.4 = 1.96 times, so it becomes 100 x 1.96 = 196. Two skills that reduce it by 40% and stack multiplicatively reduce it by (1.0 - 0.4) x (1.0 - 0.4) = 0.36 times, so it becomes 100 x 0.36 = 36.\n\nGenerally, [additive stacking|Concept.StackAdditively] is stronger when reducing a value or when the value is small and multiplicative stacking is stronger when increasing a value or when the value is large."
-		de = ""
+		de = "Werte können multiplikativ oder [additiv|Concept.StackAdditively] verrechnet werden. Multiplikativ bedeutet, dass die Werte miteinander multipliziert werden.\n\nEin Beispiel mit dem Wert 100: Zwei Fähigkeiten, die ihn um je 40% erhöhen und multiplikativ verrechnet werden, erhöhen ihn insgesamt auf das 1,4 x 1,4 = 1,96-Fache, also auf 100 x 1,96 = 196. Zwei Fähigkeiten, die ihn um je 40% verringern und multiplikativ verrechnet werden, verringern ihn auf das (1,0 - 0,4) x (1,0 - 0,4) = 0,36-Fache, also auf 100 x 0,36 = 36.\n\nIn der Regel ist die [additive Verrechnung|Concept.StackAdditively] stärker, wenn ein Wert verringert wird oder klein ist. Die multiplikative Verrechnung ist stärker, wenn ein Wert erhöht wird oder groß ist."
 	}
 	{
 		en = "Stacking Additively"
@@ -813,7 +813,7 @@ local pairs = [
 	}
 	{
 		en = "Values can stack [multiplicatively|Concept.StackMultiplicatively] or additively. Additive stacking means that the values are added.\n\nFor example, imagine a value of 100. Two skills that both increase this by 40% and stack additively increase the value by a total of 1.0 + 0.4 + 0.4 = 1.8 times, so it becomes 100 x 1.8 = 180. Two skills that reduce it by 40% and stack additively reduce it by 1.0 - 0.4 - 0.4 = 0.2 times, so it becomes 100 x 0.2 = 20.\n\nGenerally, additive stacking is stronger when reducing a value or when the value is small and [multiplicative stacking|Concept.StackMultiplicatively] is stronger when increasing a value or when the value is large."
-		de = ""
+		de = "Werte können [multiplikativ|Concept.StackMultiplicatively] oder additiv verrechnet werden. Additiv bedeutet, dass die Werte addiert werden.\n\nEin Beispiel mit dem Wert 100: Zwei Fähigkeiten, die ihn um je 40% erhöhen und additiv verrechnet werden, erhöhen ihn insgesamt auf das 1,0 + 0,4 + 0,4 = 1,8-Fache, also auf 100 x 1,8 = 180. Zwei Fähigkeiten, die ihn um je 40% verringern und additiv verrechnet werden, verringern ihn auf das 1,0 - 0,4 - 0,4 = 0,2-Fache, also auf 100 x 0,2 = 20.\n\nIn der Regel ist die additive Verrechnung stärker, wenn ein Wert verringert wird oder klein ist. Die [multiplikative Verrechnung|Concept.StackMultiplicatively] ist stärker, wenn ein Wert erhöht wird oder groß ist."
 	}
 	{
 		en = "Character Attribute"
@@ -821,7 +821,7 @@ local pairs = [
 	}
 	{
 		en = "Characters in Battle Brothers have various attributes that describe the character's skill and/or aptitude in certain areas. Attributes include: [Hitpoints|Concept.Hitpoints], [Fatigue|Concept.Fatigue], [Resolve|Concept.Bravery], [Initiative|Concept.Initiative] [Melee Skill|Concept.MeleeSkill], [Melee Defense|Concept.MeleeDefense], [Ranged Skill|Concept.RangeSkill] and [Ranged Defense|Concept.RangeDefense].\n\nAs characters gain [experience|Concept.Experience] and [level up|Concept.Level] they can increase their attributes and unlock [perks|Concept.Perk]."
-		de = ""
+		de = "Charaktere in Battle Brothers haben verschiedene Attribute, die ihr Können und ihre Eignung in bestimmten Bereichen beschreiben. Dazu gehören: [Lebenspunkte|Concept.Hitpoints], [Ausdauer|Concept.Fatigue], [Willenskraft|Concept.Bravery], [Initiative|Concept.Initiative], [Nahkampf|Concept.MeleeSkill], [Nahabwehr|Concept.MeleeDefense], [Fernkampf|Concept.RangeSkill] und [Fernabwehr|Concept.RangeDefense].\n\nWenn Charaktere [Erfahrung|Concept.Experience] sammeln und ein [Level|Concept.Level] aufsteigen, können sie ihre Attribute steigern und [Talente|Concept.Perk] freischalten."
 	}
 	{
 		en = "Base Attribute"
@@ -829,7 +829,7 @@ local pairs = [
 	}
 	{
 		en = "A character's [attributes|Concept.CharacterAttribute] can be modified by various means e.g. perks, traits, status effects, equipment etc. The Base value of the attribute is the one that is before any such modifications. See also: [Current Attribute|Concept.CurrentAttribute]."
-		de = ""
+		de = "Die [Attribute|Concept.CharacterAttribute] eines Charakters können auf viele Arten verändert werden, z. B. durch Talente, Eigenschaften, Statuseffekte und Ausrüstung. Das Grund-Attribut ist der Wert vor all diesen Änderungen. Siehe auch: [Aktuelles Attribut|Concept.CurrentAttribute]."
 	}
 	{
 		en = "Current Attribute"
@@ -837,7 +837,7 @@ local pairs = [
 	}
 	{
 		en = "A character's [attributes|Concept.CharacterAttribute] can be modified by various means e.g. perks, traits, status effects, equipment etc. The Current value of the attribute is the one that is after any such modifications. See also: [Base Attribute|Concept.BaseAttribute]."
-		de = ""
+		de = "Die [Attribute|Concept.CharacterAttribute] eines Charakters können auf viele Arten verändert werden, z. B. durch Talente, Eigenschaften, Statuseffekte und Ausrüstung. Das aktuelle Attribut ist der Wert nach all diesen Änderungen. Siehe auch: [Grund-Attribut|Concept.BaseAttribute]."
 	}
 	{
 		en = "Surrounding"
@@ -845,7 +845,7 @@ local pairs = [
 	}
 	{
 		en = "When a character is in the zone of control of multiple hostile characters, he is considered surrounded. Characters attacking a surrounded target in melee gain additional chance to hit. Several perks such as [$ $|Perk+perk_underdog], [$ $|Perk+perk_backstabber] and [$ $|Perk+perk_rf_long_reach] interact with the surrounding mechanic, reducing or increasing its effectiveness."
-		de = ""
+		de = "Steht ein Charakter in der Kontrollzone mehrerer Feinde, gilt er als umzingelt. Wer ein umzingeltes Ziel im Nahkampf angreift, erhält zusätzliche Trefferchance. Mehrere Talente wie [$ $|Perk+perk_underdog], [$ $|Perk+perk_backstabber] und [$ $|Perk+perk_rf_long_reach] beeinflussen das Umzingeln und machen es schwächer oder stärker."
 	}
 	{
 		en = "Fatigue Recovery"
@@ -853,7 +853,7 @@ local pairs = [
 	}
 	{
 		en = "At the start of every turn the [Fatigue|Concept.Fatigue] of a character is reduced by a certain amount. This is known as Fatigue Recovery.\n\nBy default the Fatigue Recovery of player characters is 15, whereas enemies, depending on the enemy type, may have a much higher Fatigue Recovery.\n\nFatigue Recovery may be affected by [perks|Concept.Perk], [traits|Concept.Trait], [status effects|Concept.StatusEffect] and [injuries|Concept.Injury]."
-		de = ""
+		de = "Zu Beginn jedes Zuges sinkt die [Erschöpfung|Concept.Fatigue] eines Charakters um einen bestimmten Wert. Das ist der Erschöpfungs-Abbau.\n\nBei Spielercharakteren beträgt er normalerweise 15. Bei Gegnern kann er je nach Art deutlich höher sein.\n\n[Talente|Concept.Perk], [Eigenschaften|Concept.Trait], [Statuseffekte|Concept.StatusEffect] und [Verletzungen|Concept.Injury] können den Erschöpfungs-Abbau beeinflussen."
 	}
 	{
 		en = "Area of Effect"
@@ -861,7 +861,7 @@ local pairs = [
 	}
 	{
 		en = "Area of Effect (AOE) skills target multiple tiles with their effects instead of only a single tile."
-		de = ""
+		de = "Fähigkeiten mit Flächenwirkung (AOE) wirken auf mehrere Felder statt nur auf ein einziges."
 	}
 	{
 		en = "Fatality"
@@ -869,7 +869,7 @@ local pairs = [
 	}
 	{
 		en = "Fatalities are special forms of death which depict a certain gruesomeness beyond the ordinary. Fatalities include:\n- Decapitation - removing the target's head.\n- Disembowelment - opening up the target's belly to spill the guts.\n- Smashing - smashing the target's head into bits."
-		de = ""
+		de = "Verstümmelungen sind besondere Todesarten, die grausiger ausfallen als gewöhnlich. Dazu gehören:\n- Enthaupten - schlägt dem Ziel den Kopf ab.\n- Ausweiden - schlitzt dem Ziel den Bauch auf, bis die Gedärme herausquellen.\n- Zerschmettern - schlägt den Kopf des Ziels in Stücke."
 	}
 	{
 		en = "Turn"
@@ -877,7 +877,7 @@ local pairs = [
 	}
 	{
 		en = "Combat in battle brothers is turn-based. Each combat consists of a series of [rounds|Concept.Round]. During a round, characters act in turns. A character's position in the turn order is determined by the character's [Initiative|Concept.Initiative] relative to other characters.\n\n[Effects|Concept.StatusEffect] that last a certain number of turns last until the character has started or ended their turn that many times, depending on whether the [effect|Concept.StatusEffect] expires at the start or end of the turn respectively."
-		de = ""
+		de = "Der Kampf in Battle Brothers ist rundenbasiert. Jede Schlacht besteht aus einer Reihe von [Runden|Concept.Round], in denen die Charaktere nacheinander am Zug sind. Die Position in der Zugreihenfolge hängt davon ab, wie hoch die [Initiative|Concept.Initiative] eines Charakters im Vergleich zu den anderen ist.\n\n[Effekte|Concept.StatusEffect], die eine bestimmte Anzahl von Zügen anhalten, enden, sobald der Charakter so viele Züge begonnen oder beendet hat. Was davon zählt, hängt davon ab, ob der [Effekt|Concept.StatusEffect] zu Beginn oder am Ende des Zuges abläuft."
 	}
 	{
 		en = "Round"
@@ -885,7 +885,7 @@ local pairs = [
 	}
 	{
 		en = "Combat in battle brothers is turn-based. Each combat consists of a series of rounds. During a round, characters act in [turns|Concept.Turn]. A round ends when all characters have ended their [turns|Concept.Turn]."
-		de = ""
+		de = "Der Kampf in Battle Brothers ist rundenbasiert. Jede Schlacht besteht aus einer Reihe von Runden, in denen die Charaktere nacheinander am [Zug|Concept.Turn] sind. Eine Runde endet, wenn alle Charaktere ihren [Zug|Concept.Turn] beendet haben."
 	}
 	{
 		en = "Zone of Control"
@@ -893,7 +893,7 @@ local pairs = [
 	}
 	{
 		en = "Most melee characters exert Zone of Control on their surrounding tiles. Trying to move out of enemy Zone of Control will trigger one free attack from each controlling enemy until the first attack hit or every attack missed. A hit will cancel the movement."
-		de = ""
+		de = "Die meisten Nahkämpfer üben eine Kontrollzone auf die angrenzenden Felder aus. Wer eine feindliche Kontrollzone verlassen will, löst bei jedem Gegner, der sie ausübt, einen Gelegenheits-Angriff aus, bis der erste trifft oder alle verfehlt haben. Ein Treffer bricht den Bewegungsversuch ab."
 	}
 	{
 		en = "Bag Slots"
@@ -902,8 +902,8 @@ local pairs = [
 	{
 		// BagSlots = ::MSU.Class.BasicTooltip("Bag Slots", ::Reforged.Mod.Tooltips.parseString("Bag slots can be used to store additional weapons or utility items for use during combat. Every character has " + ::new("scripts/items/item_container").getUnlockedBagSlots() + " bag slots by default and can have a maximum of " + ::Const.ItemSlotSpaces[::Const.ItemSlot.Bag] + ".")),
 		mode = "pattern"
-		en = "Bag slots can be used to store additional weapons or utility items for use during combat. Every character has <::new(scripts/items/item_container).getUnlockedBagSlots()> bag slots by default and can have a maximum of <::Const.ItemSlotSpaces[::Const.ItemSlot.Bag]>."
-		de = ""
+		en = "Bag slots can be used to store additional weapons or utility items for use during combat. Every character has <n1:int> bag slots by default and can have a maximum of <n2:int>."
+		de = "Taschenplätze bieten Platz für weitere Waffen und nützliche Gegenstände, die im Kampf eingesetzt werden können. Jeder Charakter hat normalerweise <n1> Taschenplätze und kann höchstens <n2> haben."
 	}
 	{
 		en = "Hybrid Weapon"
@@ -911,7 +911,7 @@ local pairs = [
 	}
 	{
 		en = "Hybrid Weapons are weapons with two or more weapon types. Non-Hybrid Weapons have only one weapon type."
-		de = ""
+		de = "Hybridwaffen sind Waffen mit zwei oder mehr Waffentypen. Alle anderen Waffen haben nur einen Waffentyp."
 	}
 	{
 		en = "Trait"
@@ -919,7 +919,7 @@ local pairs = [
 	}
 	{
 		en = "Characters can have several traits that are semi-permanent and represent aspects of their personality. Traits are different from [perks|Concept.Perk] and cannot be learned through [experience|Concept.Experience] or [level-ups|Concept.Level]. Traits can give various bonuses or maluses for example: [$ $|Skill+huge_trait] and [$ $|Skill+tiny_trait]."
-		de = ""
+		de = "Charaktere können mehrere Eigenschaften haben. Sie sind nahezu permanent und zeigen Seiten ihrer Persönlichkeit. Anders als [Talente|Concept.Perk] lassen sie sich nicht durch [Erfahrung|Concept.Experience] oder [Levelaufstiege|Concept.Level] erlernen. Eigenschaften können verschiedene Vor- und Nachteile haben, zum Beispiel: [$ $|Skill+huge_trait] und [$ $|Skill+tiny_trait]."
 	}
 	// FILE: mod_reforged/msu_systems/tooltips.nut
 	{
