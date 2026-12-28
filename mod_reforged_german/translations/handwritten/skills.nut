@@ -1,0 +1,289 @@
+local rosetta = ::ReforgedGerman.Rosetta;
+local pairs = [
+	// FILE: mod_reforged/hooks/skills/actives/fire_handgonne_skill.nut
+	// The second sentence is appended to a line from MSU's getRangedTooltip(). Without a period at the end, unlike in vanilla
+	{
+		mode = "pattern"
+		en = "Has <v1:val_tag> chance to hit, and <v2:val_tag> per tile of distance. This chance is unaffected by objects or characters in the line of fire"
+		de = "<v1> Trefferchance und <v2> pro Feld Entfernung. Hindernisse und Charaktere in der Schusslinie haben darauf keinen Einfluss"
+	}
+	// FILE: mod_reforged/hooks/skills/racial/flesh_golem_racial.nut
+	// The end of the line about moving costs, with its space. It has the link, so it is translated separately
+	{
+		en = " [Action Points|Concept.ActionPoints] per tile"
+		de = " [Aktionspunkte|Concept.ActionPoints] pro Feld"
+	}
+	// FILE: scripts/skills/actives/rf_command_skill.nut
+	// The log line is built from two pieces. The extractor only finds them separately
+	{
+		mode = "pattern"
+		en = "<n1:str_tag> uses Command on <n2:str_tag>"
+		de = "<n1> setzt 'Befehlen' bei <n2> ein"
+	}
+	// FILE: scripts/skills/actives/rf_dynamic_duo_shuffle_skill.nut, rf_gain_ground_skill.nut, rf_move_under_cover_skill.nut, rf_passing_step_skill.nut
+	// The cost line outside of battle is built from two pieces. The values are "+0" or a colored number, so :str
+	{
+		mode = "pattern"
+		en = "Costs <ap:str> [Action Point(s)|Concept.ActionPoints] and builds <fatigue:str> [Fatigue|Concept.Fatigue] compared to the movement costs of the starting tile"
+		de = "Kostet <ap> [Aktionspunkte|Concept.ActionPoints] und verursacht <fatigue> [Erschöpfung|Concept.Fatigue] im Vergleich zu den Bewegungskosten des Startfelds"
+	}
+	{
+		mode = "pattern"
+		en = "Costs <ap:str> [Action Points|Concept.ActionPoints] and builds <fatigue:str> [Fatigue|Concept.Fatigue] compared to the movement costs of the starting tile"
+		de = "Kostet <ap> [Aktionspunkte|Concept.ActionPoints] und verursacht <fatigue> [Erschöpfung|Concept.Fatigue] im Vergleich zu den Bewegungskosten des Startfelds"
+	}
+	// FILE: scripts/skills/actives/rf_passing_step_skill.nut
+	// Built from up to three pieces. Fencer removes the damage type, Blade Dancer the free offhand. The two spaces are in the English text
+	{
+		mode = "pattern"
+		en = "<open:tag>Requires a cutting attack from a double-gripped or two-handed sword<close:tag>"
+		de = "<open>Erfordert einen Hiebangriff mit einem zweihändigen oder im Doppelgriff geführten Schwert<close>"
+	}
+	{
+		mode = "pattern"
+		en = "<open:tag>Requires an attack from a double-gripped or two-handed sword<close:tag>"
+		de = "<open>Erfordert einen Angriff mit einem zweihändigen oder im Doppelgriff geführten Schwert<close>"
+	}
+	{
+		mode = "pattern"
+		en = "<open:tag>Requires a cutting attack from a  sword<close:tag>"
+		de = "<open>Erfordert einen Hiebangriff mit einem Schwert<close>"
+	}
+	{
+		mode = "pattern"
+		en = "<open:tag>Requires an attack from a  sword<close:tag>"
+		de = "<open>Erfordert einen Angriff mit einem Schwert<close>"
+	}
+	// FILE: mod_reforged/inherit_helper.nut (rf_sling_acid_flask_skill.nut, rf_sling_daze_bomb_skill.nut, ...)
+	// Vanilla's throwing skills, in whose names and descriptions Reforged replaces "throw" with "sling"
+	{
+		en = "Sling Acid Flask"
+		de = "Säureflasche schleudern"
+	}
+	{
+		en = "Sling a flask of acid towards a target, where it will shatter and spray its contents. The acid will slowly corrode away any armor of those hit - friend and foe alike."
+		de = "Schleudere eine Flasche Säure auf ein Ziel, wo sie zerspringt und ihren Inhalt verspritzt. Die Säure zerfrisst nach und nach die Rüstung aller Getroffenen, Freund wie Feind."
+	}
+	{
+		en = "Sling Flash Pot"
+		de = "Blendbombe schleudern"
+	}
+	{
+		en = "Sling a pot filled with mysterious powders that react violently on impact to create a bright flash and loud bang, and will daze anyone close by - friend and foe alike"
+		de = "Schleudere eine Bombe voll geheimnisvoller Pulver, die beim Aufprall mit grellem Blitz und lautem Knall explodiert und alle in der Nähe benommen macht, Freund wie Feind"
+	}
+	{
+		en = "Sling Fire Pot"
+		de = "Feuerbombe schleudern"
+	}
+	{
+		en = "Ignite and sling a pot filled with highly flammable liquids towards a target, where it will shatter and set the area ablaze. Anyone ending their turn inside the burning area will catch fire and take damage - friend and foe alike."
+		de = "Entzünde und schleudere eine Bombe voll leicht entflammbarer Flüssigkeit auf ein Ziel, wo sie zerspringt und die Umgebung in Brand setzt. Wer seinen Zug in den Flammen beendet, fängt Feuer und erleidet Schaden, Freund wie Feind."
+	}
+	{
+		en = "Sling Blessed Water"
+		de = "Weihwasser schleudern"
+	}
+	{
+		en = "Sling a flask of blessed water towards a target, where it will shatter and spray its contents. The blessed water will burn the undead, but will not affect other targets."
+		de = "Schleudere eine Flasche Weihwasser auf ein Ziel, wo sie zerspringt und ihren Inhalt verspritzt. Das Weihwasser verbrennt Untote, hat auf andere Ziele aber keine Wirkung."
+	}
+	{
+		en = "Sling Smoke Pot"
+		de = "Rauchbombe schleudern"
+	}
+	{
+		en = "Sling a pot filled with substances that upon impact will quickly create a dense cloud."
+		de = "Schleudere eine Bombe, deren Inhalt beim Aufprall schnell eine dichte Rauchwolke erzeugt."
+	}
+	// FILE: scripts/skills/actives/rf_wail_skill.nut
+	// Same code as in rf_ancestral_summons_skill.nut, so the extractor only lists it there. getName() is already German
+	{
+		mode = "pattern"
+		en = "<n1:str_tag> uses Wehklagen"
+		de = "<n1> setzt 'Wehklagen' ein"
+	}
+	// FILE: scripts/skills/effects/rf_between_the_eyes_effect.nut
+	// The chance is built separately. The second variant appears once the character is known
+	{
+		mode = "pattern"
+		en = "The next melee attack has a chance equal to <v1:val_tag> of [Melee Skill|Concept.MeleeSkill] to hit the head and deals <v2:val_tag> <more:word> damage on a such a hit"
+		de = "Der nächste Nahkampfangriff trifft den Kopf mit einer Chance, die <v1> des Werts [Nahkampf|Concept.MeleeSkill] entspricht, und verursacht dabei <v2> <more:t> Schaden"
+	}
+	{
+		mode = "pattern"
+		en = "The next melee attack has a <v1:val_tag> chance to hit the head and deals <v2:val_tag> <more:word> damage on a such a hit"
+		de = "<v1> Chance, mit dem nächsten Nahkampfangriff den Kopf zu treffen. Ein solcher Treffer verursacht <v2> <more:t> Schaden"
+	}
+	// FILE: scripts/skills/effects/rf_unnerving_presence_effect.nut
+	// " with -10 Resolve" is built separately
+	{
+		mode = "pattern"
+		en = "Characters ending their [turn|Concept.Turn] adjacent to you receive a mental [morale check|Concept.Morale] with <v1:val_tag> [Resolve|Concept.Bravery]"
+		de = "Löst bei jedem, der seinen [Zug|Concept.Turn] angrenzend an dich beendet, eine geistige [Moralprobe|Concept.Morale] mit <v1> [Willenskraft|Concept.Bravery] aus"
+	}
+	// FILE: scripts/skills/special/rf_direct_damage_limiter.nut
+	// ", with a 10% chance of ..." is appended to the damage line of vanilla skills. The second one is Decapitate
+	{
+		mode = "pattern"
+		en = "Inflicts <v1:val_tag> - <v2:val_tag> damage to hitpoints, of which <v3:val_tag> - <v4:val_tag> can ignore armor, with a <v5:val_tag> chance of completely ignoring armor"
+		de = "Verursacht <v1> - <v2> Schaden an Lebenspunkten, davon bis zu <v4> durch Rüstung hindurch, mit <v5> Chance, die Rüstung vollständig zu ignorieren"
+	}
+	{
+		mode = "pattern"
+		en = "Inflicts <v1:val_tag> - <v2:val_tag> damage depending on how wounded the target already is, of which <v3:val_tag> - <v4:val_tag> can ignore armor, with a <v5:val_tag> chance of completely ignoring armor"
+		de = "Verursacht <v1> - <v2> Schaden, je nachdem, wie schwer das Ziel bereits verwundet ist, davon bis zu <v4> durch Rüstung hindurch, mit <v5> Chance, die Rüstung vollständig zu ignorieren"
+	}
+	// FILE: scripts/skills/special/rf_polearm_adjacency.nut
+	// " excluding 2 enemies" is built separately
+	{
+		mode = "pattern"
+		en = "<v1:val_tag> chance to hit per adjacent enemy with lower [Reach|Concept.Reach] than you"
+		de = "<v1> Trefferchance pro angrenzendem Gegner mit geringerer [Schlagweite|Concept.Reach] als deiner"
+	}
+	{
+		mode = "pattern"
+		en = "<v1:val_tag> chance to hit per adjacent enemy with lower [Reach|Concept.Reach] than you excluding <n1:int> enemies"
+		de = "<v1> Trefferchance pro angrenzendem Gegner mit geringerer [Schlagweite|Concept.Reach] als deiner, abzüglich <n1> Gegner"
+	}
+	{
+		mode = "pattern"
+		en = "<v1:val_tag> chance to hit per adjacent ally"
+		de = "<v1> Trefferchance pro angrenzendem Verbündeten"
+	}
+	{
+		plural = "n"
+		en = "<v1:val_tag> chance to hit per adjacent ally excluding <n:int> allies"
+		n1 = "<v1> Trefferchance pro angrenzendem Verbündeten, abzüglich <n> Verbündetem"
+		n2 = "<v1> Trefferchance pro angrenzendem Verbündeten, abzüglich <n> Verbündeten"
+	}
+	// FILE: scripts/skills/special/rf_reach.nut
+	// getName() appends the value
+	{
+		mode = "pattern"
+		en = "Reach (<n:int>)"
+		de = "Schlagweite (<n>)"
+	}
+	{
+		en = "Reach (Irrelevant)"
+		de = "Schlagweite (irrelevant)"
+	}
+	// FILE: mod_reforged/hooks/skills/skill.nut
+	// Reforged puts the number in front of vanilla's line. It does the same with the name of the skill, which is already German
+	{
+		mode = "pattern"
+		en = "<v1:str_tag>Too close"
+		de = "<v1>Zu nah"
+	}
+	// FILE: mod_reforged/hooks/skills/special/double_grip.nut
+	// A pattern for any name would also catch other texts with parentheses
+	{
+		en = "Double Grip (Southern Sword)"
+		de = "Doppelgriff (Südländisches Schwert)"
+	}
+	{
+		en = "Double Grip (Fencing Sword)"
+		de = "Doppelgriff (Fechtschwert)"
+	}
+	{
+		mode = "pattern"
+		en = "Double Grip (<weapon:str>)"
+		de = "Doppelgriff (<weapon:t?>)"
+	}
+	// FILE: mod_reforged/hooks/skills/backgrounds/character_background.nut
+	// Patterns can't contain "<div", so the HTML around the text is captured
+	{
+		mode = "pattern"
+		en = "<div:str>Projection of this character's [base|Concept.BaseAttribute] [attributes|Concept.CharacterAttribute] at [level|Concept.Level] <n1:int> including the effects of traits and [permanent injuries|Concept.InjuryPermanent].<end:str>"
+		de = "<div>Prognose der [Grund-Attribute|Concept.BaseAttribute] dieses Charakters auf [Level|Concept.Level] <n1>, einschließlich der Wirkung von Eigenschaften und [permanenten Verletzungen|Concept.InjuryPermanent].<end>"
+	}
+	{
+		mode = "pattern"
+		en = "<div:str>Base Attribute Ranges for this Background:<end:str>"
+		de = "<div>Grund-Attribute dieses Hintergrunds:<end>"
+	}
+	// FILE: scripts/skills/perks/perk_rf_combo.nut
+	{
+		mode = "pattern"
+		en = "Skills cost <v1:val_tag> [Action Point(s)|Concept.ActionPoints] to a minimum of <n1:int>"
+		de = "Fähigkeiten kosten <v1> [Aktionspunkte|Concept.ActionPoints], mindestens aber <n1>"
+	}
+	// FILE: scripts/skills/perks/perk_rf_phalanx.nut
+	// Some enemies don't need a piercing attack
+	{
+		mode = "pattern"
+		en = "<v1:val_tag> [Reach|Concept.Reach] when defending or attacking with a piercing attack"
+		de = "<v1> [Schlagweite|Concept.Reach] bei Abwehr und bei Stichangriffen"
+	}
+	{
+		mode = "pattern"
+		en = "<v1:val_tag> [Reach|Concept.Reach] when defending or attacking"
+		de = "<v1> [Schlagweite|Concept.Reach] bei Abwehr und Angriff"
+	}
+	// FILE: scripts/skills/perks/perk_rf_sanguinary.nut
+	// Some enemies need no cleaver, or neither a cleaver nor a cutting attack
+	{
+		plural = "n"
+		en = "The next <n:int> Cutting attack(s) during your [turn|Concept.Turn] from a Cleaver will recover <v1:val_tag> [Action Points|Concept.ActionPoints] if they cause a fatality"
+		n1 = "Der nächste Hiebangriff mit einem Hackmesser in deinem [Zug|Concept.Turn] gibt dir <v1> [Aktionspunkte|Concept.ActionPoints] zurück, wenn er einen Gegner verstümmelt"
+		n2 = "Die nächsten <n> Hiebangriffe mit einem Hackmesser in deinem [Zug|Concept.Turn] geben dir je <v1> [Aktionspunkte|Concept.ActionPoints] zurück, wenn sie einen Gegner verstümmeln"
+	}
+	{
+		plural = "n"
+		en = "The next <n:int> Cutting attack(s) during your [turn|Concept.Turn] will recover <v1:val_tag> [Action Points|Concept.ActionPoints] if they cause a fatality"
+		n1 = "Der nächste Hiebangriff in deinem [Zug|Concept.Turn] gibt dir <v1> [Aktionspunkte|Concept.ActionPoints] zurück, wenn er einen Gegner verstümmelt"
+		n2 = "Die nächsten <n> Hiebangriffe in deinem [Zug|Concept.Turn] geben dir je <v1> [Aktionspunkte|Concept.ActionPoints] zurück, wenn sie einen Gegner verstümmeln"
+	}
+	{
+		plural = "n"
+		en = "The next <n:int> attack(s) during your [turn|Concept.Turn] will recover <v1:val_tag> [Action Points|Concept.ActionPoints] if they cause a fatality"
+		n1 = "Der nächste Angriff in deinem [Zug|Concept.Turn] gibt dir <v1> [Aktionspunkte|Concept.ActionPoints] zurück, wenn er einen Gegner verstümmelt"
+		n2 = "Die nächsten <n> Angriffe in deinem [Zug|Concept.Turn] geben dir je <v1> [Aktionspunkte|Concept.ActionPoints] zurück, wenn sie einen Gegner verstümmeln"
+	}
+	// FILE: scripts/skills/perks/perk_rf_survival_instinct.nut
+	// getName() appends the stacks, without a space
+	{
+		mode = "pattern"
+		en = "Survival Instinct(x<n1:int> hits, x<n2:int> misses)"
+		de = "Überlebenswille (x<n1> getroffen, x<n2> verfehlt)"
+	}
+	{
+		mode = "pattern"
+		en = "Survival Instinct(x<n1:int> hits)"
+		de = "Überlebenswille (x<n1> getroffen)"
+	}
+	{
+		mode = "pattern"
+		en = "Survival Instinct(x<n1:int> misses)"
+		de = "Überlebenswille (x<n1> verfehlt)"
+	}
+	// FILE: scripts/skills/perks/perk_rf_swift_stabs.nut
+	// Some enemies need no dagger, or neither a dagger nor a piercing attack. The space at the start is in the English text
+	{
+		mode = "pattern"
+		en = " piercing dagger attacks cost <v1:val_tag> [Action Point(s)|Concept.ActionPoints] to a minimum of <n1:int>"
+		de = "Stichangriffe mit einem Dolch kosten <v1> [Aktionspunkte|Concept.ActionPoints], mindestens aber <n1>"
+	}
+	{
+		mode = "pattern"
+		en = " piercing attacks cost <v1:val_tag> [Action Point(s)|Concept.ActionPoints] to a minimum of <n1:int>"
+		de = "Stichangriffe kosten <v1> [Aktionspunkte|Concept.ActionPoints], mindestens aber <n1>"
+	}
+	{
+		mode = "pattern"
+		en = "Attacks cost <v1:val_tag> [Action Point(s)|Concept.ActionPoints] to a minimum of <n1:int>"
+		de = "Angriffe kosten <v1> [Aktionspunkte|Concept.ActionPoints], mindestens aber <n1>"
+	}
+	// FILE: scripts/skills/perks/perk_rf_tempo.nut
+	{
+		mode = "pattern"
+		en = "Sword attacks build up <v1:val_tag> <more:word> [Fatigue|Concept.Fatigue]"
+		de = "Angriffe mit einem Schwert verursachen <v1> <more:t> [Erschöpfung|Concept.Fatigue]"
+	}
+	{
+		mode = "pattern"
+		en = "Attacks build up <v1:val_tag> <more:word> [Fatigue|Concept.Fatigue]"
+		de = "Angriffe verursachen <v1> <more:t> [Erschöpfung|Concept.Fatigue]"
+	}
+]
+::Rosetta.add(rosetta, pairs);
