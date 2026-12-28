@@ -7,24 +7,24 @@ local pairs = [
 	// FILE: scripts/skills/backgrounds/rf_old_swordmaster_background.nut
 	{
 		en = "Old Swordmaster"
-		de = ""
+		de = "Alter Schwertmeister"
 	}
 	// FILE: scripts/skills/backgrounds/rf_renowned_swordmaster_background.nut
 	{
 		en = "Renowned Swordmaster"
-		de = ""
+		de = "Berühmter Schwertmeister"
 	}
 	{
 		en = "the Legend"
-		de = ""
+		de = "die Legende"
 	}
 	{
 		en = "the Singing Blade"
-		de = ""
+		de = "die Singende Klinge"
 	}
 	{
 		en = "the Master"
-		de = ""
+		de = "der Meister"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
