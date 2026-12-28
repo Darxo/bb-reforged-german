@@ -8,8 +8,8 @@ local pairs = [
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorPositive("+10%") + " chance to hit with [$ $|Item+butchers_cleaver]")
 		mode = "pattern"
-		en = "<::MSU.Text.colorPositive(+10%)> chance to hit with [$ $|Item+butchers_cleaver]"
-		de = ""
+		en = "<v1:val_tag> chance to hit with [$ $|Item+butchers_cleaver]"
+		de = "<v1> Trefferchance mit [$ $|Item+butchers_cleaver]"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/character_background.nut
 	{
@@ -62,50 +62,50 @@ local pairs = [
 	// FILE: mod_reforged/hooks/skills/backgrounds/executioner_background.nut
 	{
 		en = "Has the [$ $|Perk+perk_coup_de_grace] perk permanently for free"
-		de = ""
+		de = "Hat permanent und kostenlos das Talent [$ $|Perk+perk_coup_de_grace]"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/farmhand_background.nut
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorPositive("+10%") + " chance to hit with [$ $|Item+pitchfork] and " + ::MSU.Text.colorPositive("+5%") + " chance to hit with [$ $|Item+hooked_blade]")
 		mode = "pattern"
-		en = "<::MSU.Text.colorPositive(+10%)> chance to hit with [$ $|Item+pitchfork] and <::MSU.Text.colorPositive(+5%)> chance to hit with [$ $|Item+hooked_blade]"
-		de = ""
+		en = "<v1:val_tag> chance to hit with [$ $|Item+pitchfork] and <v2:val_tag> chance to hit with [$ $|Item+hooked_blade]"
+		de = "<v1> Trefferchance mit [$ $|Item+pitchfork] und <v2> Trefferchance mit [$ $|Item+hooked_blade]"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/hedge_knight_background.nut
 	{
 		en = "Has access to the [$ $|Perk+perk_lone_wolf] [perk|Concept.Perk] at tier 1 of the perk tree"
-		de = ""
+		de = "Hat auf Stufe 1 des Talentbaums Zugang zum [Talent|Concept.Perk] [$ $|Perk+perk_lone_wolf]"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/lumberjack_background.nut
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorPositive("+10%") + " chance to hit with [$ $|Item+woodcutters_axe] and [$ $|Item+hatchet]")
 		mode = "pattern"
-		en = "<::MSU.Text.colorPositive(+10%)> chance to hit with [$ $|Item+woodcutters_axe] and [$ $|Item+hatchet]"
-		de = ""
+		en = "<v1:val_tag> chance to hit with [$ $|Item+woodcutters_axe] and [$ $|Item+hatchet]"
+		de = "<v1> Trefferchance mit [$ $|Item+woodcutters_axe] und [$ $|Item+hatchet]"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/miner_background.nut
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorPositive("+10%") + " chance to hit with [$ $|Item+pickaxe]")
 		mode = "pattern"
-		en = "<::MSU.Text.colorPositive(+10%)> chance to hit with [$ $|Item+pickaxe]"
-		de = ""
+		en = "<v1:val_tag> chance to hit with [$ $|Item+pickaxe]"
+		de = "<v1> Trefferchance mit [$ $|Item+pickaxe]"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/regent_in_absentia_background.nut
 	{
 		en = "Has the [$ $|Perk+perk_rf_family_pride] perk permanently for free"
-		de = ""
+		de = "Hat permanent und kostenlos das Talent [$ $|Perk+perk_rf_family_pride]"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/shepherd_background.nut
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorPositive("+10%") + " chance to hit with slings")
 		mode = "pattern"
-		en = "<::MSU.Text.colorPositive(+10%)> chance to hit with slings"
-		de = ""
+		en = "<v1:val_tag> chance to hit with slings"
+		de = "<v1> Trefferchance mit Schleudern"
 	}
 	// FILE: mod_reforged/hooks/skills/backgrounds/swordmaster_background.nut
 	{
 		en = "Has the [$ $|Perk+perk_mastery_sword] perk permanently for free"
-		de = ""
+		de = "Hat permanent und kostenlos das Talent [$ $|Perk+perk_mastery_sword]"
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
