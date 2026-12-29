@@ -113,6 +113,44 @@ local pairs = [
 		en = "<v1:val_tag> to be hit by <skill:str>"
 		de = "<v1> Chance, von <skill:t?> getroffen zu werden"
 	}
+	// FILE: mod_reforged/msu_systems/tooltips.nut
+	// The names of the options stay English, because Rosetta doesn't translate them in the settings either
+	{	// The code joins the name of the option and its description
+		en = "Overlay: Labels next to opponents."
+		de = "Overlay: Beschriftungen neben den Gegnern."
+	}
+	{	// The code joins the name of the option and its description, variant with a color (active option)
+		mode = "pattern"
+		en = "<open:tag>Overlay: Labels next to opponents.<close:tag>"
+		de = "<open>Overlay: Beschriftungen neben den Gegnern.<close>"
+	}
+	{	// The code joins the name of the option and its description
+		en = "Overlay + Tooltip: Labels next to opponents and a list in the tile tooltip during movement preview."
+		de = "Overlay + Tooltip: Beschriftungen neben den Gegnern und eine Liste im Tooltip des Felds, während du eine Bewegung planst."
+	}
+	{	// The code joins the name of the option and its description, variant with a color (active option)
+		mode = "pattern"
+		en = "<open:tag>Overlay + Tooltip: Labels next to opponents and a list in the tile tooltip during movement preview.<close:tag>"
+		de = "<open>Overlay + Tooltip: Beschriftungen neben den Gegnern und eine Liste im Tooltip des Felds, während du eine Bewegung planst.<close>"
+	}
+	{	// The code joins the name of the option and its description
+		en = "Tooltip: A list in the tile tooltip during movement preview."
+		de = "Tooltip: Eine Liste im Tooltip des Felds, während du eine Bewegung planst."
+	}
+	{	// The code joins the name of the option and its description, variant with a color (active option)
+		mode = "pattern"
+		en = "<open:tag>Tooltip: A list in the tile tooltip during movement preview.<close:tag>"
+		de = "<open>Tooltip: Eine Liste im Tooltip des Felds, während du eine Bewegung planst.<close>"
+	}
+	{	// The code joins the name of the option and its description
+		en = "Off: No hit chances are shown."
+		de = "Off: Es werden keine Trefferchancen angezeigt."
+	}
+	{	// The code joins the name of the option and its description, variant with a color (active option)
+		mode = "pattern"
+		en = "<open:tag>Off: No hit chances are shown.<close:tag>"
+		de = "<open>Off: Es werden keine Trefferchancen angezeigt.<close>"
+	}
 	// FILE: mod_reforged/hooks/ui/screens/tooltip/tooltip_events.nut
 	// The longer lines must come first
 	{	// Reforged joins the line from up to two chances and " (next turn)", variant with everything
