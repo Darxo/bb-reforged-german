@@ -629,7 +629,7 @@ local pairs = [
 	}
 	{
 		en = "A well-placed gouging attack that is likely to inflict debilitating [injuries|Concept.InjuryTemporary]."
-		de = "Ein gut gesetzter Angriff, der das Ziel zerfurcht und wahrscheinlich verkrüppelnde [Verletzungen|Concept.InjuryTemporary] verursacht."
+		de = "Ein gut gesetzter Angriff, der das Ziel zerfurcht und wahrscheinlich schwere [Verletzungen|Concept.InjuryTemporary] verursacht."
 	}
 	{
 		en = "Cut down"

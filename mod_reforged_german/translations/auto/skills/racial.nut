@@ -88,7 +88,7 @@ local pairs = [
 		// text = ::Reforged.Mod.Tooltips.parseString("The [threshold|Concept.InjuryThreshold] to sustain [injuries|Concept.InjuryTemporary] on getting hit is increased by " + ::MSU.Text.colorPositive("25%"))
 		mode = "pattern"
 		en = "The [threshold|Concept.InjuryThreshold] to sustain [injuries|Concept.InjuryTemporary] on getting hit is increased by <v1:val_tag>"
-		de = "Erhöht die [Schwelle|Concept.InjuryThreshold], ab der Treffer [Verletzungen|Concept.InjuryTemporary] verursachen, um <v1>"
+		de = "Die [Schwelle|Concept.InjuryThreshold], ab der Treffer bei diesem Charakter [Verletzungen|Concept.InjuryTemporary] verursachen, steigt um <v1>"
 	}
 	// FILE: scripts/skills/racial/rf_zombie_racial.nut
 	{
