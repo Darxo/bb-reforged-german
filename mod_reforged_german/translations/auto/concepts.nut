@@ -11,7 +11,7 @@ local pairs = [
 	}
 	{
 		en = "Misc"
-		de = ""
+		de = "Verschiedenes"
 	}
 	{
 		en = "One Ingredient Available"
@@ -31,23 +31,23 @@ local pairs = [
 	}
 	{
 		en = "Blueprints Visible When"
-		de = ""
+		de = "Rezepte sichtbar, wenn"
 	}
 	{
 		en = "Crafting Recipes in the Taxidermist will be displayed when this condition is met.\nNote that individual Blueprints (like Snake Oil) may still have custom rules preventing them from being shown.\n\n'Vanilla' means that the visibility behavior is unchanged from how it works in the base game."
-		de = ""
+		de = "In der Trophäenwerkstatt werden Rezepte angezeigt, sobald diese Bedingung erfüllt ist.\nEinzelne Rezepte (wie Schlangenöl) können trotzdem durch eigene Regeln verborgen bleiben.\n\n'Vanilla' bedeutet, dass die Rezepte genauso angezeigt werden wie im Grundspiel."
 	}
 	{
 		en = "Confirm Skill Use"
-		de = ""
+		de = "Einsatz von Fähigkeiten bestätigen"
 	}
 	{
 		en = "If enabled, skills that are normally used immediately (e.g. Shieldwall, Rally) will instead require you to target your character. This allows you to preview Action Point and Fatigue costs and the predicted affordability of other skills. Hold the 'Confirm Skill Use' key (default Ctrl) to bypass this and use the skill immediately.\n\nIf disabled, these skills are used immediately as in vanilla, but the keybind can be used to preview them and require confirmation."
-		de = ""
+		de = "Wenn aktiviert, musst du bei Fähigkeiten, die normalerweise sofort eingesetzt werden (z. B. Schildwall, Eint die Mannen), erst deinen Charakter als Ziel anklicken. So siehst du vorab, wie viele Aktionspunkte und wie viel Erschöpfung sie kosten und welche anderen Fähigkeiten du dir danach noch leisten kannst. Halte die Taste 'Einsatz von Fähigkeiten bestätigen' (Standard: Strg) gedrückt, um das zu umgehen und die Fähigkeit sofort einzusetzen.\n\nWenn deaktiviert, werden diese Fähigkeiten wie in Vanilla sofort eingesetzt. Mit der Taste kannst du dann die Vorschau anzeigen und eine Bestätigung verlangen."
 	}
 	{
 		en = "Contracts"
-		de = ""
+		de = "Aufträge"
 	}
 	{
 		en = "Disabled"
@@ -63,43 +63,43 @@ local pairs = [
 	}
 	{
 		en = "Skip Contracts To"
-		de = ""
+		de = "Aufträge überspringen bis"
 	}
 	{
 		en = "Allows you to save some time by skipping to a certain screen when opening a contract in settlements.\n\nDisabled: Same behavior as vanilla, you have to click through all of the contract's screens.\n\nNegotiation: Skip the introduction screens and go straight to the negotiation.\n\nOverview: Skip to the final screen in the contract where you can accept or reject it. With this option, you will no longer be able to manually negotiate contracts."
-		de = ""
+		de = "Spart etwas Zeit: Öffnest du in einer Siedlung einen Auftrag, geht es direkt zu einem bestimmten Bildschirm.\n\nDisabled: Wie in Vanilla klickst du dich durch alle Bildschirme des Auftrags.\n\nNegotiation: Überspringt die Einleitung und geht direkt zur Verhandlung.\n\nOverview: Geht zum letzten Bildschirm, auf dem du den Auftrag annehmen oder ablehnen kannst. Damit kannst du nicht mehr selbst verhandeln."
 	}
 	{
 		en = "Auto-Negotiate Attempts"
-		de = ""
+		de = "Automatische Verhandlungen"
 	}
 	{
 		en = "When clicking on contracts in settlements, auto-negotiate them this many times for more payment. This process will stop as soon as the employer rejects a negotiation attempt (i.e. did not increase his offer), or the negotiations fail."
-		de = ""
+		de = "Klickst du in einer Siedlung auf einen Auftrag, wird so oft automatisch um eine höhere Bezahlung verhandelt. Das endet, sobald der Auftraggeber einen Versuch ablehnt (also sein Angebot nicht erhöht) oder die Verhandlungen scheitern."
 	}
 	{
 		en = "Tooltips"
-		de = ""
+		de = "Tooltips"
 	}
 	{
 		en = "Character Screen"
-		de = ""
+		de = "Charakterbildschirm"
 	}
 	{
 		en = "Show Attribute Projection"
-		de = ""
+		de = "Attribut-Prognose anzeigen"
 	}
 	{
 		en = "If enabled, the character background tooltip will display projected attribute values, estimating how much each attribute could grow if all level-ups are invested into that attribute."
-		de = ""
+		de = "Wenn aktiviert, enthält der Tooltip des Hintergrunds eine Prognose der Attribute. Sie schätzt, wie weit jedes Attribut wachsen könnte, wenn jede Attribut-Steigerung in dieses eine Attribut fließt."
 	}
 	{
 		en = "Show Base Attribute Ranges (Hiring)"
-		de = ""
+		de = "Grund-Attribute anzeigen (Anheuern)"
 	}
 	{
 		en = "If enabled, the maximum and minimum Base Attribute Ranges for every background is displayed during Hiring, when hovering over the background icon."
-		de = ""
+		de = "Wenn aktiviert, siehst du beim Anheuern die niedrigsten und höchsten Grund-Attribute jedes Hintergrunds, sobald du mit der Maus auf sein Symbol zeigst."
 	}
 	{
 		en = "Only New Recruits"
@@ -111,11 +111,11 @@ local pairs = [
 	}
 	{
 		en = "Show Base Attribute Ranges (Regular)"
-		de = ""
+		de = "Grund-Attribute anzeigen (Normal)"
 	}
 	{
 		en = "When this condition is met, the minimum and maximum Base Attribute Ranges for backgrounds are displayed, when looking at their tooltips. 'Only New Recruits' stops displaying the info, once you have spent one level-up."
-		de = ""
+		de = "Ist diese Bedingung erfüllt, zeigen die Tooltips von Hintergründen ihre niedrigsten und höchsten Grund-Attribute. Bei 'Only New Recruits' verschwindet die Angabe, sobald du eine Attribut-Steigerung ausgegeben hast."
 	}
 	{
 		en = "On Keypress"
@@ -123,15 +123,15 @@ local pairs = [
 	}
 	{
 		en = "Compare With Equipped Item"
-		de = ""
+		de = "Mit ausgerüstetem Gegenstand vergleichen"
 	}
 	{
 		en = "In the character screen, shows the tooltip of the item that the selected character has equipped in the same slot next to the tooltip of a stash or ground item.\n\nOn Keypress: when you press the 'Compare Item Tooltips' key while the item tooltip is open."
-		de = ""
+		de = "Zeigt im Charakterbildschirm neben dem Tooltip eines Gegenstands im Inventar oder auf dem Boden auch den Tooltip des Gegenstands, den der ausgewählte Charakter an derselben Stelle trägt.\n\nOn Keypress: Nur wenn du die Taste 'Tooltips von Gegenständen vergleichen' drückst, während der Tooltip offen ist."
 	}
 	{
 		en = "Characters in Combat"
-		de = ""
+		de = "Charaktere im Kampf"
 	}
 	{
 		en = "All"
@@ -151,107 +151,107 @@ local pairs = [
 	}
 	{
 		en = "Show Values"
-		de = ""
+		de = "Werte anzeigen"
 	}
 	{
 		en = "Show Hitpoints, Armor etc. as values instead of immersive words."
-		de = ""
+		de = "Zeigt Lebenspunkte, Rüstung usw. als Zahlen statt als stimmungsvolle Worte."
 	}
 	{
 		en = "Show Attributes"
-		de = ""
+		de = "Attribute anzeigen"
 	}
 	{
 		en = "Show attributes such as Melee Skill, Melee Defense etc. for entities in the Tactical Tooltip."
-		de = ""
+		de = "Zeigt im Tooltip von Charakteren im Kampf Attribute wie Nahkampf, Nahabwehr usw."
 	}
 	{
 		en = "Show Effects"
-		de = ""
+		de = "Effekte anzeigen"
 	}
 	{
 		en = "Show status effects for entities in the Tactical Tooltip."
-		de = ""
+		de = "Zeigt im Tooltip von Charakteren im Kampf ihre Statuseffekte."
 	}
 	{
 		en = "Show Perks"
-		de = ""
+		de = "Talente anzeigen"
 	}
 	{
 		en = "Show perks for entities in the Tactical Tooltip."
-		de = ""
+		de = "Zeigt im Tooltip von Charakteren im Kampf ihre Talente."
 	}
 	{
 		en = "Show Equipped Items"
-		de = ""
+		de = "Ausgerüstete Gegenstände anzeigen"
 	}
 	{
 		en = "Show equipped items for entities in the Tactical Tooltip."
-		de = ""
+		de = "Zeigt im Tooltip von Charakteren im Kampf ihre ausgerüsteten Gegenstände."
 	}
 	{
 		en = "Show Bag Items"
-		de = ""
+		de = "Gegenstände in der Tasche anzeigen"
 	}
 	{
 		en = "Show items in bag for entities in the Tactical Tooltip."
-		de = ""
+		de = "Zeigt im Tooltip von Charakteren im Kampf die Gegenstände in ihrer Tasche."
 	}
 	{
 		en = "Show Active Skills"
-		de = ""
+		de = "Aktive Fähigkeiten anzeigen"
 	}
 	{
 		en = "Show all the usable active skills for entities in the Tactical Tooltip."
-		de = ""
+		de = "Zeigt im Tooltip von Charakteren im Kampf alle aktiven Fähigkeiten, die sie einsetzen können."
 	}
 	{
 		en = "Collapse Effects When"
-		de = ""
+		de = "Effekte zusammenfassen ab"
 	}
 	{
 		en = "While the number of effects is below this value all effects display their icon and use a separate line. Otherwise they combine into a single block of text in order to save space."
-		de = ""
+		de = "Bei weniger Effekten als diesem Wert steht jede Angabe mit ihrem Symbol in einer eigenen Zeile. Ab diesem Wert werden sie zu einem einzigen Textblock zusammengefasst, um Platz zu sparen."
 	}
 	{
 		en = "Collapse Perks When"
-		de = ""
+		de = "Talente zusammenfassen ab"
 	}
 	{
 		en = "While the number of perks is below this value all perks display their icon and use a separate line. Otherwise they combine into a single block of text in order to save space."
-		de = ""
+		de = "Bei weniger Talenten als diesem Wert steht jede Angabe mit ihrem Symbol in einer eigenen Zeile. Ab diesem Wert werden sie zu einem einzigen Textblock zusammengefasst, um Platz zu sparen."
 	}
 	{
 		en = "Collapse Actives When"
-		de = ""
+		de = "Aktive Fähigkeiten zusammenfassen ab"
 	}
 	{
 		en = "While the number of active skills is below this value they display their icon and use a separate line. Otherwise they combine into a single block of text in order to save space."
-		de = ""
+		de = "Bei weniger aktiven Fähigkeiten als diesem Wert steht jede Angabe mit ihrem Symbol in einer eigenen Zeile. Ab diesem Wert werden sie zu einem einzigen Textblock zusammengefasst, um Platz zu sparen."
 	}
 	{
 		en = "Collapse as Text"
-		de = ""
+		de = "Als Text zusammenfassen"
 	}
 	{
 		en = "If enabled, then skills collapse using their names as text, otherwise they collapse using their icons."
-		de = ""
+		de = "Wenn aktiviert, besteht die Zusammenfassung aus Namen, sonst aus Symbolen."
 	}
 	{
 		en = "Show Status Perk And Effect"
-		de = ""
+		de = "Talente zusätzlich zu ihrem Effekt anzeigen"
 	}
 	{
 		en = "Some Perks are also Status Effects. Usually their Effect is hidden until some condition is fulfilled. When this setting is enabled, these perks show up in the Perks category even when they show up under Effects (e.g. when their effect is active). When disabled, when they appear under Effects, they will be hidden from the Perks category. This can help save space on the tooltip."
-		de = ""
+		de = "Manche Talente sind zugleich Statuseffekte. Ihr Effekt ist meist verborgen, bis eine Bedingung erfüllt ist. Wenn aktiviert, stehen diese Talente auch dann unter 'Talente', wenn sie bereits unter 'Effekte' auftauchen (z. B. weil ihr Effekt gerade aktiv ist). Wenn deaktiviert, werden sie unter 'Talente' ausgeblendet, sobald sie unter 'Effekte' auftauchen. Das kann im Tooltip Platz sparen."
 	}
 	{
 		en = "Show Header for empty categories"
-		de = ""
+		de = "Überschriften leerer Kategorien anzeigen"
 	}
 	{
 		en = "Predicted Hit Chances"
-		de = ""
+		de = "Voraussichtliche Trefferchancen"
 	}
 	{
 		en = "Overlay"
@@ -271,19 +271,19 @@ local pairs = [
 	}
 	{
 		en = "Hit Chance Display"
-		de = ""
+		de = "Anzeige der Trefferchancen"
 	}
 	{
 		en = "How predicted chances to hit and to be hit are shown in combat: while your character whose turn it is previews a movement (from the tile you clicked) or has an attack selected (that attack, from his current tile), and while you hover one of your characters (from his current tile).\n\nOverlay: small labels next to opponents.\nTooltip: a list in the tooltip of the tile during movement preview.\n\nThe topbar button and the 'Cycle Hit Chance Display' key (default V) cycle through these options."
-		de = ""
+		de = "Legt fest, wie du im Kampf die Chancen siehst, zu treffen und getroffen zu werden. Sie werden berechnet, während der Charakter am Zug eine Bewegung plant (vom angeklickten Feld aus) oder einen Angriff ausgewählt hat (nur dieser Angriff, von seinem aktuellen Feld aus), und während du mit der Maus auf einen deiner Charaktere zeigst (von seinem aktuellen Feld aus).\n\nOverlay: kleine Beschriftungen neben den Gegnern.\nTooltip: eine Liste im Tooltip des Felds, während du eine Bewegung planst.\n\nMit dem Knopf in der oberen Leiste oder der Taste 'Anzeige der Trefferchancen wechseln' (Standard: V) wechselst du zwischen diesen Optionen."
 	}
 	{
 		en = "Shown Hit Chances"
-		de = ""
+		de = "Angezeigte Trefferchancen"
 	}
 	{
 		en = "Which predicted hit chances are shown in the overlay and the tooltip. Player Only: chances of your character to hit opponents. AI Only: chances of opponents to hit your character."
-		de = ""
+		de = "Legt fest, welche voraussichtlichen Trefferchancen im Overlay und im Tooltip stehen. Player Only: die Chancen deines Charakters, Gegner zu treffen. AI Only: die Chancen der Gegner, deinen Charakter zu treffen."
 	}
 	{
 		en = "Follow Display Settings"
@@ -291,11 +291,11 @@ local pairs = [
 	}
 	{
 		en = "Attacks on Movement"
-		de = ""
+		de = "Angriffe bei Bewegung"
 	}
 	{
 		en = "Attacks of opponents when your character leaves their zone of control or arrives next to them (e.g. Spearwall) during movement preview.\n\nAlways: listed in the tooltip of the tile, whatever the 'Hit Chance Display' and 'Shown Hit Chances' settings, and marked by a warning icon on overlay labels.\n\nFollow Display Settings: shown only like the chances of opponents to hit your character."
-		de = ""
+		de = "Angriffe von Gegnern, wenn dein Charakter bei der geplanten Bewegung ihre Kontrollzone verlässt oder neben ihnen ankommt (z. B. bei Speerwall).\n\nAlways: stehen immer im Tooltip des Felds, egal was bei 'Anzeige der Trefferchancen' und 'Angezeigte Trefferchancen' eingestellt ist, und sind im Overlay mit einem Warnsymbol markiert.\n\nFollow Display Settings: erscheinen nur, wenn auch die Chancen der Gegner angezeigt werden, deinen Charakter zu treffen."
 	}
 	{
 		en = "Primary Attack"
@@ -307,23 +307,23 @@ local pairs = [
 	}
 	{
 		en = "Opponent Attack"
-		de = ""
+		de = "Angriff des Gegners"
 	}
 	{
 		en = "Which attack of an opponent its predicted chance to hit your character is shown for, in the overlay and the tooltip.\n\nPrimary Attack: its first attack in skill bar order that can reach your character, usually the attack of its main weapon.\n\nBest Hit Chance: whichever of its attacks has the highest chance to hit."
-		de = ""
+		de = "Legt fest, für welchen Angriff eines Gegners die voraussichtliche Chance, deinen Charakter zu treffen, im Overlay und im Tooltip steht.\n\nPrimary Attack: der erste Angriff in der Reihenfolge der Fähigkeiten, der deinen Charakter erreicht. Meist ist das der Angriff der Hauptwaffe.\n\nBest Hit Chance: der Angriff mit der höchsten Trefferchance."
 	}
 	{
 		en = "Tooltip Collapse Threshold"
-		de = ""
+		de = "Im Tooltip zusammenfassen bis"
 	}
 	{
 		en = "In the tooltip during movement preview, opponents with a predicted hit chance equal to this or less are collapsed into a single tooltip entry."
-		de = ""
+		de = "Gegner, deren voraussichtliche Trefferchance höchstens diesen Wert erreicht, werden im Tooltip einer geplanten Bewegung zu einem einzigen Eintrag zusammengefasst."
 	}
 	{
 		en = "Hit-Chance Overlay Labels"
-		de = ""
+		de = "Overlay-Beschriftungen"
 	}
 	{
 		en = "Hoverable"
@@ -335,11 +335,11 @@ local pairs = [
 	}
 	{
 		en = "Overlay Label Interaction"
-		de = ""
+		de = "Interaktion mit Beschriftungen"
 	}
 	{
 		en = "Hoverable: hovering an overlay label shows details in a tooltip. While the mouse is over a label, the tile below it can't be hovered, e.g. for movement preview. Hold the 'Hit Chance Overlay Interaction' key (default X) to make the labels click-through.\n\nClick-through: the labels never block the map. Hold the key to make them hoverable."
-		de = ""
+		de = "Hoverable: Zeigst du mit der Maus auf eine Beschriftung, siehst du Einzelheiten in einem Tooltip. Solange die Maus darauf liegt, erreichst du das Feld darunter nicht, z. B. um eine Bewegung zu planen. Halte die Taste 'Interaktion mit dem Overlay' (Standard: X) gedrückt, um durch die Beschriftungen hindurchzuklicken.\n\nClick-through: Die Beschriftungen sind der Karte nie im Weg. Halte die Taste gedrückt, um auf sie zeigen zu können."
 	}
 	{
 		en = "Skill Icons"
@@ -355,11 +355,11 @@ local pairs = [
 	}
 	{
 		en = "Overlay Label Style"
-		de = ""
+		de = "Stil der Beschriftungen"
 	}
 	{
 		en = "Compact: a sword pointing at the opponent for your character's chance to hit it and a sword pointing back for its chance to hit your character, without a background.\n\nSkill Icons: the icons of the attacking skills instead of the swords, without a background.\n\nParchment: a parchment label with the icons of the attacking skills.\n\nA warning icon marks opponents that attack your character when he moves (zone of control) or arrives (e.g. Spearwall). The label's tooltip shows the details."
-		de = ""
+		de = "Compact: Ein Schwert, das auf den Gegner zeigt, steht für die Chance deines Charakters, ihn zu treffen. Ein Schwert, das zurück zeigt, steht für seine Chance, deinen Charakter zu treffen. Ohne Hintergrund.\n\nSkill Icons: Statt der Schwerter siehst du die Symbole der Fähigkeiten, mit denen angegriffen wird. Ohne Hintergrund.\n\nParchment: Eine Beschriftung auf Pergament mit den Symbolen dieser Fähigkeiten.\n\nEin Warnsymbol markiert Gegner, die deinen Charakter angreifen, wenn er sich wegbewegt (Kontrollzone) oder ankommt (z. B. bei Speerwall). Einzelheiten stehen im Tooltip der Beschriftung."
 	}
 	{
 		en = "Beside"
@@ -371,43 +371,43 @@ local pairs = [
 	}
 	{
 		en = "Overlay Label Placement"
-		de = ""
+		de = "Position der Beschriftungen"
 	}
 	{
 		en = "Beside: a vertical label at the outer corner of the unit's hex, at torso height.\n\nAbove: a horizontal label above the unit's head and its health bars. It can cover the unit on the tile above."
-		de = ""
+		de = "Beside: eine senkrechte Beschriftung am äußeren Rand des Felds, auf Höhe des Oberkörpers.\n\nAbove: eine waagerechte Beschriftung über dem Kopf und den Lebensbalken. Sie kann den Charakter auf dem Feld darüber verdecken."
 	}
 	{
 		en = "Overlay Label Size"
-		de = ""
+		de = "Größe der Beschriftungen"
 	}
 	{
 		en = "Size multiplier of the overlay labels. They also shrink when you zoom out."
-		de = ""
+		de = "Vergrößert oder verkleinert die Beschriftungen des Overlays. Beim Herauszoomen werden sie ebenfalls kleiner."
 	}
 	{
 		en = "Parchment Opacity"
-		de = ""
+		de = "Deckkraft des Pergaments"
 	}
 	{
 		en = "Opacity of the parchment background of overlay labels in the Parchment style."
-		de = ""
+		de = "Deckkraft des Pergament-Hintergrunds von Beschriftungen im Stil 'Parchment'."
 	}
 	{
 		en = "Overlay Content Opacity"
-		de = ""
+		de = "Deckkraft des Inhalts"
 	}
 	{
 		en = "Opacity of the icons and values of overlay labels in all styles."
-		de = ""
+		de = "Deckkraft der Symbole und Werte von Beschriftungen, in allen Stilen."
 	}
 	{
 		en = "Overlay Fade Time (ms)"
-		de = ""
+		de = "Dauer des Ein- und Ausblendens (ms)"
 	}
 	{
 		en = "How long overlay labels take to fade in and out. 0 shows and hides them instantly."
-		de = ""
+		de = "Legt fest, wie lange das Ein- und Ausblenden der Beschriftungen dauert. Bei 0 erscheinen und verschwinden sie sofort."
 	}
 	{
 		en = "Debug"
@@ -415,11 +415,11 @@ local pairs = [
 	}
 	{
 		en = "Debug & Dev"
-		de = ""
+		de = "Debug & Entwicklung"
 	}
 	{
 		en = "Enable for debug logging of onAnySkillExecutedFully module"
-		de = ""
+		de = "Aktiviert die Debug-Ausgaben des Moduls onAnySkillExecutedFully"
 	}
 	{
 		en = "AIAgentFixes"
@@ -427,19 +427,19 @@ local pairs = [
 	}
 	{
 		en = "Enable for debug logging of AIAgentFixes module"
-		de = ""
+		de = "Aktiviert die Debug-Ausgaben des Moduls AIAgentFixes"
 	}
 	{
 		en = "Dev Options"
-		de = ""
+		de = "Entwickler-Optionen"
 	}
 	{
 		en = "Spawns Info"
-		de = ""
+		de = "Spawn-Informationen"
 	}
 	{
 		en = "Enable display of various information about spawns on the world map such as party cost/strength, spawn day etc."
-		de = ""
+		de = "Zeigt auf der Weltkarte verschiedene Angaben zu Spawns, z. B. Kosten und Stärke eines Trupps und den Tag, an dem er erschienen ist."
 	}
 	{
 		en = "h"
@@ -447,7 +447,7 @@ local pairs = [
 	}
 	{
 		en = "Wait Turn with all Characters"
-		de = ""
+		de = "Mit allen Charakteren warten"
 	}
 	{
 		en = "ctrl+space"
@@ -455,11 +455,11 @@ local pairs = [
 	}
 	{
 		en = "Pause Tactical Combat"
-		de = ""
+		de = "Kampf pausieren"
 	}
 	{
 		en = "Used to toggle the confirmation requirement for skills that are normally used immediately (e.g. Shieldwall, Rally). It allows you to either preview the Action Point and Fatigue costs or bypass confirmation, depending on your 'Confirm Skill Use' setting."
-		de = ""
+		de = "Kehrt um, ob Fähigkeiten, die normalerweise sofort eingesetzt werden (z. B. Schildwall, Eint die Mannen), eine Bestätigung brauchen. Je nach Einstellung von 'Einsatz von Fähigkeiten bestätigen' siehst du damit vorab, wie viele Aktionspunkte und wie viel Erschöpfung sie kosten, oder du umgehst die Bestätigung."
 	}
 	{
 		en = "v"
@@ -467,11 +467,11 @@ local pairs = [
 	}
 	{
 		en = "Cycle Hit Chance Display"
-		de = ""
+		de = "Anzeige der Trefferchancen wechseln"
 	}
 	{
 		en = "Cycles the 'Hit Chance Display' setting: Overlay, Overlay + Tooltip, Tooltip, Off."
-		de = ""
+		de = "Wechselt zwischen den Optionen der Einstellung 'Anzeige der Trefferchancen': Overlay, Overlay + Tooltip, Tooltip, Off."
 	}
 	{
 		en = "x"
@@ -479,11 +479,11 @@ local pairs = [
 	}
 	{
 		en = "Hit Chance Overlay Interaction"
-		de = ""
+		de = "Interaktion mit dem Overlay"
 	}
 	{
 		en = "Hold to invert the 'Overlay Label Interaction' setting: hoverable labels become click-through and vice versa."
-		de = ""
+		de = "Gedrückt halten, um die Einstellung 'Interaktion mit Beschriftungen' umzukehren: Durch Beschriftungen, auf die du sonst zeigen kannst, klickst du dann hindurch, und umgekehrt."
 	}
 	{
 		en = "ctrl+tab"
@@ -491,11 +491,11 @@ local pairs = [
 	}
 	{
 		en = "Toggle Reforged Dev Mode"
-		de = ""
+		de = "Entwicklermodus von Reforged ein-/ausschalten"
 	}
 	{
 		en = "Used to toggle Dev mode for Reforged. This enables/disables the various Dev mode settings all at once."
-		de = ""
+		de = "Schaltet den Entwicklermodus von Reforged ein oder aus, also alle Einstellungen für Entwickler auf einmal."
 	}
 	{
 		en = "shift"
@@ -503,11 +503,11 @@ local pairs = [
 	}
 	{
 		en = "Compare Item Tooltips"
-		de = ""
+		de = "Tooltips von Gegenständen vergleichen"
 	}
 	{
 		en = "While the tooltip of a stash or ground item is open in the character screen, shows or hides the tooltip of the item equipped in the same slot next to it. Needs the setting 'Compare With Equipped Item' to be 'On Keypress'."
-		de = ""
+		de = "Solange im Charakterbildschirm der Tooltip eines Gegenstands im Inventar oder auf dem Boden offen ist, blendet diese Taste daneben den Tooltip des Gegenstands ein oder aus, der an derselben Stelle ausgerüstet ist. Dafür muss die Einstellung 'Mit ausgerüstetem Gegenstand vergleichen' auf 'On Keypress' stehen."
 	}
 	// FILE: mod_reforged/msu_systems/nested_tooltips.nut
 	{
@@ -924,55 +924,55 @@ local pairs = [
 	// FILE: mod_reforged/msu_systems/tooltips.nut
 	{
 		en = "How predicted chances to hit and to be hit are shown in combat."
-		de = ""
+		de = "Legt fest, wie du im Kampf die Chancen siehst, zu treffen und getroffen zu werden."
 	}
 	{
 		// ret.push({ id = id++, type = "hint", icon = "ui/icons/mouse_left_button.png", text = "Click or press " + ::Reforged.Mod.Keybinds.getKeybind("Tactical_CycleHitchanceDisplay").getKeyCombinationsCapitalized() + " to cycle" });
 		mode = "pattern"
-		en = "Click or press <::Reforged.Mod.Keybinds.getKeybind(Tactical_CycleHitchanceDisplay).getKeyCombinationsCapitalized()> to cycle"
-		de = ""
+		en = "Click or press <key:str> to cycle"
+		de = "Zum Wechseln klicken oder <key> drücken"
 	}
 	{
 		en = "Switch to Perk Groups"
-		de = ""
+		de = "Zu den Talentgruppen wechseln"
 	}
 	{
 		en = "Switch to Perk Tree"
-		de = ""
+		de = "Zum Talentbaum wechseln"
 	}
 	{
 		en = "Switch to Description"
-		de = ""
+		de = "Zur Beschreibung wechseln"
 	}
 	{
 		en = "Click to switch"
-		de = ""
+		de = "Zum Wechseln klicken"
 	}
 	{
 		en = "Click to focus"
-		de = ""
+		de = "Zum Ziel springen"
 	}
 	{
 		en = "Click to focus on the objectives for this contract"
-		de = ""
+		de = "Klicken, um zu den Zielen dieses Auftrags zu springen"
 	}
 	{
 		en = "You can only have one contract active at a time"
-		de = ""
+		de = "Du kannst immer nur einen Auftrag gleichzeitig annehmen"
 	}
 	{
 		en = "Dismiss contract"
-		de = ""
+		de = "Auftrag verwerfen"
 	}
 	{
 		// text = format("Wait Round (%s)", ::MSU.System.Keybinds.KeybindsByMod["mod_reforged"]["Tactical_WaitRound"].getKeyCombinations())
 		mode = "pattern"
-		en = "Wait Round (<::MSU.System.Keybinds.KeybindsByMod[>mod_reforged<][>Tactical_WaitRound<].getKeyCombinations()>)"
-		de = ""
+		en = "Wait Round (<key:str>)"
+		de = "Runde abwarten (<key>)"
 	}
 	{
 		en = "Have all your characters use [Wait|Concept.Wait] on their [turn|Concept.Turn]."
-		de = ""
+		de = "Alle deine Charaktere setzen in ihrem [Zug|Concept.Turn] [Warten|Concept.Wait] ein."
 	}
 ]
 ::Rosetta.add(rosetta, pairs);
