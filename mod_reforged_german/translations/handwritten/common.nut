@@ -1,20 +1,19 @@
 local rosetta = ::ReforgedGerman.Rosetta;
 local pairs = [
-	// colorizeMultWithText() of MSU returns e.g. "[color=...]25%[/color] less". Patterns catch the word as <more:word> and insert it as <more:t>
-	{
+	{	// Inserted by <more:t>. MSU's colorizeMultWithText() puts this word behind the value
 		en = "more"
 		de = "mehr"
 	}
-	{
+	{	// Inserted by <more:t>. MSU's colorizeMultWithText() puts this word behind the value
 		en = "less"
 		de = "weniger"
 	}
-	// With other words: colorizeMultWithText(value, {Text = ["higher", "lower"]}). Only used in front of a feminine noun so far (rf_undead_injury_receiver.nut)
-	{
+	// In the feminine form, because only a feminine noun follows so far
+	{	// Inserted by <more:t>. rf_undead_injury_receiver.nut calls colorizeMultWithText() with these words instead of "more" and "less"
 		en = "higher"
 		de = "höhere"
 	}
-	{
+	{	// Inserted by <more:t>. rf_undead_injury_receiver.nut calls colorizeMultWithText() with these words instead of "more" and "less"
 		en = "lower"
 		de = "niedrigere"
 	}

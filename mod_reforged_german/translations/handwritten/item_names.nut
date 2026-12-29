@@ -1,5 +1,5 @@
 // FILE: mod_reforged/hooks/config/item_names.nut
-// Words for the names of famed weapons that Vanilla Deutsch doesn't have. It builds the names ("Deadly Bloodmoon") from them, see its config_item_names.nut.
+// All words below are here because Reforged adds them and Vanilla Deutsch doesn't have them. It builds the names ("Deadly Bloodmoon") from them, see its config_item_names.nut.
 // The entries in auto/config/item_names.nut stay empty, because the words never appear alone
 
 // m, f, n = gender, p = plural
