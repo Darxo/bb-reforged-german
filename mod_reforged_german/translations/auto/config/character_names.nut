@@ -99,15 +99,15 @@ local pairs = [
 	}
 	{
 		en = "the Unmourned"
-		de = ""
+		de = "die Unbeweinte"
 	}
 	{
 		en = "of the Ruined Womb"
-		de = ""
+		de = "mit dem Verdorrten Schoß"
 	}
 	{
 		en = "the Severed"
-		de = ""
+		de = "die Abgetrennte"
 	}
 	{
 		en = "the Hollow"
@@ -119,31 +119,31 @@ local pairs = [
 	}
 	{
 		en = "the Widow"
-		de = ""
+		de = "die Witwe"
 	}
 	{
 		en = "the Mourner"
-		de = ""
+		de = "die Trauernde"
 	}
 	{
 		en = "the Dirgewife"
-		de = ""
+		de = "das Klageweib"
 	}
 	{
 		en = "the Screaming Matron"
-		de = ""
+		de = "die Schreiende Matrone"
 	}
 	{
 		en = "the Loveless"
-		de = ""
+		de = "die Ungeliebte"
 	}
 	{
 		en = "the Vowless"
-		de = ""
+		de = "die Unvermählte"
 	}
 	{
 		en = "the Veiled"
-		de = ""
+		de = "die Verschleierte"
 	}
 	{
 		en = "Cynfael"
@@ -211,263 +211,263 @@ local pairs = [
 	}
 	{
 		en = "the Impaler"
-		de = ""
+		de = "der Pfähler"
 	}
 	{
 		en = "the Immortal"
-		de = ""
+		de = "der Unsterbliche"
 	}
 	{
 		en = "the Everliving"
-		de = ""
+		de = "der Ewig Lebende"
 	}
 	{
 		en = "the Bloodletter"
-		de = ""
+		de = "der Aderlasser"
 	}
 	{
 		en = "the Deathless"
-		de = ""
+		de = "der Todlose"
 	}
 	{
 		en = "the Crimson"
-		de = ""
+		de = "der Blutrote"
 	}
 	{
 		en = "the Scourge"
-		de = ""
+		de = "der Peiniger"
 	}
 	{
 		en = "the Nightmare"
-		de = ""
+		de = "der Albtraum"
 	}
 	{
 		en = "the Terror"
-		de = ""
+		de = "das Grauen"
 	}
 	{
 		en = "the Devil"
-		de = ""
+		de = "der Teufel"
 	}
 	{
 		en = "the Fiend"
-		de = ""
+		de = "das Scheusal"
 	}
 	{
 		en = "the Demon"
-		de = ""
+		de = "der Dämon"
 	}
 	{
 		en = "the Sadist"
-		de = ""
+		de = "der Sadist"
 	}
 	{
 		en = "the Vicious"
-		de = ""
+		de = "der Bösartige"
 	}
 	{
 		en = "the Returned"
-		de = ""
+		de = "der Zurückgekehrte"
 	}
 	{
 		en = "the Restorator"
-		de = ""
+		de = "der Erneuerer"
 	}
 	{
 		en = "the Ancient"
-		de = ""
+		de = "der Uralte"
 	}
 	{
 		en = "the Destroyer"
-		de = ""
+		de = "der Zerstörer"
 	}
 	{
 		en = "the Herald"
-		de = ""
+		de = "der Herold"
 	}
 	{
 		en = "the Unearthed"
-		de = ""
+		de = "der Ausgegrabene"
 	}
 	{
 		en = "the Honored"
-		de = ""
+		de = "der Geehrte"
 	}
 	{
 		en = "the Defender"
-		de = ""
+		de = "der Verteidiger"
 	}
 	{
 		en = "the Glorious"
-		de = ""
+		de = "der Glorreiche"
 	}
 	{
 		en = "the Favored"
-		de = ""
+		de = "der Begünstigte"
 	}
 	{
 		en = "the Bull of %factionname%"
-		de = ""
+		de = "der Stier von %factionname%"
 	}
 	{
 		en = "the Shield of %factionname%"
-		de = ""
+		de = "der Schild von %factionname%"
 	}
 	{
 		en = "the Sword of %factionname%"
-		de = ""
+		de = "das Schwert von %factionname%"
 	}
 	{
 		en = "the Hammer of %factionname% "
-		de = ""
+		de = "der Hammer von %factionname%"
 	}
 	{
 		en = "the Hero of %factionname% "
-		de = ""
+		de = "der Held von %factionname%"
 	}
 	{
 		en = "the Butcher"
-		de = ""
+		de = "der Schlächter"
 	}
 	{
 		en = "the Ox"
-		de = ""
+		de = "der Ochse"
 	}
 	{
 		en = "the Bear"
-		de = ""
+		de = "der Bär"
 	}
 	{
 		en = "the Proud"
-		de = ""
+		de = "der Stolze"
 	}
 	{
 		en = "the Hero"
-		de = ""
+		de = "der Held"
 	}
 	{
 		en = "the Brave"
-		de = ""
+		de = "der Tapfere"
 	}
 	{
 		en = "Steelwielder"
-		de = ""
+		de = "Stahlschwinger"
 	}
 	{
 		en = "Orcslayer"
-		de = ""
+		de = "Orkschlächter"
 	}
 	{
 		en = "the Greenskins' Bane"
-		de = ""
+		de = "der Grünhautschreck"
 	}
 	{
 		en = "the Crusader"
-		de = ""
+		de = "der Kreuzfahrer"
 	}
 	{
 		en = "the Indestructable"
-		de = ""
+		de = "der Unzerstörbare"
 	}
 	{
 		en = "the Bitter Blade"
-		de = ""
+		de = "die Bittere Klinge"
 	}
 	{
 		en = "Bittersteel"
-		de = ""
+		de = "Bitterstahl"
 	}
 	{
 		en = "the Lion"
-		de = ""
+		de = "der Löwe"
 	}
 	{
 		en = "the Courageous"
-		de = ""
+		de = "der Mutige"
 	}
 	{
 		en = "Brightblade"
-		de = ""
+		de = "Glanzklinge"
 	}
 	{
 		en = "the Gallant"
-		de = ""
+		de = "der Ritterliche"
 	}
 	{
 		en = "the Oathkeeper"
-		de = ""
+		de = "der Eidwahrer"
 	}
 	{
 		en = "the Undefeated"
-		de = ""
+		de = "der Unbesiegte"
 	}
 	{
 		en = "Ironborn"
-		de = ""
+		de = "Eisengeboren"
 	}
 	{
 		en = "the Wolf"
-		de = ""
+		de = "der Wolf"
 	}
 	{
 		en = "the Quick"
-		de = ""
+		de = "der Schnelle"
 	}
 	{
 		en = "Quickblade"
-		de = ""
+		de = "Flinkklinge"
 	}
 	{
 		en = "the Thorn"
-		de = ""
+		de = "der Dorn"
 	}
 	{
 		en = "the Heartpiercer"
-		de = ""
+		de = "der Herzstecher"
 	}
 	{
 		en = "the Skewer"
-		de = ""
+		de = "der Spieß"
 	}
 	{
 		en = "Longblade"
-		de = ""
+		de = "Langklinge"
 	}
 	{
 		en = "the Falcon"
-		de = ""
+		de = "der Falke"
 	}
 	{
 		en = "the Hawk"
-		de = ""
+		de = "der Falke"
 	}
 	{
 		en = "the Eagle"
-		de = ""
+		de = "der Adler"
 	}
 	{
 		en = "the Blade of %factionname% "
-		de = ""
+		de = "die Klinge von %factionname%"
 	}
 	{
 		en = "the Singing Blade"
-		de = ""
+		de = "die Singende Klinge"
 	}
 	{
 		en = "the Greenskin's Bane"
-		de = ""
+		de = "der Grünhautschreck"
 	}
 	{
 		en = "the Whirlwind"
-		de = ""
+		de = "der Wirbelwind"
 	}
 	{
 		en = "the Tempest"
-		de = ""
+		de = "der Sturm"
 	}
 	{
 		en = "Coldsteel"
-		de = ""
+		de = "Kaltstahl"
 	}
 	{
 		en = "Skarn"
@@ -591,83 +591,83 @@ local pairs = [
 	}
 	{
 		en = "the Barrowbound"
-		de = ""
+		de = "der Grabgebundene"
 	}
 	{
 		en = "the Unburned"
-		de = ""
+		de = "der Unverbrannte"
 	}
 	{
 		en = "the Hill Watcher"
-		de = ""
+		de = "der Hügelwächter"
 	}
 	{
 		en = "the Stone Sworn"
-		de = ""
+		de = "der Steingeschworene"
 	}
 	{
 		en = "the Last of His Kin"
-		de = ""
+		de = "der Letzte seiner Sippe"
 	}
 	{
 		en = "the Cold Eyed"
-		de = ""
+		de = "der Kaltäugige"
 	}
 	{
 		en = "the Cairn King"
-		de = ""
+		de = "der König der Steinmale"
 	}
 	{
 		en = "the Silent Champion"
-		de = ""
+		de = "der Schweigende Champion"
 	}
 	{
 		en = "the Frostbound"
-		de = ""
+		de = "der Frostgebundene"
 	}
 	{
 		en = "the Frost Held"
-		de = ""
+		de = "der Frostgefangene"
 	}
 	{
 		en = "the Tomb Lord"
-		de = ""
+		de = "der Gruftfürst"
 	}
 	{
 		en = "the Ever Waking"
-		de = ""
+		de = "der Ewig Wachende"
 	}
 	{
 		en = "the Barrow Lord"
-		de = ""
+		de = "der Grabfürst"
 	}
 	{
 		en = "the Bone Crowned"
-		de = ""
+		de = "der Knochengekrönte"
 	}
 	{
 		en = "the Sleepless"
-		de = ""
+		de = "der Schlaflose"
 	}
 	{
 		en = "the Grave Kept"
-		de = ""
+		de = "der Grabbewahrte"
 	}
 	{
 		en = "the Kinbound"
-		de = ""
+		de = "der Sippengebundene"
 	}
 	{
 		en = "the Remembered"
-		de = ""
+		de = "der Unvergessene"
 	}
 	{
 		en = "the Unresting"
-		de = ""
+		de = "der Ruhelose"
 	}
 	{
 		en = "the Stone Blooded"
-		de = ""
+		de = "der Steinblütige"
 	}
 	{
 		en = "Agnar"
@@ -1043,27 +1043,27 @@ local pairs = [
 	}
 	{
 		en = "the Leopard"
-		de = ""
+		de = "der Leopard"
 	}
 	{
 		en = "the Keen"
-		de = ""
+		de = "der Scharfsinnige"
 	}
 	{
 		en = "Bladesage"
-		de = ""
+		de = "Klingenweiser"
 	}
 	{
 		en = "the Duelist"
-		de = ""
+		de = "der Duellant"
 	}
 	{
 		en = "the Iron Tempest"
-		de = ""
+		de = "der Eiserne Sturm"
 	}
 	{
 		en = "the Dancing Steel"
-		de = ""
+		de = "der Tanzende Stahl"
 	}
 	{
 		// ::Const.Strings.KnightNames.push("Sir " + characterName);
