@@ -1089,7 +1089,7 @@ local pairs = [
 		// "Gain additional " + ::MSU.Text.colorPositive("20%") + " experience from battle."
 		mode = "pattern"
 		en = "Gain additional <v1:val_tag> experience from battle."
-		de = "Du erhältst zusätzlich <v1> Erfahrung aus Schlachten."
+		de = "Du erhältst zusätzlich <v1> Erfahrung aus Kämpfen."
 	}
 	{
 		// Footer = ::MSU.Text.colorNegative("This perk cannot be refunded.") // This line is new, rest is the same
@@ -1687,7 +1687,7 @@ local pairs = [
 		// "Every successful hit has a chance to apply the [$ $|Skill+rf_dismantled_effect] effect, which causes the target to receive a stacking " + ::MSU.Text.colorNegative("+20%") + " damage received ignoring armor on the body part hit for the remainder of the combat.",
 		mode = "pattern"
 		en = "Every successful hit has a chance to apply the [$ $|Skill+rf_dismantled_effect] effect, which causes the target to receive a stacking <v1:val_tag> damage received ignoring armor on the body part hit for the remainder of the combat."
-		de = "Jeder erfolgreiche Treffer kann das Ziel mit dem Effekt [$ $|Skill+rf_dismantled_effect] belegen. Am getroffenen Körperteil erleidet es dann für den Rest des Kampfes <v1> Schaden durch die Rüstung hindurch (stapelbar)."
+		de = "Jeder erfolgreiche Treffer kann das Ziel mit dem Effekt [$ $|Skill+rf_dismantled_effect] belegen. Am getroffenen Körperteil erleidet es dann für den Rest der Schlacht <v1> Schaden durch die Rüstung hindurch (stapelbar)."
 	}
 	{
 		en = "The chance is equal to the ratio of armor damage inflicted to remaining armor on the body part hit."
@@ -1905,7 +1905,7 @@ local pairs = [
 	}
 	{
 		en = "The period of vigor at the beginning of the fight is when you do the most damage!"
-		de = "Zu Beginn des Kampfes, wenn du noch voller Kraft bist, richtest du den größten Schaden an!"
+		de = "Zu Beginn der Schlacht, wenn du noch voller Kraft bist, richtest du den größten Schaden an!"
 	}
 	{
 		// "Before [waiting|Concept.Wait] in a [round|Concept.Round], the first skill use that costs [Action Points|Concept.ActionPoints] refunds " + ::MSU.Text.colorPositive("half") + " of its [Action Point|Concept.ActionPoint] cost.",
@@ -2314,7 +2314,7 @@ local pairs = [
 		// "Every time an opponent attacks you in melee or you attack an opponent, gain a stacking " + ::MSU.Text.colorPositive("+3") + " [Melee Skill|Concept.MeleeSkill] and [Melee Defense|Concept.MeleeDefense] against that opponent for the remainder of the combat.",
 		mode = "pattern"
 		en = "Every time an opponent attacks you in melee or you attack an opponent, gain a stacking <v1:val_tag> [Melee Skill|Concept.MeleeSkill] and [Melee Defense|Concept.MeleeDefense] against that opponent for the remainder of the combat."
-		de = "Jedes Mal, wenn ein Gegner dich im Nahkampf angreift oder du einen Gegner angreifst, erhältst du für den Rest des Kampfes <v1> [Nahkampf|Concept.MeleeSkill] und [Nahabwehr|Concept.MeleeDefense] gegen diesen Gegner (stapelbar)."
+		de = "Jedes Mal, wenn ein Gegner dich im Nahkampf angreift oder du einen Gegner angreifst, erhältst du für den Rest der Schlacht <v1> [Nahkampf|Concept.MeleeSkill] und [Nahabwehr|Concept.MeleeDefense] gegen diesen Gegner (stapelbar)."
 	}
 	{
 		// "Once the total bonus reaches " + ::MSU.Text.colorPositive(15) + ", all subsequent attacks increase it by " + ::MSU.Text.colorPositive("+1") + " only."
@@ -2568,7 +2568,7 @@ local pairs = [
 	}
 	{
 		en = "At the start of every [turn|Concept.Turn] the bonus is reset except the bonus gained from getting hit which is retained for the remainder of the combat."
-		de = "Zu Beginn jedes [Zuges|Concept.Turn] verfällt der Bonus. Nur der Bonus durch erlittene Treffer bleibt für den Rest des Kampfes erhalten."
+		de = "Zu Beginn jedes [Zuges|Concept.Turn] verfällt der Bonus. Nur der Bonus durch erlittene Treffer bleibt für den Rest der Schlacht erhalten."
 	}
 	{
 		en = "Keep your enemies at bay with the sweeping swings of your weapon!"
@@ -2871,7 +2871,7 @@ local pairs = [
 		// "Whenever an ally dies adjacent to you, gain a stacking " + ::MSU.Text.colorPositive("5%") + " increased damage for the remainder of the combat."
 		mode = "pattern"
 		en = "Whenever an ally dies adjacent to you, gain a stacking <v1:val_tag> increased damage for the remainder of the combat."
-		de = "Stirbt ein Verbündeter angrenzend an dich, verursachst du für den Rest des Kampfes um <v1> erhöhten Schaden (stapelbar)."
+		de = "Stirbt ein Verbündeter angrenzend an dich, verursachst du für den Rest der Schlacht um <v1> erhöhten Schaden (stapelbar)."
 	}
 	{
 		en = "'On the battlefield, you must always be ready to defend at a moment's notice, or strike at a narrow opportunity!'"

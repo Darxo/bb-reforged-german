@@ -422,7 +422,7 @@ local pairs = [
 	}
 	{
 		en = "This character's armor is falling apart, causing increased damage to go through armor for the remainder of the combat."
-		de = "Die Rüstung dieses Charakters zerfällt. Für den Rest des Kampfes dringt mehr Schaden durch sie hindurch."
+		de = "Die Rüstung dieses Charakters zerfällt. Für den Rest der Schlacht dringt mehr Schaden durch sie hindurch."
 	}
 	{
 		// return this.m.Name + " (x" + (this.m.BodyHitCount + this.m.HeadHitCount) + ")";
