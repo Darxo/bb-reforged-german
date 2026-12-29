@@ -8,7 +8,7 @@ Existing translations are kept. New texts are added with an empty translation, o
 If REFORGED_VERSION is newer than the version in a file, outdated texts move to a block for older versions instead.
 Commit before running this, so that git shows what has changed.
 
-Rosetta's extractor drops "id" pairs and free comments, so they belong into translations/handwritten.
+Rosetta's extractor drops "id" pairs and free comments, so they belong into translations/custom.
 """
 
 import io
