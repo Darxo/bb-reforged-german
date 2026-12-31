@@ -145,10 +145,7 @@ local pairs = [
 		de = "Wirst du außerhalb deines [Zuges|Concept.Turn] im Nahkampf getroffen und der Schild hat noch mindestens <v1> Haltbarkeit, erscheint auf einem angrenzenden Feld ein kleiner <name:t?>. Der Schild verliert dabei <v2> Haltbarkeit"
 	}
 	// FILE: mod_reforged/hooks/items/weapons/estoc.nut
-	{
-		en = "Sword, Two-Handed"
-		de = "Schwert, Zweihändig"
-	}
+	// en = "Sword, Two-Handed" // Covered by custom/weapon_types.nut in Vanilla Deutsch
 	// FILE: mod_reforged/hooks/items/weapons/greatsword.nut
 	{
 		en = "Zweihander"
@@ -1007,10 +1004,7 @@ local pairs = [
 		en = "A versatile and formidable weapon with a long shaft, an axe head and a spear point making it an ideal choice for both close and long range melee combat."
 		de = "Eine vielseitige und furchteinflößende Waffe mit langem Schaft, Axtkopf und Speerspitze. Sie eignet sich ideal für den Nahkampf, ob dicht am Gegner oder auf Abstand."
 	}
-	{
-		en = "Axe, Two-Handed"
-		de = "Axt, Zweihändig"
-	}
+	// en = "Axe, Two-Handed" // Covered by custom/weapon_types.nut in Vanilla Deutsch
 	// FILE: scripts/items/weapons/rf_poleflail.nut
 	{
 		en = "Poleflail"
