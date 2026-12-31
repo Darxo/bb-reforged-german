@@ -10,7 +10,7 @@ local pairs = [
 	// The space at the end is in the English text
 	{	// The number is appended after parseString(), so this piece is translated alone
 		en = "Has a [reach|Concept.Reach] of "
-		de = "Hat eine [Schlagweite|Concept.Reach] von "
+		de = "[Schlagweite|Concept.Reach] "
 	}
 	// FILE: scripts/items/armor_upgrades/rf_heraldic_cape_upgrade.nut
 	{	// The game appends this text to the description of the armor, which is already German
