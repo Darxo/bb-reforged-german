@@ -115,7 +115,7 @@ def update(name):
 		archive = subprocess.run(["git", "archive", REFORGED_VERSION, *SOURCES[name]], cwd=REFORGED, check=True, stdout=subprocess.PIPE)
 		tarfile.open(fileobj=io.BytesIO(archive.stdout)).extractall(folder, filter="data")
 
-		command = [sys.executable, EXTRACTOR, "-lde", "-q", "-v" + REFORGED_VERSION, "."]
+		command = [sys.executable, EXTRACTOR, "-lde", "-q", "."]		# No -v: with a version, the extractor collects outdated texts in version blocks
 		if path.exists():
 			command.append("-r" + str(path))		# Keeps the existing translations
 		result = subprocess.run(command, cwd=folder, check=True, stdout=subprocess.PIPE, encoding="utf-8", env={**os.environ, "PYTHONUTF8": "1"})
