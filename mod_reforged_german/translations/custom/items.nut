@@ -12,16 +12,6 @@ local pairs = [
 		en = "Has a [reach|Concept.Reach] of "
 		de = "Hat eine [Schlagweite|Concept.Reach] von "
 	}
-	{	// The code joins the category from the weapon types, and Vanilla Deutsch only has vanilla's combinations
-		mode = "pattern"
-		en = "<type1:str>/<type2:str>, One-Handed"
-		de = "<type1:t?>/<type2:t?>, Einhändig"
-	}
-	{	// The code joins the category from the weapon types, and Vanilla Deutsch only has vanilla's combinations
-		mode = "pattern"
-		en = "<type1:str>/<type2:str>, Two-Handed"
-		de = "<type1:t?>/<type2:t?>, Zweihändig"
-	}
 	// FILE: scripts/items/armor_upgrades/rf_heraldic_cape_upgrade.nut
 	{	// The game appends this text to the description of the armor, which is already German
 		mode = "pattern"
