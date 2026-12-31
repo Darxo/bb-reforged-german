@@ -986,6 +986,7 @@ local pairs = [
 		en = "A long polearm with pike-like point and a blade for striking over some distance and a hammer to destroy armor."
 		de = "Eine lange Stangenwaffe mit einer pikenähnlichen Spitze, einer Klinge, um aus einiger Entfernung zuzuschlagen, und einem Hammer, um Rüstung zu zerstören."
 	}
+	// en = "Polearm/Axe/Hammer, Two-Handed" // Covered by custom/weapon_types.nut in Vanilla Deutsch
 	// FILE: scripts/items/weapons/rf_kriegsmesser.nut
 	{
 		en = "Kriegsmesser"
