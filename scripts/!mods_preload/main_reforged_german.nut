@@ -14,7 +14,7 @@
 	"mod_msu >= 1.9.0",
 	"mod_nested_tooltips >= 0.5.7",
 	"mod_rosetta >= 0.6.0",
-	"mod_vanilla_german >= 1.0.0",	// Registers German in Rosetta and activates it
+	"mod_vanilla_german >= 1.1.0",	// Registers German in Rosetta and activates it. We also use its functions for interface texts
 	"mod_reforged >= 0.10.0",
 ]);
 
