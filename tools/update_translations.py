@@ -33,7 +33,7 @@ EXTRACTOR = ROOT.parent / "battle-brothers-rosetta/rosetta.py"
 REFORGED = ROOT.parent.parent / "mod_reforged"
 
 # The Reforged release to translate. Must be a git tag. The checkout itself is not used, it may contain unreleased changes
-REFORGED_VERSION = "0.10.0"
+REFORGED_VERSION = "0.10.1"
 
 # Translation file (without .nut): the files and folders of Reforged that it translates
 CONFIG = "mod_reforged/hooks/config/"
