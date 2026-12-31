@@ -38,3 +38,8 @@ local loadOrder = [
 ::ReforgedGerman.HooksMod.queue(">mod_reforged", function() {
 	::includeFiles(::IO.enumerateFiles("mod_reforged_german/after_hooks"));
 });
+
+// Hooks for things that Rosetta only does in the bucket "Late"
+::ReforgedGerman.HooksMod.queue(">mod_rosetta", function() {
+	::includeFiles(::IO.enumerateFiles("mod_reforged_german/late_hooks"));
+}, ::Hooks.QueueBucket.VeryLate);
