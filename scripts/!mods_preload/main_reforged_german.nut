@@ -2,6 +2,7 @@
 	ID = "mod_reforged_german",
 	Name = "Reforged Deutsch",
 	Version = "0.1.0",
+	GitHubURL = "https://github.com/Darxo/bb-reforged-german",
 	Rosetta = {		// Passed to ::Rosetta.add() by every translation file
 		mod = {id = "mod_reforged", version = "0.10.0"},
 		author = "Darxo",
@@ -29,6 +30,9 @@ local loadOrder = [
 
 ::ReforgedGerman.HooksMod.queue(loadOrder, function() {
 	::ReforgedGerman.Mod <- ::MSU.Class.Mod(::ReforgedGerman.ID, ::ReforgedGerman.Version, ::ReforgedGerman.Name);
+
+	::ReforgedGerman.Mod.Registry.addModSource(::MSU.System.Registry.ModSourceDomain.GitHub, ::ReforgedGerman.GitHubURL);
+	::ReforgedGerman.Mod.Registry.setUpdateSource(::MSU.System.Registry.ModSourceDomain.GitHub);
 
 	::includeFiles(::IO.enumerateFiles("mod_reforged_german/hooks"));
 	::includeFiles(::IO.enumerateFiles("mod_reforged_german/translations"));
