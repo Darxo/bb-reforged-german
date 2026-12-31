@@ -12,6 +12,20 @@ local pairs = [
 		en = "[General|PerkGroup+pg.rf_always_1] perk group"
 		de = "Talentgruppe [Allgemein|PerkGroup+pg.rf_always_1]"
 	}
+	// Dynamic Perks, FILE: scripts/ui/screens/dpf_perk_overview_screen.nut
+	// The headings of the perk overview, used by our after_hooks/perk_overview.nut. The others are in auto/perk_groups.nut
+	{	// "General", which is also a rank and a settings tab
+		id = "PerkOverview:General"
+		de = "Allgemein"
+	}
+	{	// "Special", which is too common for a fixed text
+		id = "PerkOverview:Special"
+		de = "Speziell"
+	}
+	{	// "Loose Perks", which comes from Dynamic Perks, and the extractor doesn't read that
+		id = "PerkOverview:Loose Perks"
+		de = "Sonstige Talente"
+	}
 	// Unified Perk Descriptions, FILE: upd/config.nut
 	// Translated by hooks/unified_perk_descriptions.nut
 	{	// The heading comes from Unified Perk Descriptions, which the extractor doesn't read
