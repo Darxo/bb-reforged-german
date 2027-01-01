@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -920,10 +920,10 @@ local pairs = [
 		de = "Hammer"
 	}
 	{
-		// "[$ $|Skill+crush_armor] and [$ $|Skill+demolish_armor_skill] inflict " + ::MSU.Text.colorPositive("33%") + " more damage against armor and apply the [$ $|Skill+rf_dented_armor_effect] effect.",
+		// "[$ $|Skill+crush_armor] and [$ $|Skill+demolish_armor_skill] inflict " + ::MSU.Text.colorPositive("33%") + " more damage against armor and apply the [$ $|Skill+rf_dented_armor_effect] effect on hitting an armor piece with at least " + ::MSU.Text.colorNegative("210") + " maximum durability.",
 		mode = "pattern"
-		en = "[$ $|Skill+crush_armor] and [$ $|Skill+demolish_armor_skill] inflict <v1:val_tag> more damage against armor and apply the [$ $|Skill+rf_dented_armor_effect] effect."
-		de = "[$ $|Skill+crush_armor] und [$ $|Skill+demolish_armor_skill] haben <v1> mehr Rüstungs-Schaden und belegen das Ziel mit dem Effekt [$ $|Skill+rf_dented_armor_effect]."
+		en = "[$ $|Skill+crush_armor] and [$ $|Skill+demolish_armor_skill] inflict <v1:val_tag> more damage against armor and apply the [$ $|Skill+rf_dented_armor_effect] effect on hitting an armor piece with at least <v2:val_tag> maximum durability."
+		de = "[$ $|Skill+crush_armor] und [$ $|Skill+demolish_armor_skill] haben <v1> mehr Rüstungs-Schaden und belegen das Ziel mit dem Effekt [$ $|Skill+rf_dented_armor_effect], wenn sie ein Rüstungsteil mit mindestens <v2> maximaler Haltbarkeit treffen."
 	}
 	{
 		// "[$ $|Skill+shatter_skill] gains " + ::MSU.Text.colorPositive("+5%") + " chance to hit.",
@@ -1395,8 +1395,8 @@ local pairs = [
 		de = "Das ist blitzschnell vorbei!"
 	}
 	{
-		en = "Unlocks the [$ $|Skill+rf_blitzkrieg_skill] skill which allows you and the rest of your company to gain the [$ $|Skill+adrenaline_effect] effect."
-		de = "Schaltet die Fähigkeit [$ $|Skill+rf_blitzkrieg_skill] frei, mit der du dir und dem Rest deiner Kompanie den Effekt [$ $|Skill+adrenaline_effect] verleihen kannst."
+		en = "Unlocks the [$ $|Skill+rf_blitzkrieg_skill] skill which allows you and members of your company to gain the [$ $|Skill+adrenaline_effect] effect."
+		de = "Schaltet die Fähigkeit [$ $|Skill+rf_blitzkrieg_skill] frei, mit der du dir und Mitgliedern deiner Kompanie den Effekt [$ $|Skill+adrenaline_effect] verleihen kannst."
 	}
 	{
 		en = "When surrounded by carnage, you feel revitalized and right at home!"
@@ -1425,7 +1425,7 @@ local pairs = [
 		de = "'Du machst das!'"
 	}
 	{
-		en = "Unlocks the [$ $|Skill+rf_command_skill] skill which allows you move allies forward in the turn order."
+		en = "Unlocks the [$ $|Skill+rf_command_skill] skill which allows you to move allies forward in the turn order."
 		de = "Schaltet die Fähigkeit [$ $|Skill+rf_command_skill] frei, mit der du Verbündete in der Zugreihenfolge nach vorn holen kannst."
 	}
 	{
@@ -1487,7 +1487,7 @@ local pairs = [
 		de = "Wuchtangriff mit Kolben"
 	}
 	{
-		// "Attacks that do at least " + ::MSU.Text.colorNegative(5) + " damage to [Hitpoints|Concept.Hitpoints] and apply a valid [status effect|Concept.StatusEffect] or are against characters with a valid [status effect|Concept.StatusEffect] have a chance to inflict an [injury|Concept.Injury]. This chance is " + ::MSU.Text.colorPositive("100%") + " for two-handed maces and " + ::MSU.Text.colorPositive("50%") + " for one-handed maces.",
+		// "Attacks that do at least " + ::MSU.Text.colorNegative(::Const.Combat.MinDamageToApplyBleeding) + " damage to [Hitpoints|Concept.Hitpoints] and apply a valid [status effect|Concept.StatusEffect] or are against characters with a valid [status effect|Concept.StatusEffect] have a chance to inflict an [injury|Concept.Injury]. This chance is " + ::MSU.Text.colorPositive("100%") + " for two-handed maces and " + ::MSU.Text.colorPositive("50%") + " for one-handed maces.",
 		mode = "pattern"
 		en = "Attacks that do at least <v1:val_tag> damage to [Hitpoints|Concept.Hitpoints] and apply a valid [status effect|Concept.StatusEffect] or are against characters with a valid [status effect|Concept.StatusEffect] have a chance to inflict an [injury|Concept.Injury]. This chance is <v2:val_tag> for two-handed maces and <v3:val_tag> for one-handed maces."
 		de = "Angriffe mit mindestens <v1> Schaden an [Lebenspunkten|Concept.Hitpoints] können eine [Verletzung|Concept.Injury] verursachen, wenn sie das Ziel mit einem gültigen [Statuseffekt|Concept.StatusEffect] belegen oder es bereits einen gültigen [Statuseffekt|Concept.StatusEffect] hat. Die Chance beträgt <v2> mit zweihändigen Kolben und <v3> mit einhändigen Kolben."
@@ -1620,9 +1620,9 @@ local pairs = [
 		de = "Hiebschaden"
 	}
 	{
-		// "During your [turn|Concept.Turn], after a successful attack against a target, all subsequent attacks have a " + ::MSU.Text.colorNegative("33%") + " reduced [threshold|Concept.InjuryThreshold] to inflict [injury|Concept.InjuryTemporary] and will inflict [$ $|Skill+bleeding_effect]. If any of the attacks inflicted an [injury|Concept.InjuryTemporary]., the attacks inflict additional [$ $|Skill+bleeding_effect].",
+		// "During your [turn|Concept.Turn], after a successful attack against a target, all subsequent attacks have a " + ::MSU.Text.colorNegative("33%") + " reduced [threshold|Concept.InjuryThreshold] to inflict [injury|Concept.InjuryTemporary] and will inflict [$ $|Skill+bleeding_effect]. If any of the attacks inflicted an [injury|Concept.InjuryTemporary], the attacks inflict additional [$ $|Skill+bleeding_effect].",
 		mode = "pattern"
-		en = "During your [turn|Concept.Turn], after a successful attack against a target, all subsequent attacks have a <v1:val_tag> reduced [threshold|Concept.InjuryThreshold] to inflict [injury|Concept.InjuryTemporary] and will inflict [$ $|Skill+bleeding_effect]. If any of the attacks inflicted an [injury|Concept.InjuryTemporary]., the attacks inflict additional [$ $|Skill+bleeding_effect]."
+		en = "During your [turn|Concept.Turn], after a successful attack against a target, all subsequent attacks have a <v1:val_tag> reduced [threshold|Concept.InjuryThreshold] to inflict [injury|Concept.InjuryTemporary] and will inflict [$ $|Skill+bleeding_effect]. If any of the attacks inflicted an [injury|Concept.InjuryTemporary], the attacks inflict additional [$ $|Skill+bleeding_effect]."
 		de = "Nach einem erfolgreichen Angriff auf ein Ziel verursachen alle weiteren Angriffe in deinem [Zug|Concept.Turn] [Verletzungen|Concept.InjuryTemporary] schon ab einer um <v1> verringerten [Schwelle|Concept.InjuryThreshold] und dazu [Blutungen|Skill+bleeding_effect]. Hat einer der Angriffe eine [Verletzung|Concept.InjuryTemporary] verursacht, verursachen die Angriffe zusätzliche [Blutungen|Skill+bleeding_effect]."
 	}
 	{
@@ -1650,10 +1650,10 @@ local pairs = [
 		de = "Wuchtschaden"
 	}
 	{
-		// "Successful attacks have a " + ::MSU.Text.colorPositive("66%") + " chance to apply the [$ $|Skill+rf_dented_armor_effect] effect."
+		// "Successful attacks have a " + ::MSU.Text.colorPositive("66%") + " chance to apply the [$ $|Skill+rf_dented_armor_effect] effect on hitting an armor piece with at least " + ::MSU.Text.colorNegative("210") + " maximum durability."
 		mode = "pattern"
-		en = "Successful attacks have a <v1:val_tag> chance to apply the [$ $|Skill+rf_dented_armor_effect] effect."
-		de = "Erfolgreiche Angriffe haben <v1> Chance, das Ziel mit dem Effekt [$ $|Skill+rf_dented_armor_effect] zu belegen."
+		en = "Successful attacks have a <v1:val_tag> chance to apply the [$ $|Skill+rf_dented_armor_effect] effect on hitting an armor piece with at least <v2:val_tag> maximum durability."
+		de = "Erfolgreiche Angriffe haben <v1> Chance, das Ziel mit dem Effekt [$ $|Skill+rf_dented_armor_effect] zu belegen, wenn sie ein Rüstungsteil mit mindestens <v2> maximaler Haltbarkeit treffen."
 	}
 	{
 		en = "You don't know where it came from, but you've suddenly started excelling at everything you do!"
@@ -1884,8 +1884,12 @@ local pairs = [
 		de = "'Wenn dein Kumpel auf sie eindrischt, dann drisch gleich mit drauf!'"
 	}
 	{
-		en = "Unlocks the [$ $|Skill+rf_follow_up_skill] skill which allows you to attack enemies who are hit by your allies during your allies' [turn|Concept.Turn]."
-		de = "Schaltet die Fähigkeit [$ $|Skill+rf_follow_up_skill] frei, mit der du Gegner angreifen kannst, die von deinen Verbündeten in deren [Zug|Concept.Turn] getroffen werden."
+		en = "Two-Handed Melee Weapon"
+		de = "Zweihändige Nahkampfwaffe"
+	}
+	{
+		en = "Unlocks the [$ $|Skill+rf_follow_up_skill] skill which allows you to attack enemies who are hit by your allies' melee attacks during your allies' [turn|Concept.Turn]."
+		de = "Schaltet die Fähigkeit [$ $|Skill+rf_follow_up_skill] frei, mit der du Gegner angreifen kannst, die von Nahkampfangriffen deiner Verbündeten in deren [Zug|Concept.Turn] getroffen werden."
 	}
 	{
 		en = "Make them think twice about getting close!"
@@ -1908,10 +1912,10 @@ local pairs = [
 		de = "Zu Beginn der Schlacht, wenn du noch voller Kraft bist, richtest du den größten Schaden an!"
 	}
 	{
-		// "Before [waiting|Concept.Wait] in a [round|Concept.Round], the first skill use that costs [Action Points|Concept.ActionPoints] refunds " + ::MSU.Text.colorPositive("half") + " of its [Action Point|Concept.ActionPoint] cost.",
+		// "Before [waiting|Concept.Wait] in a [round|Concept.Round], the first skill use that costs [Action Points|Concept.ActionPoints] refunds " + ::MSU.Text.colorPositive("half") + " of its [Action Point|Concept.ActionPoints] cost, rounded down.",
 		mode = "pattern"
-		en = "Before [waiting|Concept.Wait] in a [round|Concept.Round], the first skill use that costs [Action Points|Concept.ActionPoints] refunds <open:tag>half<close:tag> of its [Action Point|Concept.ActionPoint] cost."
-		de = "Bevor du in einer [Runde|Concept.Round] [wartest|Concept.Wait], erstattet die erste eingesetzte Fähigkeit, die [Aktionspunkte|Concept.ActionPoints] kostet, <open>die Hälfte<close> ihrer [Aktionspunkt-Kosten|Concept.ActionPoint]."
+		en = "Before [waiting|Concept.Wait] in a [round|Concept.Round], the first skill use that costs [Action Points|Concept.ActionPoints] refunds <open:tag>half<close:tag> of its [Action Point|Concept.ActionPoints] cost, rounded down."
+		de = "Bevor du in einer [Runde|Concept.Round] [wartest|Concept.Wait], erstattet die erste eingesetzte Fähigkeit, die [Aktionspunkte|Concept.ActionPoints] kostet, <open>die Hälfte<close> ihrer [Aktionspunkt-Kosten|Concept.ActionPoints], abgerundet."
 	}
 	{
 		// "The effect becomes disabled if you start a [turn|Concept.Turn] with " + ::MSU.Text.colorNegative("30%") + " or more [Fatigue|Concept.Fatigue] built and remains disabled until you use [$ $|Skill+recover_skill]."
@@ -1956,10 +1960,10 @@ local pairs = [
 		de = "Grenzen mindestens so viele Verbündete wie Gegner an dich an, kannst du bei deiner nächsten Bewegung [Kontrollzonen|Concept.ZoneOfControl] ignorieren."
 	}
 	{
-		// "When wielding a melee weapon with up to 4 [Reach|Concept.Reach] and ending your movement next to a [surrounded|Concept.Surrounding] enemy, the next attack against that enemy deals " + ::MSU.Text.colorPositive("25%") + " more damage and " + ::MSU.Text.colorPositive("+20%") + " damage ignoring armor. This bonus expires upon taking any action other than an attack."
+		// "When unarmed or wielding a melee weapon with up to 4 [Reach|Concept.Reach] and ending your movement next to a [surrounded|Concept.Surrounding] enemy, the next attack against that enemy deals " + ::MSU.Text.colorPositive("25%") + " more damage and " + ::MSU.Text.colorPositive("+20%") + " damage ignoring armor. This bonus expires upon taking any action other than an attack."
 		mode = "pattern"
-		en = "When wielding a melee weapon with up to 4 [Reach|Concept.Reach] and ending your movement next to a [surrounded|Concept.Surrounding] enemy, the next attack against that enemy deals <v1:val_tag> more damage and <v2:val_tag> damage ignoring armor. This bonus expires upon taking any action other than an attack."
-		de = "Beendest du deine Bewegung mit einer Nahkampfwaffe mit höchstens 4 [Schlagweite|Concept.Reach] neben einem [umzingelten|Concept.Surrounding] Gegner, verursacht der nächste Angriff gegen ihn <v1> mehr Schaden und hat <v2> Rüstungs-Durchschlag. Der Bonus endet, sobald du etwas anderes tust als anzugreifen."
+		en = "When unarmed or wielding a melee weapon with up to 4 [Reach|Concept.Reach] and ending your movement next to a [surrounded|Concept.Surrounding] enemy, the next attack against that enemy deals <v1:val_tag> more damage and <v2:val_tag> damage ignoring armor. This bonus expires upon taking any action other than an attack."
+		de = "Beendest du deine Bewegung unbewaffnet oder mit einer Nahkampfwaffe mit höchstens 4 [Schlagweite|Concept.Reach] neben einem [umzingelten|Concept.Surrounding] Gegner, verursacht der nächste Angriff gegen ihn <v1> mehr Schaden und hat <v2> Rüstungs-Durchschlag. Der Bonus endet, sobald du etwas anderes tust als anzugreifen."
 	}
 	{
 		en = "'Who's this chunk of meat?'"
@@ -2245,10 +2249,10 @@ local pairs = [
 		de = "Fernkampfangriff"
 	}
 	{
-		// "Gain " + ::MSU.Text.colorPositive("+25%") + " chance to hit the head at a distance of 2 tiles. For every tile beyond that, this bonus is reduced by " + ::MSU.Text.colorNegative("-5%") + ".",
+		// "Gain " + ::MSU.Text.colorPositive("+25%") + " chance to hit the head at a distance of up to 2 tiles. For every tile beyond that, this bonus is reduced by " + ::MSU.Text.colorNegative("-5%") + ".",
 		mode = "pattern"
-		en = "Gain <v1:val_tag> chance to hit the head at a distance of 2 tiles. For every tile beyond that, this bonus is reduced by <v2:val_tag>."
-		de = "Auf 2 Felder Entfernung: <v1> Chance auf einen Kopftreffer. Der Bonus verändert sich für jedes weitere Feld um <v2>."
+		en = "Gain <v1:val_tag> chance to hit the head at a distance of up to 2 tiles. For every tile beyond that, this bonus is reduced by <v2:val_tag>."
+		de = "Auf bis zu 2 Felder Entfernung: <v1> Chance auf einen Kopftreffer. Der Bonus verändert sich für jedes weitere Feld um <v2>."
 	}
 	{
 		// "The penalty to hitchance from obstructed line of sight is reduced by " + ::MSU.Text.colorPositive("50%") + " at a distance of 2 tiles."
@@ -2297,14 +2301,6 @@ local pairs = [
 	{
 		en = "Practiced footwork allows you to dance around your opponents!"
 		de = "Mit geübter Beinarbeit tänzelst du um deine Gegner herum!"
-	}
-	{
-		en = "Unlocks the [$ $|Skill+rf_passing_step_skill] skill which, immediately after a successful attack, allows you to move one tile ignoring [Zone of Control|Concept.ZoneOfControl] with reduced [Action Point|Concept.ActionPoints] cost and [Fatigue|Concept.Fatigue] cost of movement."
-		de = "Schaltet die Fähigkeit [$ $|Skill+rf_passing_step_skill] frei, mit der du dich direkt nach einem erfolgreichen Angriff ein Feld weit bewegen kannst, ohne [Kontrollzonen|Concept.ZoneOfControl] zu beachten. Die [Aktionspunkt-Kosten|Concept.ActionPoints] und [Erschöpfungs-Kosten|Concept.Fatigue] der Bewegung sind dabei verringert."
-	}
-	{
-		en = "Only works with Two-Handed swords or with One-Handed swords with the offhand free."
-		de = "Wirkt nur mit zweihändigen Schwertern oder mit einhändigen Schwertern bei freier Nebenhand."
 	}
 	{
 		en = "Your experience in battle has led to you being able to quickly adapt to an opponent's fighting style!"
@@ -2541,10 +2537,10 @@ local pairs = [
 		de = "Bleib stehen und nimm dir Zeit für einen genaueren Schuss."
 	}
 	{
-		// "If you have not moved from your position during your [turn|Concept.Turn], ranged attacks from crossbows have " + ::MSU.Text.colorPositive("+10%") + " armor penetration and those from firearms have " + ::MSU.Text.colorPositive("+10%") + " chance to hit."
+		// "If you have not moved from your position or swapped an item during your [turn|Concept.Turn], ranged attacks from crossbows have " + ::MSU.Text.colorPositive("+10%") + " armor penetration and those from firearms have " + ::MSU.Text.colorPositive("+10%") + " chance to hit."
 		mode = "pattern"
-		en = "If you have not moved from your position during your [turn|Concept.Turn], ranged attacks from crossbows have <v1:val_tag> armor penetration and those from firearms have <v2:val_tag> chance to hit."
-		de = "Hast du dich in deinem [Zug|Concept.Turn] nicht von der Stelle bewegt, haben Fernkampfangriffe mit Armbrüsten <v1> Rüstungs-Durchschlag und solche mit Feuerwaffen <v2> Trefferchance."
+		en = "If you have not moved from your position or swapped an item during your [turn|Concept.Turn], ranged attacks from crossbows have <v1:val_tag> armor penetration and those from firearms have <v2:val_tag> chance to hit."
+		de = "Hast du dich in deinem [Zug|Concept.Turn] weder von der Stelle bewegt noch einen Gegenstand gewechselt, haben Fernkampfangriffe mit Armbrüsten <v1> Rüstungs-Durchschlag und solche mit Feuerwaffen <v2> Trefferchance."
 	}
 	{
 		en = "'Yeah, skill doesn't mean so much when you're surrounded by 10 angry townsfolk with sharp pitchforks!'"
@@ -2788,10 +2784,10 @@ local pairs = [
 		de = "'Meine Geschosse finden ihren Weg von allein'"
 	}
 	{
-		// "Ranged attacks have a " + ::MSU.Text.colorPositive("50%") + " reduced chance to inflict friendly fire."
+		// "Your [Ranged Skill|Concept.RangeSkill] counts as " + ::MSU.Text.colorPositive("halved") + " for attacks against allies, reducing the chance of friendly fire."
 		mode = "pattern"
-		en = "Ranged attacks have a <v1:val_tag> reduced chance to inflict friendly fire."
-		de = "Fernkampfangriffe haben eine um <v1> verringerte Chance, Verbündete zu treffen."
+		en = "Your [Ranged Skill|Concept.RangeSkill] counts as <open:tag>halved<close:tag> for attacks against allies, reducing the chance of friendly fire."
+		de = "Dein [Fernkampf|Concept.RangeSkill] zählt bei Angriffen auf Verbündete <open>nur halb<close>. Dadurch triffst du Verbündete seltener."
 	}
 	{
 		en = "Learn to shoot hot and fast!"
@@ -2832,8 +2828,8 @@ local pairs = [
 		de = "Jeder Stapel erhöht [Aktionspunkte|Concept.ActionPoints] um <v1> und [Initiative|Concept.Initiative] um <v2>."
 	}
 	{
-		en = "All stacks are lost if you end your [turn|Concept.Turn] with more than half of your [Action Points|Concept.ActionPoints] remaining, use [Wait|Concept.Wait] or [$ $|Skill+recover_skill], or get [$ $|Skill+stunned_effect], rooted or [$ $|Skill+staggered_effect]."
-		de = "Du verlierst alle Stapel, wenn du deinen [Zug|Concept.Turn] mit mehr als der Hälfte deiner [Aktionspunkte|Concept.ActionPoints] beendest, [wartest|Concept.Wait], [$ $|Skill+recover_skill] einsetzt oder [betäubt|Skill+stunned_effect], festgehalten oder ins [Taumeln|Skill+staggered_effect] gebracht wirst."
+		en = "All stacks are lost if you end your [turn|Concept.Turn] with more than half of your [Action Points|Concept.ActionPoints] remaining, use [Wait|Concept.Wait] or [$ $|Skill+recover_skill], get [$ $|Skill+stunned_effect], rooted or [$ $|Skill+staggered_effect], or start [fleeing|Concept.Morale]."
+		de = "Du verlierst alle Stapel, wenn du deinen [Zug|Concept.Turn] mit mehr als der Hälfte deiner [Aktionspunkte|Concept.ActionPoints] beendest, [wartest|Concept.Wait], [$ $|Skill+recover_skill] einsetzt, [betäubt|Skill+stunned_effect], festgehalten oder ins [Taumeln|Skill+staggered_effect] gebracht wirst oder zu [fliehen|Concept.Morale] beginnst."
 	}
 	{
 		en = "Who's next?"
@@ -2868,10 +2864,10 @@ local pairs = [
 		de = "Dafür werden sie bezahlen!"
 	}
 	{
-		// "Whenever an ally dies adjacent to you, gain a stacking " + ::MSU.Text.colorPositive("5%") + " increased damage for the remainder of the combat."
+		// "Whenever a member of your company dies adjacent to you, gain a stacking " + ::MSU.Text.colorPositive("5%") + " increased damage for the remainder of the combat."
 		mode = "pattern"
-		en = "Whenever an ally dies adjacent to you, gain a stacking <v1:val_tag> increased damage for the remainder of the combat."
-		de = "Stirbt ein Verbündeter angrenzend an dich, verursachst du für den Rest der Schlacht um <v1> erhöhten Schaden (stapelbar)."
+		en = "Whenever a member of your company dies adjacent to you, gain a stacking <v1:val_tag> increased damage for the remainder of the combat."
+		de = "Stirbt ein Mitglied deiner Kompanie angrenzend an dich, verursachst du für den Rest der Schlacht um <v1> erhöhten Schaden (stapelbar)."
 	}
 	{
 		en = "'On the battlefield, you must always be ready to defend at a moment's notice, or strike at a narrow opportunity!'"
@@ -2915,12 +2911,16 @@ local pairs = [
 		de = "Bei Waffen, die keine [Hybridwaffen|Concept.HybridWeapon] sind, gilt das auch für das dritte [Talent|Concept.Perk]."
 	}
 	{
+		en = "Only works for weapon [perk|Concept.Perk] groups that are in your [perk|Concept.Perk] tree."
+		de = "Wirkt nur bei Waffen-[Talentgruppen|Concept.Perk], die in deinem [Talentbaum|Concept.Perk] sind."
+	}
+	{
 		en = "Overwhelm your foes with metal and meat!"
 		de = "Überwältige deine Feinde mit Metall und Muskeln!"
 	}
 	{
-		en = "Successful attacks apply the [$ $|Skill+rf_worn_down_effect] effect on the target."
-		de = "Erfolgreiche Angriffe belegen das Ziel mit dem Effekt [$ $|Skill+rf_worn_down_effect]."
+		en = "Successful melee attacks apply the [$ $|Skill+rf_worn_down_effect] effect on the target."
+		de = "Erfolgreiche Nahkampfangriffe belegen das Ziel mit dem Effekt [$ $|Skill+rf_worn_down_effect]."
 	}
 	{
 		// "Gain a stacking " + ::MSU.Text.colorPositive("20%") + " chance that an enemy requires two successful rolls to hit you per negative status effect affecting the enemy. Valid status effects include: [$ $|Skill+rf_worn_down_effect], [$ $|Skill+stunned_effect], [$ $|Skill+dazed_effect], [$ $|Skill+rf_rattled_effect], [$ $|Skill+net_effect], [$ $|Skill+sleeping_effect], [$ $|Skill+staggered_effect], [$ $|Skill+rooted_effect], [$ $|Skill+web_effect]."

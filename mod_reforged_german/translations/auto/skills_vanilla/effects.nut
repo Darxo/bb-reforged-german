@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -126,6 +126,42 @@ local pairs = [
 	{
 		en = "Having feasted on a corpse, this monster has grown larger and more powerful."
 		de = "Dieses Monster hat sich an einer Leiche gelabt und ist dadurch größer und mächtiger geworden."
+	}
+	{
+		en = "After growing once / twice:"
+		de = "Nach einmaligem / zweimaligem Wachsen:"
+	}
+	{
+		en = "[Hitpoints|Concept.Hitpoints]"
+		de = ""
+	}
+	{
+		en = "[Melee Skill|Concept.MeleeSkill]"
+		de = ""
+	}
+	{
+		en = "[Melee Defense|Concept.MeleeDefense]"
+		de = ""
+	}
+	{
+		en = "[Ranged Defense|Concept.RangeDefense]"
+		de = ""
+	}
+	{
+		en = "[Resolve|Concept.Bravery]"
+		de = ""
+	}
+	{
+		en = "Minimum Damage"
+		de = ""
+	}
+	{
+		en = "Maximum Damage"
+		de = ""
+	}
+	{
+		en = "[Initiative|Concept.Initiative]"
+		de = ""
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorPositive("+120") + " [Hitpoints|Concept.Hitpoints]")
@@ -311,6 +347,20 @@ local pairs = [
 		de = "Löst sofort eine negative [Moralprobe|Concept.Morale] aus, wenn der Effekt hinzukommt"
 	}
 	// FILE: mod_reforged/hooks/skills/effects/shieldwall_effect.nut
+	{
+		en = "Gain additional [Melee Defense|Concept.MeleeDefense] equal to that of the equipped shield"
+		de = "Erhält zusätzliche [Nahabwehr|Concept.MeleeDefense], die der des ausgerüsteten Schilds entspricht"
+	}
+	{
+		en = "Gain additional [Ranged Defense|Concept.RangeDefense] equal to that of the equipped shield"
+		de = "Erhält zusätzliche [Fernabwehr|Concept.RangeDefense], die der des ausgerüsteten Schilds entspricht"
+	}
+	{
+		// text = ::Reforged.Mod.Tooltips.parseString("Gain another " + ::MSU.Text.colorPositive("+5") + " [Melee Defense|Concept.MeleeDefense] and [Ranged Defense|Concept.RangeDefense] for each adjacent ally also using Shieldwall, up to " + ::MSU.Text.colorPositive("+" + (5 * ::Const.Combat.ShieldWallMaxAllies)))
+		mode = "pattern"
+		en = "Gain another <v1:val_tag> [Melee Defense|Concept.MeleeDefense] and [Ranged Defense|Concept.RangeDefense] for each adjacent ally also using Shieldwall, up to <v2:val_tag>"
+		de = "Zusätzlich <v1> [Nahabwehr|Concept.MeleeDefense] und [Fernabwehr|Concept.RangeDefense] für jeden angrenzenden Verbündeten, der ebenfalls 'Schildwall' einsetzt, bis zu <v2>"
+	}
 	{
 		// ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " retains Shieldwall due to " + ::Const.UI.getColorizedEntityName(hasPerk ? actor : ally) + "\'s Shield Sergeant perk");
 		mode = "pattern"

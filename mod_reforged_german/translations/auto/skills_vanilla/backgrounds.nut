@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }

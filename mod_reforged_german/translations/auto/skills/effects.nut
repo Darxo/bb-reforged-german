@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -14,10 +14,10 @@ local pairs = [
 		de = "Dieser Charakter beantwortet jeden fehlgeschlagenen Nahkampfangriff angrenzender Angreifer mit einem heftigen Schlag."
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("Any adjacent attacker who misses a melee attack against this character has a " + ::MSU.Text.colorPositive(this.m.StunChance + "%") + " chance to be [$ $|Skill+stunned_effect], " + ::MSU.Text.colorPositive(this.m.DazeChance + "%") + " chance to be [$ $|Skill+dazed_effect] and " + ::MSU.Text.colorPositive(this.m.StaggerChance + "%") + " chance to be [$ $|Skill+staggered_effect]")
+		// text = ::Reforged.Mod.Tooltips.parseString("Any adjacent attacker who misses a melee attack against this character has a " + ::MSU.Text.colorPositive(this.m.StunChance + "%") + " chance to be [$ $|Skill+stunned_effect], " + ::MSU.Text.colorPositive((this.m.DazeChance - this.m.StunChance) + "%") + " chance to be [$ $|Skill+dazed_effect] or " + ::MSU.Text.colorPositive((this.m.StaggerChance - this.m.DazeChance) + "%") + " chance to be [$ $|Skill+staggered_effect]")
 		mode = "pattern"
-		en = "Any adjacent attacker who misses a melee attack against this character has a <v1:val_tag> chance to be [$ $|Skill+stunned_effect], <v2:val_tag> chance to be [$ $|Skill+dazed_effect] and <v3:val_tag> chance to be [$ $|Skill+staggered_effect]"
-		de = "Wer diesen Charakter von einem angrenzenden Feld aus im Nahkampf verfehlt, hat eine Chance von <v1> auf [Betäubung|Skill+stunned_effect], <v2> auf [Benommenheit|Skill+dazed_effect] und <v3> auf [Taumeln|Skill+staggered_effect]"
+		en = "Any adjacent attacker who misses a melee attack against this character has a <v1:val_tag> chance to be [$ $|Skill+stunned_effect], <v2:val_tag> chance to be [$ $|Skill+dazed_effect] or <v3:val_tag> chance to be [$ $|Skill+staggered_effect]"
+		de = "Wer diesen Charakter von einem angrenzenden Feld aus im Nahkampf verfehlt, hat eine Chance von <v1> auf [Betäubung|Skill+stunned_effect], <v2> auf [Benommenheit|Skill+dazed_effect] oder <v3> auf [Taumeln|Skill+staggered_effect]"
 	}
 	{
 		// text = ::MSU.Text.colorNegative("Requires being unarmed or armed with a melee weapon")
@@ -54,7 +54,7 @@ local pairs = [
 		de = "Pfeil im Knie"
 	}
 	{
-		en = "This character used to move around freely like you, but then he took arrow to the knee."
+		en = "This character used to move around freely like you, but then he took an arrow to the knee."
 		de = "Früher bewegte sich dieser Charakter so frei wie du, aber dann hat er einen Pfeil ins Knie bekommen."
 	}
 	{
@@ -213,9 +213,9 @@ local pairs = [
 		de = ""
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("The next melee attack has a " + chanceStr + " to hit the head and deals " + ::MSU.Text.colorizeMultWithText(this.m.HeadshotDamageMult) + " damage on a such a hit")
+		// text = ::Reforged.Mod.Tooltips.parseString("The next melee attack has a " + chanceStr + " to hit the head and deals " + ::MSU.Text.colorizeMultWithText(this.m.HeadshotDamageMult) + " damage on such a hit")
 		mode = "pattern"
-		en = "The next melee attack has a <chanceStr> to hit the head and deals <::MSU.Text.colorizeMultWithText(this.m.HeadshotDamageMult)> damage on a such a hit"
+		en = "The next melee attack has a <chanceStr> to hit the head and deals <::MSU.Text.colorizeMultWithText(this.m.HeadshotDamageMult)> damage on such a hit"
 		de = ""
 	}
 	{
@@ -555,9 +555,9 @@ local pairs = [
 		de = "Dank eines verbündeten Falken überblickt dieser Charakter das Schlachtfeld besser."
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorizeValue(this.m.InitiativeModifier, {AddSign = true}) + " [Initiative|Concept.Initiative] until the start of the your [turn|Concept.Turn] in the next [round|Concept.Round]")
+		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorizeValue(this.m.InitiativeModifier, {AddSign = true}) + " [Initiative|Concept.Initiative] until the start of your [turn|Concept.Turn] in the next [round|Concept.Round]")
 		mode = "pattern"
-		en = "<v1:val_tag> [Initiative|Concept.Initiative] until the start of the your [turn|Concept.Turn] in the next [round|Concept.Round]"
+		en = "<v1:val_tag> [Initiative|Concept.Initiative] until the start of your [turn|Concept.Turn] in the next [round|Concept.Round]"
 		de = "<v1> [Initiative|Concept.Initiative] bis zum Beginn deines [Zuges|Concept.Turn] in der nächsten [Runde|Concept.Round]"
 	}
 	// FILE: scripts/skills/effects/rf_follow_up_effect.nut
@@ -566,8 +566,8 @@ local pairs = [
 		de = "Folgeangriff"
 	}
 	{
-		en = "Every time an enemy gets hit in this character's attack range by an ally, this character perform a free attack against that enemy with reduced damage."
-		de = "Trifft ein Verbündeter einen Gegner in der Angriffsreichweite dieses Charakters, greift er diesen Gegner jedes Mal kostenlos mit verringertem Schaden an."
+		en = "When an enemy in this character's attack range gets hit by a melee attack of an ally during the ally's turn, this character performs a free attack against that enemy with reduced damage. If the ally's attack hits several targets, only the first one counts."
+		de = "Trifft ein Verbündeter in seinem Zug mit einem Nahkampfangriff einen Gegner in der Angriffsreichweite dieses Charakters, greift dieser Charakter den Gegner kostenlos mit verringertem Schaden an. Trifft der Angriff des Verbündeten mehrere Ziele, zählt nur das erste."
 	}
 	{
 		// text = "The damage dealt is reduced by " + ::MSU.Text.colorNegative("30%") + " and by an additional " + ::MSU.Text.colorNegative("10%") + " for every next attack up to a maximum of " + ::MSU.Text.colorNegative("90%")
@@ -965,7 +965,7 @@ local pairs = [
 		de = "<v1> [Ausdauer|Concept.Fatigue]"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorizeValue(::Math.floor(-skillMalus * 1.5), {AddSign = true}) + " [Initiative|Concept.Initiative]")
+		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorizeValue(-::Math.floor(skillMalus * 1.5), {AddSign = true}) + " [Initiative|Concept.Initiative]")
 		mode = "pattern"
 		en = "<v1:val_tag> [Initiative|Concept.Initiative]"
 		de = "<v1> [Initiative|Concept.Initiative]"
@@ -977,10 +977,10 @@ local pairs = [
 		de = "Baut <v1> <more:t> [Erschöpfung|Concept.Fatigue] auf"
 	}
 	{
-		// text = "The campaign will end if a total of " + ::MSU.Text.colorNegative(this.m.DaysWithoutRecruitsMax) + " days pass with fewer than " + ::MSU.Text.colorNegative(this.m.NumRecruitsRequired) + " recruits in your company. Currently " + ::MSU.Text.colorNegative(this.m.DaysWithoutRecruits) + " such days have passed"
+		// text = "The campaign will end if a total of " + ::MSU.Text.colorNegative(this.m.DaysWithoutRecruitsMax) + " days pass with fewer than " + ::MSU.Text.colorNegative(this.m.NumRecruitsRequired - 1) + " students in your company. Currently " + ::MSU.Text.colorNegative(this.m.DaysWithoutRecruits) + " such days have passed"
 		mode = "pattern"
-		en = "The campaign will end if a total of <v1:val_tag> days pass with fewer than <v2:val_tag> recruits in your company. Currently <v3:val_tag> such days have passed"
-		de = "Die Kampagne endet, wenn insgesamt <v1> Tage mit weniger als <v2> Rekruten in deiner Kompanie vergehen. Bisher sind <v3> solche Tage vergangen"
+		en = "The campaign will end if a total of <v1:val_tag> days pass with fewer than <v2:val_tag> students in your company. Currently <v3:val_tag> such days have passed"
+		de = "Die Kampagne endet, wenn insgesamt <v1> Tage mit weniger als <v2> Schülern in deiner Kompanie vergehen. Bisher sind <v3> solche Tage vergangen"
 	}
 	// FILE: scripts/skills/effects/rf_old_swordmaster_scenario_exhausted_effect.nut
 	{
@@ -1297,7 +1297,7 @@ local pairs = [
 		de = "Feuerblut-Tonikum"
 	}
 	{
-		en = "Energy radiates from the within this character thanks to having ingested a fiery concoction."
+		en = "Energy radiates from within this character thanks to having ingested a fiery concoction."
 		de = "Energie strömt aus dem Inneren dieses Charakters, seit er ein feuriges Gebräu getrunken hat."
 	}
 	{

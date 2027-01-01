@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -294,7 +294,7 @@ local pairs = [
 		de = "Gepanzerter <race:t>"
 	}
 	{
-		// ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(this.getContainer().getActor()) + " had some of his bleeding wounds close");
+		// ::Tactical.EventLog.log(::Const.UI.getColorizedEntityName(actor) + " had some of his bleeding wounds close");
 		mode = "pattern"
 		en = "<n1:str_tag> had some of his bleeding wounds close"
 		de = "Bei <n1> schließen sich einige der blutenden Wunden"

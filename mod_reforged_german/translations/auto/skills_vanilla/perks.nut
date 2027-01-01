@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -50,14 +50,14 @@ local pairs = [
 		de = "Der nächste Stichangriff mit einem Speer kostet <v1> [Aktionspunkte|Concept.ActionPoints] und verursacht <v2> weniger [Erschöpfung|Concept.Fatigue]"
 	}
 	{
-		// text = "Will expire upon switching your weapon or moving" + (maxTilesAllowed == 0 ? "" : "more than " + maxTilesAllowed + " tile(s)")
+		// text = "Will expire upon switching your weapon or moving" + (maxTilesAllowed == 0 ? "" : " more than " + maxTilesAllowed + " tile(s)")
 		en = "Will expire upon switching your weapon or moving"
 		de = "Endet, wenn du deine Waffe wechselst oder dich bewegst"
 	}
 	{
-		// text = "Will expire upon switching your weapon or moving" + (maxTilesAllowed == 0 ? "" : "more than " + maxTilesAllowed + " tile(s)")
+		// text = "Will expire upon switching your weapon or moving" + (maxTilesAllowed == 0 ? "" : " more than " + maxTilesAllowed + " tile(s)")
 		plural = "n"
-		en = "Will expire upon switching your weapon or movingmore than <n:int> tile(s)"
+		en = "Will expire upon switching your weapon or moving more than <n:int> tile(s)"
 		n1 = "Endet, wenn du deine Waffe wechselst oder dich mehr als <n> Feld weit bewegst"
 		n2 = "Endet, wenn du deine Waffe wechselst oder dich mehr als <n> Felder weit bewegst"
 	}
@@ -120,10 +120,10 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/perks/perk_nine_lives.nut
 	{
-		// return ::Reforged.Mod.Tooltips.parseString("Upon receiving the next killing blow, this character will survive with " + ::MSU.Text.colorPositive(this.m.MinHP + "-" + this.m.MaxHP) + " [Hitpoints|Concept.Hitpoints], all damage over time [effects|Concept.StatusEffect] will be removed, and [Melee Skill|Concept.MeleeSkill], [Melee Defense|Concept.MeleeDefense], [Resolve|Concept.Bravery] and [Initiative|Concept.Initiative] will be increased until the start of their next [turn|Concept.Turn].");
+		// return ::Reforged.Mod.Tooltips.parseString("Upon receiving the next killing blow, this character will survive with " + ::MSU.Text.colorPositive(this.m.MinHP + "-" + this.m.MaxHP) + " [Hitpoints|Concept.Hitpoints], all damage over time [effects|Concept.StatusEffect] will be removed, and [Melee Defense|Concept.MeleeDefense], [Ranged Defense|Concept.RangeDefense], [Resolve|Concept.Bravery] and [Initiative|Concept.Initiative] will be increased until the start of their next [turn|Concept.Turn].");
 		mode = "pattern"
-		en = "Upon receiving the next killing blow, this character will survive with <hp:str_tag> [Hitpoints|Concept.Hitpoints], all damage over time [effects|Concept.StatusEffect] will be removed, and [Melee Skill|Concept.MeleeSkill], [Melee Defense|Concept.MeleeDefense], [Resolve|Concept.Bravery] and [Initiative|Concept.Initiative] will be increased until the start of their next [turn|Concept.Turn]."
-		de = "Den nächsten tödlichen Treffer überlebt dieser Charakter mit <hp> [Lebenspunkten|Concept.Hitpoints]. Alle [Effekte|Concept.StatusEffect] mit Schaden über Zeit werden entfernt, und [Nahkampf|Concept.MeleeSkill], [Nahabwehr|Concept.MeleeDefense], [Willenskraft|Concept.Bravery] und [Initiative|Concept.Initiative] sind bis zum Beginn seines nächsten [Zuges|Concept.Turn] erhöht."
+		en = "Upon receiving the next killing blow, this character will survive with <hp:str_tag> [Hitpoints|Concept.Hitpoints], all damage over time [effects|Concept.StatusEffect] will be removed, and [Melee Defense|Concept.MeleeDefense], [Ranged Defense|Concept.RangeDefense], [Resolve|Concept.Bravery] and [Initiative|Concept.Initiative] will be increased until the start of their next [turn|Concept.Turn]."
+		de = "Den nächsten tödlichen Treffer überlebt dieser Charakter mit <hp> [Lebenspunkten|Concept.Hitpoints]. Alle [Effekte|Concept.StatusEffect] mit Schaden über Zeit werden entfernt, und [Nahabwehr|Concept.MeleeDefense], [Fernabwehr|Concept.RangeDefense], [Willenskraft|Concept.Bravery] und [Initiative|Concept.Initiative] sind bis zum Beginn seines nächsten [Zuges|Concept.Turn] erhöht."
 	}
 ]
 ::Rosetta.add(rosetta, pairs);

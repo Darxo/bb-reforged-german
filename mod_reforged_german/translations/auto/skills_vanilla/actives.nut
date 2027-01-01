@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -85,8 +85,8 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/actives/corpse_explosion_skill.nut
 	{
-		en = "Detonate a corpse or Flesh Cradle, destroying it in a gruesome explosion. The blast deals damage to any target standing on the corpse and all adjacent enemies and leaves a lingering miasma on all affected tiles."
-		de = "Lass eine Leiche oder Fleischwiege in einer grausigen Explosion zerbersten. Sie verursacht Schaden an jedem, der auf der Leiche steht, und an allen angrenzenden Gegnern und hinterlässt auf allen betroffenen Feldern Miasma."
+		en = "Detonate a corpse or Flesh Cradle, destroying it in a gruesome explosion. The blast deals damage to any character standing on the corpse or on adjacent tiles, friend and foe alike, and leaves a lingering miasma on all affected tiles."
+		de = "Lass eine Leiche oder Fleischwiege in einer grausigen Explosion zerbersten. Sie verursacht Schaden an jedem, der auf der Leiche oder einem angrenzenden Feld steht, Freund wie Feind, und hinterlässt auf allen betroffenen Feldern Miasma."
 	}
 	// FILE: mod_reforged/hooks/skills/actives/corpse_hurl_skill.nut
 	{
@@ -140,8 +140,25 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/actives/fire_handgonne_skill.nut
 	{
+		// icon = takeAim == null ? "ui/icons/special.png" : ::Reforged.Mod.Tooltips.parseString(::Reforged.NestedTooltips.getNestedSkillImage(takeAim, "entityId:" + this.getContainer().getActor().getID())),
+		en = "ui/icons/special.png"
+		de = ""
+	}
+	{
+		// icon = takeAim == null ? "ui/icons/special.png" : ::Reforged.Mod.Tooltips.parseString(::Reforged.NestedTooltips.getNestedSkillImage(takeAim, "entityId:" + this.getContainer().getActor().getID())),
+		mode = "pattern"
+		en = "<::Reforged.Mod.Tooltips.parseString(::Reforged.NestedTooltips.getNestedSkillImage(takeAim, entityId: + this.getContainer().getActor().getID()))>"
+		de = ""
+	}
+	{
+		// text = takeAim == null ? "Can hit up to 6 targets" : "Can hit up to 9 targets at a distance of 2 tiles, or up to 6 targets at a greater distance"
 		en = "Can hit up to 6 targets"
 		de = "Kann bis zu 6 Ziele treffen"
+	}
+	{
+		// text = takeAim == null ? "Can hit up to 6 targets" : "Can hit up to 9 targets at a distance of 2 tiles, or up to 6 targets at a greater distance"
+		en = "Can hit up to 9 targets at a distance of 2 tiles, or up to 6 targets at a greater distance"
+		de = "Kann auf 2 Felder Entfernung bis zu 9 Ziele treffen, auf größere Entfernung bis zu 6 Ziele"
 	}
 	{
 		en = ". This chance is unaffected by objects or characters in the line of fire"
@@ -181,7 +198,7 @@ local pairs = [
 		de = "Markiert ein Feld und die Felder ringsum für einen Einschlag im nächsten [Zug|Concept.Turn] dieses Charakters. Wer dort steht, erleidet beim Einschlag Schaden und womöglich einen [$ $|Skill+shellshocked_effect]"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("Can only be used once every " + ::MSU.Text.colorNegative(this.m.Cooldown) + " [turns|Concept.Turn]")
+		// text = ::Reforged.Mod.Tooltips.parseString("Can only be used once every " + ::MSU.Text.colorNegative(2) + " [turns|Concept.Turn]")
 		mode = "pattern"
 		en = "Can only be used once every <v1:val_tag> [turns|Concept.Turn]"
 		de = "Nur alle <v1> [Züge|Concept.Turn] einsetzbar"
@@ -350,16 +367,16 @@ local pairs = [
 		de = "Wecke die tiefsten Ängste deiner Ziele und lass sie vor Schreck erstarren!"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("The target receives a negative mental [morale check|Concept.Morale] with a " + ::MSU.Text.colorNegative(-15) + " penalty to [Resolve|Concept.Bravery]")
+		// text = ::Reforged.Mod.Tooltips.parseString("Every enemy on the target tile and adjacent tiles receives a negative mental [morale check|Concept.Morale] with a " + ::MSU.Text.colorNegative(-15) + " penalty to [Resolve|Concept.Bravery]")
 		mode = "pattern"
-		en = "The target receives a negative mental [morale check|Concept.Morale] with a <v1:val_tag> penalty to [Resolve|Concept.Bravery]"
-		de = "Löst beim Ziel eine negative geistige [Moralprobe|Concept.Morale] mit <v1> [Willenskraft|Concept.Bravery] aus"
+		en = "Every enemy on the target tile and adjacent tiles receives a negative mental [morale check|Concept.Morale] with a <v1:val_tag> penalty to [Resolve|Concept.Bravery]"
+		de = "Löst bei jedem Gegner auf dem Zielfeld und den angrenzenden Feldern eine negative geistige [Moralprobe|Concept.Morale] mit <v1> [Willenskraft|Concept.Bravery] aus"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("The target receives an additional mental [morale check|Concept.Morale] with a " + ::MSU.Text.colorNegative(-5) + " penalty to [Resolve|Concept.Bravery]. If this [morale check|Concept.MoraleCheck] succeeds, the target gains the [$ $|Skill+horrified_effect] effect")
+		// text = ::Reforged.Mod.Tooltips.parseString("Every affected enemy receives an additional mental [morale check|Concept.Morale] with a " + ::MSU.Text.colorNegative(-5) + " penalty to [Resolve|Concept.Bravery]. Failing the [morale check|Concept.Morale], the target gains the [$ $|Skill+horrified_effect] effect")
 		mode = "pattern"
-		en = "The target receives an additional mental [morale check|Concept.Morale] with a <v1:val_tag> penalty to [Resolve|Concept.Bravery]. If this [morale check|Concept.MoraleCheck] succeeds, the target gains the [$ $|Skill+horrified_effect] effect"
-		de = "Löst beim Ziel eine weitere geistige [Moralprobe|Concept.Morale] mit <v1> [Willenskraft|Concept.Bravery] aus. Ist diese [Moralprobe|Concept.MoraleCheck] erfolgreich, erhält das Ziel den Effekt [$ $|Skill+horrified_effect]"
+		en = "Every affected enemy receives an additional mental [morale check|Concept.Morale] with a <v1:val_tag> penalty to [Resolve|Concept.Bravery]. Failing the [morale check|Concept.Morale], the target gains the [$ $|Skill+horrified_effect] effect"
+		de = "Löst bei jedem betroffenen Gegner eine weitere geistige [Moralprobe|Concept.Morale] mit <v1> [Willenskraft|Concept.Bravery] aus. Ist diese [Moralprobe|Concept.Morale] erfolgreich, erhält das Ziel den Effekt [$ $|Skill+horrified_effect]"
 	}
 	// FILE: mod_reforged/hooks/skills/actives/hyena_bite_skill.nut
 	{
@@ -367,10 +384,16 @@ local pairs = [
 		de = "Ein Angriff, der sich durch die Rüstung bis ins Fleisch darunter bohrt!"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("Inflicts [$ $|Skill+bleeding_effect] when dealing at least " + ::MSU.Text.colorNegative(::Const.Combat.MinDamageToApplyBleeding) + " damage to [Hitpoints|Concept.Hitpoints]")
+		// text = ::Reforged.Mod.Tooltips.parseString("Inflicts " + (stacks == 1 ? "" : ::MSU.Text.colorPositive(stacks) + " stacks of ") + "[$ $|Skill+bleeding_effect] when dealing at least " + ::MSU.Text.colorNegative(::Const.Combat.MinDamageToApplyBleeding) + " damage to [Hitpoints|Concept.Hitpoints]")
 		mode = "pattern"
 		en = "Inflicts [$ $|Skill+bleeding_effect] when dealing at least <v1:val_tag> damage to [Hitpoints|Concept.Hitpoints]"
 		de = "Verursacht [Blutungen|Skill+bleeding_effect] ab <v1> Schaden an [Lebenspunkten|Concept.Hitpoints]"
+	}
+	{
+		// text = ::Reforged.Mod.Tooltips.parseString("Inflicts " + (stacks == 1 ? "" : ::MSU.Text.colorPositive(stacks) + " stacks of ") + "[$ $|Skill+bleeding_effect] when dealing at least " + ::MSU.Text.colorNegative(::Const.Combat.MinDamageToApplyBleeding) + " damage to [Hitpoints|Concept.Hitpoints]")
+		mode = "pattern"
+		en = "Inflicts <v1:val_tag> stacks of [$ $|Skill+bleeding_effect] when dealing at least <v2:val_tag> damage to [Hitpoints|Concept.Hitpoints]"
+		de = "Verursacht <v1> Stapel [Blutung|Skill+bleeding_effect] ab <v2> Schaden an [Lebenspunkten|Concept.Hitpoints]"
 	}
 	// FILE: mod_reforged/hooks/skills/actives/insects_skill.nut
 	{
@@ -392,8 +415,8 @@ local pairs = [
 		de = "Friss sie bei lebendigem Leib!"
 	}
 	{
-		en = "Kills the target"
-		de = "Tötet das Ziel"
+		en = "Kills every adjacent enemy"
+		de = "Tötet jeden angrenzenden Gegner"
 	}
 	// FILE: mod_reforged/hooks/skills/actives/kraken_ensnare_skill.nut
 	{
@@ -420,7 +443,7 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/actives/lesser_flesh_golem_attack_skill.nut
 	{
-		en = "A blunt melee attack that [$ $|Skill+dazed_effect] the target on hit if they are not immune to being [$ $|Skill+stunned_effect]."
+		en = "A blunt melee attack that [dazes|Skill+dazed_effect] the target on hit if they are not immune to being [$ $|Skill+stunned_effect]."
 		de = "Ein Wuchtangriff im Nahkampf, der das Ziel bei einem Treffer [benommen|Skill+dazed_effect] macht, sofern es nicht immun gegen [Betäubung|Skill+stunned_effect] ist."
 	}
 	// FILE: mod_reforged/hooks/skills/actives/line_breaker.nut
@@ -481,7 +504,7 @@ local pairs = [
 		// text = ::Reforged.Mod.Tooltips.parseString("Consumes 2 adjacent " + ::Const.Strings.EntityNamePlural[entityType] + " and makes you [$ $|Skill+golem_racial] larger")
 		mode = "pattern"
 		en = "Consumes 2 adjacent <monsters:str> and makes you [$ $|Skill+golem_racial] larger"
-		de = "Nimmt 2 angrenzende <monsters:t> in sich auf und macht dich zu einem größeren [$ $|Skill+golem_racial]"
+		de = "Nimmt 2 angrenzende <monsters:t?> in sich auf und macht dich zu einem größeren [$ $|Skill+golem_racial]"
 	}
 	// FILE: mod_reforged/hooks/skills/actives/miasma_skill.nut
 	{
@@ -495,10 +518,10 @@ local pairs = [
 		de = "Auf den Zielfeldern hängt <v1> [Runden|Concept.Round] lang Miasma"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("All characters except the undead receive " + ::MSU.Text.colorNegative(5) + " - " + ::MSU.Text.colorNegative(10) + " damage when they end their [turn|Concept.Turn] in the miasma")
+		// text = ::Reforged.Mod.Tooltips.parseString("All characters except the undead and those immune to poison receive " + ::MSU.Text.colorNegative(5) + " - " + ::MSU.Text.colorNegative(10) + " damage when they end their [turn|Concept.Turn] in the miasma")
 		mode = "pattern"
-		en = "All characters except the undead receive <v1:val_tag> - <v2:val_tag> damage when they end their [turn|Concept.Turn] in the miasma"
-		de = "Alle Charaktere außer Untoten erleiden <v1> - <v2> Schaden, wenn sie ihren [Zug|Concept.Turn] im Miasma beenden"
+		en = "All characters except the undead and those immune to poison receive <v1:val_tag> - <v2:val_tag> damage when they end their [turn|Concept.Turn] in the miasma"
+		de = "Alle Charaktere außer Untoten und solchen, die immun gegen Gift sind, erleiden <v1> - <v2> Schaden, wenn sie ihren [Zug|Concept.Turn] im Miasma beenden"
 	}
 	{
 		en = "Blows away existing tile effects like Fire or Smoke"
@@ -517,6 +540,12 @@ local pairs = [
 	{
 		en = "Plunge your target into a world of nightmares and feast upon their souls while they sleep!"
 		de = "Stürze dein Ziel in eine Welt voller Albträume und labe dich an seiner Seele, während es schläft!"
+	}
+	{
+		// text = ::Reforged.Mod.Tooltips.parseString("Inflicts " + ::MSU.Text.colorDamage(25) + " - " + ::MSU.Text.colorDamage(30) + " damage that ignores armor, reduced by " + ::MSU.Text.colorDamage(1) + " for every " + ::MSU.Text.colorDamage(4) + " [Resolve|Concept.Bravery] of the target, down to a minimum of " + ::MSU.Text.colorDamage(5) + " - " + ::MSU.Text.colorDamage(10))
+		mode = "pattern"
+		en = "Inflicts <v1:val_tag> - <v2:val_tag> damage that ignores armor, reduced by <v3:val_tag> for every <v4:val_tag> [Resolve|Concept.Bravery] of the target, down to a minimum of <v5:val_tag> - <v6:val_tag>"
+		de = "Verursacht <v1> - <v2> Schaden, der Rüstung ignoriert. Je <v4> [Willenskraft|Concept.Bravery] des Ziels verringern ihn um <v3>, auf mindestens <v5> - <v6>"
 	}
 	{
 		en = "Can only be used on [$ $|Skill+sleeping_effect] targets"
@@ -621,6 +650,20 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/actives/shieldwall.nut
 	{
+		en = "Grants additional [Melee Defense|Concept.MeleeDefense] equal to that of the equipped shield for one [turn|Concept.Turn]"
+		de = "Verleiht für einen [Zug|Concept.Turn] zusätzliche [Nahabwehr|Concept.MeleeDefense], die der des ausgerüsteten Schilds entspricht"
+	}
+	{
+		en = "Grants additional [Ranged Defense|Concept.RangeDefense] equal to that of the equipped shield for one [turn|Concept.Turn]"
+		de = "Verleiht für einen [Zug|Concept.Turn] zusätzliche [Fernabwehr|Concept.RangeDefense], die der des ausgerüsteten Schilds entspricht"
+	}
+	{
+		// text = ::Reforged.Mod.Tooltips.parseString("Grants another " + ::MSU.Text.colorPositive("+5") + " [Melee Defense|Concept.MeleeDefense] and [Ranged Defense|Concept.RangeDefense] for each adjacent ally also using Shieldwall, up to " + ::MSU.Text.colorPositive("+" + (5 * ::Const.Combat.ShieldWallMaxAllies)))
+		mode = "pattern"
+		en = "Grants another <v1:val_tag> [Melee Defense|Concept.MeleeDefense] and [Ranged Defense|Concept.RangeDefense] for each adjacent ally also using Shieldwall, up to <v2:val_tag>"
+		de = "Zusätzlich <v1> [Nahabwehr|Concept.MeleeDefense] und [Fernabwehr|Concept.RangeDefense] für jeden angrenzenden Verbündeten, der ebenfalls 'Schildwall' einsetzt, bis zu <v2>"
+	}
+	{
 		en = "Removes the penalty to shield defenses from built [Fatigue|Concept.Fatigue]"
 		de = "Hebt den Abzug auf die Abwehr von Schilden durch aufgebaute [Erschöpfung|Concept.Fatigue] auf"
 	}
@@ -666,9 +709,9 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/actives/sling_stone_skill.nut
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("Has a " + ::MSU.Text.colorNegative("100%") + " chance to [$ $|Skill+dazed_effect] the target on a hit to the head")
+		// text = ::Reforged.Mod.Tooltips.parseString("Has a " + ::MSU.Text.colorNegative("100%") + " chance to [daze|Skill+dazed_effect] the target on a hit to the head")
 		mode = "pattern"
-		en = "Has a <v1:val_tag> chance to [$ $|Skill+dazed_effect] the target on a hit to the head"
+		en = "Has a <v1:val_tag> chance to [daze|Skill+dazed_effect] the target on a hit to the head"
 		de = "<v1> Chance, das Ziel bei einem Kopftreffer [benommen|Skill+dazed_effect] zu machen"
 	}
 	// FILE: mod_reforged/hooks/skills/actives/spearwall.nut
@@ -685,8 +728,8 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/actives/spike_skill.nut
 	{
-		en = "A powerful piercing melee attack that strikes up to three enemies in a line."
-		de = "Ein kräftiger Stichangriff im Nahkampf, der bis zu drei Gegner in einer Linie trifft."
+		en = "A powerful piercing melee attack that strikes up to three targets in a line, friend and foe alike."
+		de = "Ein kräftiger Stichangriff im Nahkampf, der bis zu drei Ziele in einer Linie trifft, Freund wie Feind."
 	}
 	// FILE: mod_reforged/hooks/skills/actives/split_shield.nut
 	{
@@ -783,8 +826,12 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/actives/tail_slam_skill.nut
 	{
-		en = "Slam your tail from above with full force to smash the target to bits."
-		de = "Lass deinen Schweif mit voller Wucht von oben niedersausen, um das Ziel zu zerschmettern."
+		en = "Slam your tail in a wide arc across three tiles, hitting friend and foe alike."
+		de = "Schwinge deinen Schweif in weitem Bogen über drei Felder und triff dabei Freund wie Feind."
+	}
+	{
+		en = "Will randomly either [daze|Skill+dazed_effect], [stun|Skill+stunned_effect] or knock back each target hit"
+		de = "Jedes getroffene Ziel wird zufällig entweder [benommen|Skill+dazed_effect] gemacht, [betäubt|Skill+stunned_effect] oder zurückgestoßen"
 	}
 	// FILE: mod_reforged/hooks/skills/actives/tail_slam_split_skill.nut
 	{
@@ -866,16 +913,34 @@ local pairs = [
 		de = "Wirf einen Brocken aus deinem Sand und Stein auf ein Ziel und zerfalle dabei in kleinere lebende Teile!"
 	}
 	{
-		// text = format("Will spawn %s%s adjacent to the target", ::Const.Strings.getArticle(::Const.Strings.EntityName[entityType]), ::Const.Strings.EntityName[entityType])
+		// splitText = "one medium and two small " + namePlural + " adjacent to you";
 		mode = "pattern"
-		en = "Will spawn <article:word> <monster:str> adjacent to the target"
-		de = "Auf einem Feld neben dem Ziel erscheint: <monster:t>"
+		en = "one medium and two small <namePlural> adjacent to you"
+		de = ""
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("Will reduce your size and spawn two " + ::Const.Strings.EntityNamePlural[entityType] + " of this size adjacent to you")
+		// splitText = "one small " + name + " adjacent to you";
 		mode = "pattern"
-		en = "Will reduce your size and spawn two <monsters:str> of this size adjacent to you"
-		de = "Verringert deine Größe und lässt angrenzend an dich zwei <monsters:t> derselben Größe erscheinen"
+		en = "one small <name> adjacent to you"
+		de = ""
+	}
+	{
+		// splitText = "smaller " + namePlural + " adjacent to you: one medium and two small if you are large, one small if you are medium";
+		mode = "pattern"
+		en = "smaller <namePlural> adjacent to you: one medium and two small if you are large, one small if you are medium"
+		de = ""
+	}
+	{
+		// text = format("Will spawn %s%s adjacent to the target", ::Const.Strings.getArticle(name), name)
+		mode = "pattern"
+		en = "Will spawn <article:word> <monster:str> adjacent to the target"
+		de = "Auf einem Feld neben dem Ziel erscheint: <monster:t?>"
+	}
+	{
+		// text = "Will reduce your size and spawn " + splitText
+		mode = "pattern"
+		en = "Will reduce your size and spawn <splitText>"
+		de = ""
 	}
 	// FILE: mod_reforged/hooks/skills/actives/throw_javelin.nut
 	{
@@ -977,7 +1042,7 @@ local pairs = [
 		de = "Bei einem Treffer [taumelt|Skill+staggered_effect] das Ziel und wird [verwurzelt|Skill+rooted_effect]"
 	}
 	{
-		en = "Will [$ $|Skill+rooted_effect] the target upon a successful [attack of opportunity|Concept.ZoneOfControl]"
+		en = "Will [root|Skill+rooted_effect] the target upon a successful [attack of opportunity|Concept.ZoneOfControl]"
 		de = "[Verwurzelt|Skill+rooted_effect] das Ziel bei einem erfolgreichen [Gelegenheits-Angriff|Concept.ZoneOfControl]"
 	}
 	// FILE: mod_reforged/hooks/skills/actives/warcry.nut

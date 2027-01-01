@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -17,10 +17,10 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/skills/traits/brute_trait.nut
 	{
-		// entry.text = "Deal " + ::MSU.Text.colorPositive("15%") + " more Melee Damage on a hit to the head";
+		// entry.text = "Deal " + ::MSU.Text.colorPositive("+15%") + " Melee Damage on a hit to the head";
 		mode = "pattern"
-		en = "Deal <v1:val_tag> more Melee Damage on a hit to the head"
-		de = "Verursacht bei Kopftreffern <v1> mehr Nahkampfschaden"
+		en = "Deal <v1:val_tag> Melee Damage on a hit to the head"
+		de = "Verursacht bei Kopftreffern <v1> Nahkampfschaden"
 	}
 	// FILE: mod_reforged/hooks/skills/traits/disloyal_trait.nut
 	{

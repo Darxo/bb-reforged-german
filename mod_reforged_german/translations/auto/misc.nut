@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -46,8 +46,8 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/retinue/followers/blacksmith_follower.nut
 	{
-		en = ", weapons"
-		de = ""
+		en = "Recovers armor, helmets and shields of your men even if they are broken"
+		de = "Rettet Rüstungen, Helme und Schilde deiner Männer, selbst wenn sie zerbrochen sind"
 	}
 	// FILE: mod_reforged/hooks/retinue/followers/drill_sergeant_follower.nut
 	{

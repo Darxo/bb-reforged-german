@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -275,10 +275,10 @@ local pairs = [
 		de = "Dieser Charakter ist bereit, die Blöße eines Angreifers auszunutzen, der ihn verfehlt hat."
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorNegative("+" + this.m.HitChanceIncrease) + " [Melee Skill|Concept.MeleeSkill] or ignore shield defense when attacking:")
+		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorPositive("+" + this.m.HitChanceIncrease) + " [Melee Skill|Concept.MeleeSkill] or ignore shield defense, and deal " + ::MSU.Text.colorizeMult(this.m.DamageTotalMult) + " more damage when attacking:")
 		mode = "pattern"
-		en = "<v1:val_tag> [Melee Skill|Concept.MeleeSkill] or ignore shield defense when attacking:"
-		de = "<v1> [Nahkampf|Concept.MeleeSkill], oder ignoriert die Abwehr durch Schilde, bei Angriffen auf:"
+		en = "<v1:val_tag> [Melee Skill|Concept.MeleeSkill] or ignore shield defense, and deal <v2:val_tag> more damage when attacking:"
+		de = "<v1> [Nahkampf|Concept.MeleeSkill], oder ignoriert die Abwehr durch Schilde, und <v2> mehr Schaden bei Angriffen auf:"
 	}
 	{
 		en = "Will expire upon your next attack or [waiting|Concept.Wait] or ending your [turn|Concept.Turn]"
@@ -404,8 +404,8 @@ local pairs = [
 		de = "<v1> mehr Schaden und <v2> Rüstungs-Durchschlag gegen:"
 	}
 	{
-		en = "The damage bonus will be lost upon swapping an item or [waiting|Concept.Wait] or ending your [turn|Concept.Turn]"
-		de = "Der Schadensbonus endet, wenn du einen Gegenstand wechselst, [wartest|Concept.Wait] oder deinen [Zug|Concept.Turn] beendest"
+		en = "The damage bonus will be lost upon any action other than an attack, [waiting|Concept.Wait] or ending your [turn|Concept.Turn]"
+		de = "Der Schadensbonus endet, wenn du etwas anderes tust als anzugreifen, [wartest|Concept.Wait] oder deinen [Zug|Concept.Turn] beendest"
 	}
 	// FILE: scripts/skills/perks/perk_rf_hybridization.nut
 	{
@@ -776,21 +776,21 @@ local pairs = [
 		de = "In Todesgefahr sind die Sinne dieses Charakters geschärft."
 	}
 	{
-		// name += "(x" + this.m.HitStacks + " hits, x" + this.m.MissStacks + " misses)";
+		// name += " (x" + this.m.HitStacks + " hits, x" + this.m.MissStacks + " misses)";
 		mode = "pattern"
-		en = "(x<this.m.HitStacks> hits, x<this.m.MissStacks> misses)"
+		en = " (x<this.m.HitStacks> hits, x<this.m.MissStacks> misses)"
 		de = ""
 	}
 	{
-		// name += "(x" + this.m.HitStacks + " hits)";
+		// name += " (x" + this.m.HitStacks + " hits)";
 		mode = "pattern"
-		en = "(x<this.m.HitStacks> hits)"
+		en = " (x<this.m.HitStacks> hits)"
 		de = ""
 	}
 	{
-		// name += "(x" + this.m.MissStacks + " misses)";
+		// name += " (x" + this.m.MissStacks + " misses)";
 		mode = "pattern"
-		en = "(x<this.m.MissStacks> misses)"
+		en = " (x<this.m.MissStacks> misses)"
 		de = ""
 	}
 	// FILE: scripts/skills/perks/perk_rf_sweeping_strikes.nut
@@ -991,10 +991,10 @@ local pairs = [
 		de = "<v1> [Initiative|Concept.Initiative]"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("Will expire upon using [Wait|Concept.Wait] or [$ $|Skill+recover_skill] or getting [$ $|Skill+stunned_effect], rooted, or [$ $|Skill+staggered_effect] or ending the [turn|Concept.Turn] with more than " + ::Math.floor(this.getContainer().getActor().getActionPointsMax() / 2) + " [Action Points|Concept.ActionPoints] remaining")
+		// text = ::Reforged.Mod.Tooltips.parseString("Will expire upon using [Wait|Concept.Wait] or [$ $|Skill+recover_skill] or getting [$ $|Skill+stunned_effect], rooted, or [$ $|Skill+staggered_effect], or [fleeing|Concept.Morale], or ending the [turn|Concept.Turn] with more than " + ::Math.floor(this.getContainer().getActor().getActionPointsMax() / 2) + " [Action Points|Concept.ActionPoints] remaining")
 		mode = "pattern"
-		en = "Will expire upon using [Wait|Concept.Wait] or [$ $|Skill+recover_skill] or getting [$ $|Skill+stunned_effect], rooted, or [$ $|Skill+staggered_effect] or ending the [turn|Concept.Turn] with more than <n1:int> [Action Points|Concept.ActionPoints] remaining"
-		de = "Endet, wenn du [wartest|Concept.Wait], [$ $|Skill+recover_skill] einsetzt, [betäubt|Skill+stunned_effect], festgehalten oder ins [Taumeln|Skill+staggered_effect] gebracht wirst oder den [Zug|Concept.Turn] mit mehr als <n1> übrigen [Aktionspunkten|Concept.ActionPoints] beendest"
+		en = "Will expire upon using [Wait|Concept.Wait] or [$ $|Skill+recover_skill] or getting [$ $|Skill+stunned_effect], rooted, or [$ $|Skill+staggered_effect], or [fleeing|Concept.Morale], or ending the [turn|Concept.Turn] with more than <n1:int> [Action Points|Concept.ActionPoints] remaining"
+		de = "Endet, wenn du [wartest|Concept.Wait], [$ $|Skill+recover_skill] einsetzt, [betäubt|Skill+stunned_effect], festgehalten oder ins [Taumeln|Skill+staggered_effect] gebracht wirst, [fliehst|Concept.Morale] oder den [Zug|Concept.Turn] mit mehr als <n1> übrigen [Aktionspunkten|Concept.ActionPoints] beendest"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("Will cause you to lose all stacks of " + ::Reforged.NestedTooltips.getNestedPerkName(this))

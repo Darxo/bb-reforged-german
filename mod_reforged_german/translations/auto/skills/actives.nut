@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -61,8 +61,8 @@ local pairs = [
 		de = "Pfeil ins Knie"
 	}
 	{
-		en = "A debilitating shot aimed at the knees of your target to cripple their ability to move and defend themselves. Can only be used against targets who can receive leg [injuries|Concept.InjuryTemporary]."
-		de = "Ein verkrüppelnder Schuss auf die Knie deines Ziels, das sich danach schlechter bewegen und verteidigen kann. Nur gegen Ziele einsetzbar, die [Verletzungen|Concept.InjuryTemporary] an den Beinen erleiden können."
+		en = "A debilitating shot aimed at the knees of your target to cripple their ability to move. Can only be used against targets who can receive leg [injuries|Concept.InjuryTemporary]."
+		de = "Ein verkrüppelnder Schuss auf die Knie deines Ziels, das sich danach schlechter bewegen kann. Nur gegen Ziele einsetzbar, die [Verletzungen|Concept.InjuryTemporary] an den Beinen erleiden können."
 	}
 	{
 		en = "Will apply [$ $|Skill+rf_arrow_to_the_knee_debuff_effect] effect to the target on a hit"
@@ -194,10 +194,14 @@ local pairs = [
 		de = "Befiehl deinen Männern, so schnell wie möglich anzugreifen!"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("You and allies of your faction within " + ::MSU.Text.colorPositive("4") + " tiles who have at least " + ::MSU.Text.colorNegative("10") + " [Fatigue|Concept.Fatigue] remaining gain the [$ $|Skill+adrenaline_effect] effect and build " + ::MSU.Text.colorNegative("10") + " [Fatigue|Concept.Fatigue]")
+		en = "Gain the [$ $|Skill+adrenaline_effect] effect"
+		de = "Verleiht den Effekt [$ $|Skill+adrenaline_effect]"
+	}
+	{
+		// text = ::Reforged.Mod.Tooltips.parseString("Allies of your faction within " + ::MSU.Text.colorPositive("4") + " tiles who have at least " + ::MSU.Text.colorNegative("10") + " [Fatigue|Concept.Fatigue] remaining also gain the [$ $|Skill+adrenaline_effect] effect and build " + ::MSU.Text.colorNegative("10") + " [Fatigue|Concept.Fatigue]")
 		mode = "pattern"
-		en = "You and allies of your faction within <v1:val_tag> tiles who have at least <v2:val_tag> [Fatigue|Concept.Fatigue] remaining gain the [$ $|Skill+adrenaline_effect] effect and build <v3:val_tag> [Fatigue|Concept.Fatigue]"
-		de = "Du und Verbündete deiner Fraktion im Umkreis von <v1> Feldern, die noch mindestens <v2> [Erschöpfung|Concept.Fatigue] aufbauen können, erhalten den Effekt [$ $|Skill+adrenaline_effect] und bauen <v3> [Erschöpfung|Concept.Fatigue] auf"
+		en = "Allies of your faction within <v1:val_tag> tiles who have at least <v2:val_tag> [Fatigue|Concept.Fatigue] remaining also gain the [$ $|Skill+adrenaline_effect] effect and build <v3:val_tag> [Fatigue|Concept.Fatigue]"
+		de = "Verbündete deiner Fraktion im Umkreis von <v1> Feldern, die noch mindestens <v2> [Erschöpfung|Concept.Fatigue] aufbauen können, erhalten ebenfalls den Effekt [$ $|Skill+adrenaline_effect] und bauen <v3> [Erschöpfung|Concept.Fatigue] auf"
 	}
 	{
 		en = "Does not affect allies who are [fleeing|Concept.Morale], [$ $|Skill+stunned_effect], or [$ $|Skill+sleeping_effect]"
@@ -550,6 +554,13 @@ local pairs = [
 		en = "Targets hit are inflicted with [$ $|Skill+rf_grave_chill_effect]"
 		de = "Belegt getroffene Ziele mit dem Effekt [$ $|Skill+rf_grave_chill_effect]"
 	}
+	// FILE: scripts/skills/actives/rf_flail_pole_skill.nut
+	{
+		// text = "Has " + ::MSU.Text.colorNegative("-15%") + " chance to hit targets directly adjacent because the weapon is too unwieldy"
+		mode = "pattern"
+		en = "Has <v1:val_tag> chance to hit targets directly adjacent because the weapon is too unwieldy"
+		de = "<v1> Trefferchance gegen direkt angrenzende Ziele, weil die Waffe zu unhandlich ist"
+	}
 	// FILE: scripts/skills/actives/rf_flaming_arrows_skill.nut
 	{
 		en = "Flaming Arrow"
@@ -560,8 +571,8 @@ local pairs = [
 		de = "Ein Pfeil mit brennbarer Ladung, der zusätzlichen Feuerschaden verursacht und das Zielfeld in Brand setzt, sich aber nur schwer verschießen lässt."
 	}
 	{
-		en = "Will trigger a negative [morale check|Concept.MoraleCheck] for the character hit and all adjacent enemies"
-		de = "Löst beim getroffenen Charakter und allen angrenzenden Gegnern eine negative [Moralprobe|Concept.MoraleCheck] aus"
+		en = "Will trigger a negative [morale check|Concept.Morale] for the character hit and all adjacent enemies"
+		de = "Löst beim getroffenen Charakter und allen angrenzenden Gegnern eine negative [Moralprobe|Concept.Morale] aus"
 	}
 	{
 		// text = ::Reforged.Mod.Tooltips.parseString("If a target is hit, will light the tile on fire for " + ::MSU.Text.colorNegative(2) + " [rounds|Concept.Round]")
@@ -575,8 +586,8 @@ local pairs = [
 		de = "Folgeangriff"
 	}
 	{
-		en = "Prepare to attack any target in your attack range who gets hit by an ally."
-		de = "Bereite dich darauf vor, jedes Ziel in deiner Angriffsreichweite anzugreifen, das von einem Verbündeten getroffen wird."
+		en = "Prepare to attack any target in your attack range who gets hit by a melee attack of an ally during the ally's turn. If the attack hits several targets, only the first one counts."
+		de = "Bereite dich darauf vor, jedes Ziel in deiner Angriffsreichweite anzugreifen, das von einem Nahkampfangriff eines Verbündeten in dessen Zug getroffen wird. Trifft der Angriff mehrere Ziele, zählt nur das erste."
 	}
 	{
 		// text = "The damage dealt is reduced by " + ::MSU.Text.colorNegative("30%") + " and by an additional " + ::MSU.Text.colorNegative("10%") + " for every next attack up to a maximum of " + ::MSU.Text.colorNegative("90%")
@@ -585,10 +596,8 @@ local pairs = [
 		de = "Verringert den verursachten Schaden um <v1> und mit jedem weiteren Angriff um zusätzlich <v2>, bis zu einem Maximum von <v3>"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString(::MSU.Text.colorNegative("Cannot be used while [engaged|Concept.ZoneOfControl] in melee"))
-		mode = "pattern"
-		en = "<open:tag>Cannot be used while [engaged|Concept.ZoneOfControl] in melee<close:tag>"
-		de = "<open>Nicht einsetzbar, wenn der Charakter in einen Nahkampf [verwickelt|Concept.ZoneOfControl] ist<close>"
+		en = "Cannot be used while [engaged|Concept.ZoneOfControl] in melee"
+		de = "Nicht einsetzbar, wenn der Charakter in einen Nahkampf [verwickelt|Concept.ZoneOfControl] ist"
 	}
 	{
 		// text = ::MSU.Text.colorNegative("Only usable with Two-Handed Melee weapons")
@@ -646,12 +655,6 @@ local pairs = [
 		mode = "pattern"
 		en = "Inflicts <v1:val_tag> stacks of [$ $|Skill+bleeding_effect] when dealing at least <v2:val_tag> damage to [Hitpoints|Concept.Hitpoints]"
 		de = "Verursacht <v1> Stapel [Blutung|Skill+bleeding_effect] ab <v2> Schaden an [Lebenspunkten|Concept.Hitpoints]"
-	}
-	{
-		// text = "Has " + ::MSU.Text.colorNegative("-15%") + " chance to hit targets directly adjacent because the weapon is too unwieldy"
-		mode = "pattern"
-		en = "Has <v1:val_tag> chance to hit targets directly adjacent because the weapon is too unwieldy"
-		de = "<v1> Trefferchance gegen direkt angrenzende Ziele, weil die Waffe zu unhandlich ist"
 	}
 	// FILE: scripts/skills/actives/rf_great_cleave_skill.nut
 	{
@@ -737,8 +740,8 @@ local pairs = [
 		de = "Entfernt den Effekt [$ $|Skill+shieldwall_effect] vom Ziel. Hat das Ziel ihn nicht, wird es mit dem Effekt [$ $|Skill+rf_hooked_shield_effect] belegt"
 	}
 	{
-		en = "Once per [turn|Concept.Turn], the second successful use against the same target refunds all of its [Action Point|Concept.ActionPoints] cost"
-		de = "Einmal pro [Zug|Concept.Turn] erstattet der zweite erfolgreiche Einsatz gegen dasselbe Ziel die gesamten [Aktionspunkt-Kosten|Concept.ActionPoints]"
+		en = "Once per [turn|Concept.Turn], the second successful use against the same target immediately after the first refunds all of its [Action Point|Concept.ActionPoints] cost"
+		de = "Einmal pro [Zug|Concept.Turn] erstattet der zweite erfolgreiche Einsatz gegen dasselbe Ziel, direkt nach dem ersten, die gesamten [Aktionspunkt-Kosten|Concept.ActionPoints]"
 	}
 	{
 		en = "Ignores the bonus to [Melee Defense|Concept.MeleeDefense] granted by shields and [$ $|Skill+shieldwall_effect]"
@@ -959,6 +962,19 @@ local pairs = [
 		en = "You have one use for each empty [bag slot|Concept.BagSlots] that you start the battle with"
 		de = "Du hast eine Nutzung für jeden [Taschenplatz|Concept.BagSlots], der zu Beginn der Schlacht leer ist"
 	}
+	// FILE: scripts/skills/actives/rf_poleaxe_impale_skill.nut
+	{
+		// text = "Has " + ::MSU.Text.colorizeValue(this.getHitChanceModifier(), {AddSign = true, AddPercent = true}) + " chance to hit"
+		mode = "pattern"
+		en = "Has <v1:val_tag> chance to hit"
+		de = "<v1> Trefferchance"
+	}
+	{
+		// text = "Has " + ::MSU.Text.colorizeValue(this.m.AdjacentHitChanceModifier, {AddSign = true, AddPercent = true}) + " chance to hit targets directly adjacent"
+		mode = "pattern"
+		en = "Has <v1:val_tag> chance to hit targets directly adjacent"
+		de = "<v1> Trefferchance gegen direkt angrenzende Ziele"
+	}
 	// FILE: scripts/skills/actives/rf_pummel_skill.nut
 	{
 		en = "Pummel"
@@ -975,12 +991,6 @@ local pairs = [
 	{
 		en = "[Staggers|Skill+staggered_effect] the target on a hit"
 		de = "Bringt das Ziel bei einem Treffer ins [Taumeln|Skill+staggered_effect]"
-	}
-	{
-		// text = ::MSU.Text.colorNegative("Cannot be used while Rooted")
-		mode = "pattern"
-		en = "<open:tag>Cannot be used while Rooted<close:tag>"
-		de = "<open>Nicht einsetzbar, solange der Charakter festgehalten wird<close>"
 	}
 	// FILE: scripts/skills/actives/rf_sanguine_curse_skill.nut
 	{
@@ -1285,12 +1295,12 @@ local pairs = [
 		de = "<open1>Entfernt<close1> alle Fähigkeiten des ausgerüsteten Schwerts und <open2>verleiht<close2> dafür [$ $|Skill+bash] und [$ $|Skill+knock_out] bei einhändigen oder [$ $|Skill+cudgel_skill] und [$ $|Skill+strike_down_skill] bei zweihändigen Schwertern"
 	}
 	{
-		// local skillsString = this.getContainer().getActor().getMainhandItem().isItemType(::Const.Items.ItemType.TwoHanded) ? "[$ $|Skill+cudgel_skill] and [$ $|Skill+strike_down_skill]" : "[$ $|Skill+bash] and [$ $|Skill+knock_out]";
+		// local skillsString = weapon.isItemType(::Const.Items.ItemType.TwoHanded) ? "[$ $|Skill+cudgel_skill] and [$ $|Skill+strike_down_skill]" : "[$ $|Skill+bash] and [$ $|Skill+knock_out]";
 		en = "[$ $|Skill+cudgel_skill] and [$ $|Skill+strike_down_skill]"
 		de = "[$ $|Skill+cudgel_skill] und [$ $|Skill+strike_down_skill]"
 	}
 	{
-		// local skillsString = this.getContainer().getActor().getMainhandItem().isItemType(::Const.Items.ItemType.TwoHanded) ? "[$ $|Skill+cudgel_skill] and [$ $|Skill+strike_down_skill]" : "[$ $|Skill+bash] and [$ $|Skill+knock_out]";
+		// local skillsString = weapon.isItemType(::Const.Items.ItemType.TwoHanded) ? "[$ $|Skill+cudgel_skill] and [$ $|Skill+strike_down_skill]" : "[$ $|Skill+bash] and [$ $|Skill+knock_out]";
 		en = "[$ $|Skill+bash] and [$ $|Skill+knock_out]"
 		de = "[$ $|Skill+bash] und [$ $|Skill+knock_out]"
 	}
@@ -1371,6 +1381,10 @@ local pairs = [
 		en = "Does not affect targets who are undead or immune to poison"
 		de = "Wirkt nicht auf Untote und auf Ziele, die immun gegen Gift sind"
 	}
+	{
+		en = "Can only target characters at the same or lower height level"
+		de = "Nur gegen Charaktere auf gleicher oder niedrigerer Höhe einsetzbar"
+	}
 	// FILE: scripts/skills/actives/rf_vampire_bite_skill.nut
 	{
 		en = "Bite"
@@ -1385,7 +1399,7 @@ local pairs = [
 		de = "Totgebissen"
 	}
 	{
-		// text = "Has " + ::MSU.Text.colorizeValue(this.m.ChanceToHitHeadAdd, {AddSign = true}) + " chance to hit the head"
+		// text = "Has " + ::MSU.Text.colorizeValue(this.m.ChanceToHitHeadAdd, {AddSign = true, AddPercent = true}) + " chance to hit the head"
 		mode = "pattern"
 		en = "Has <v1:val_tag> chance to hit the head"
 		de = "<v1> Chance auf einen Kopftreffer"

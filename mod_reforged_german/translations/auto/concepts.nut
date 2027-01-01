@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -74,8 +74,8 @@ local pairs = [
 		de = "Automatische Verhandlungen"
 	}
 	{
-		en = "When clicking on contracts in settlements, auto-negotiate them this many times for more payment. This process will stop as soon as the employer rejects a negotiation attempt (i.e. did not increase his offer), or the negotiations fail."
-		de = "Klickst du in einer Siedlung auf einen Auftrag, wird so oft automatisch um eine höhere Bezahlung verhandelt. Das endet, sobald der Auftraggeber einen Versuch ablehnt (also sein Angebot nicht erhöht) oder die Verhandlungen scheitern."
+		en = "When you reach the negotiation screen of a contract in a settlement, auto-negotiate it this many times for more payment. This process will stop as soon as the employer rejects a negotiation attempt (i.e. did not increase his offer), or the negotiations fail."
+		de = "Kommst du bei einem Auftrag in einer Siedlung zur Verhandlung, wird so oft automatisch um eine höhere Bezahlung verhandelt. Das endet, sobald der Auftraggeber einen Versuch ablehnt (also sein Angebot nicht erhöht) oder die Verhandlungen scheitern."
 	}
 	{
 		en = "Tooltips"
@@ -318,8 +318,8 @@ local pairs = [
 		de = "Im Tooltip zusammenfassen bis"
 	}
 	{
-		en = "In the tooltip during movement preview, opponents with a predicted hit chance equal to this or less are collapsed into a single tooltip entry."
-		de = "Gegner, deren voraussichtliche Trefferchance höchstens diesen Wert erreicht, werden im Tooltip einer geplanten Bewegung zu einem einzigen Eintrag zusammengefasst."
+		en = "In the tooltip during movement preview, opponents that your character cannot attack and whose predicted chance to hit him is equal to this or less are collapsed into a single tooltip entry."
+		de = "Gegner, die dein Charakter nicht angreifen kann und deren voraussichtliche Trefferchance gegen ihn höchstens diesen Wert erreicht, werden im Tooltip einer geplanten Bewegung zu einem einzigen Eintrag zusammengefasst."
 	}
 	{
 		en = "Hit-Chance Overlay Labels"
@@ -754,10 +754,10 @@ local pairs = [
 		de = "Schlagweite"
 	}
 	{
-		// text = ::Reforged.Mod.Tooltips.parseString("Reach is a depiction of how far a character\'s attacks can reach, making melee combat easier against targets with shorter reach.\n\n[Melee skill|Concept.MeleeSkill] is increased when attacking opponents with shorter reach, and reduced against opponents with longer reach. Reach has diminishing returns, starting at " + ::Reforged.Reach.BonusPerReach + " and dropping by 1 to a minimum of 1. It only applies when attacking a target adjacent to you or up to 2 tiles away with nothing between you and the target.\n\nAfter a successful hit, the target\'s [Reach Advantage|Concept.ReachAdvantage] is lost until the attacker waits or ends their turn.\n\nShields can negate some or all of the target\'s [Reach Advantage|Concept.ReachAdvantage]. Characters who are rooted have their Reach halved. Those without a melee attack have no Reach.")
+		// text = ::Reforged.Mod.Tooltips.parseString("Reach is a depiction of how far a character\'s attacks can reach, making melee combat easier against targets with shorter reach.\n\n[Melee skill|Concept.MeleeSkill] is increased when attacking opponents with shorter reach, and reduced against opponents with longer reach. Reach has diminishing returns, starting at " + ::Reforged.Reach.BonusPerReach + " and dropping by 1 to a minimum of 1. It only applies when attacking a target adjacent to you or up to 2 tiles away with nothing between you and the target.\n\nAfter a successful hit, the target\'s [Reach Advantage|Concept.ReachAdvantage] is lost until the attacker misses, swaps an item, waits or ends their turn.\n\nShields can negate some or all of the target\'s [Reach Advantage|Concept.ReachAdvantage]. Characters who are rooted have their Reach halved. Those without a melee attack have no Reach.")
 		mode = "pattern"
-		en = "Reach is a depiction of how far a character's attacks can reach, making melee combat easier against targets with shorter reach.\n\n[Melee skill|Concept.MeleeSkill] is increased when attacking opponents with shorter reach, and reduced against opponents with longer reach. Reach has diminishing returns, starting at <n1:int> and dropping by 1 to a minimum of 1. It only applies when attacking a target adjacent to you or up to 2 tiles away with nothing between you and the target.\n\nAfter a successful hit, the target's [Reach Advantage|Concept.ReachAdvantage] is lost until the attacker waits or ends their turn.\n\nShields can negate some or all of the target's [Reach Advantage|Concept.ReachAdvantage]. Characters who are rooted have their Reach halved. Those without a melee attack have no Reach."
-		de = "Die Schlagweite gibt an, wie weit die Angriffe eines Charakters reichen. Sie macht den Nahkampf gegen Ziele mit geringerer Schlagweite leichter.\n\nBei Angriffen auf Gegner mit geringerer Schlagweite ist der Wert [Nahkampf|Concept.MeleeSkill] erhöht, gegen Gegner mit größerer Schlagweite ist er verringert. Jeder weitere Punkt Unterschied zählt dabei weniger: Der erste zählt <n1>, jeder weitere 1 weniger, aber mindestens 1. Das gilt nur bei Angriffen auf Ziele, die an dich angrenzen oder bis zu 2 Felder entfernt sind, wenn nichts zwischen euch steht.\n\nNach einem erfolgreichen Treffer verliert das Ziel seinen [Schlagweiten-Vorteil|Concept.ReachAdvantage], bis der Angreifer wartet oder seinen Zug beendet.\n\nSchilde können den [Schlagweiten-Vorteil|Concept.ReachAdvantage] des Ziels ganz oder teilweise aufheben. Wer festgehalten wird, hat nur die halbe Schlagweite. Wer keinen Nahkampfangriff hat, hat keine Schlagweite."
+		en = "Reach is a depiction of how far a character's attacks can reach, making melee combat easier against targets with shorter reach.\n\n[Melee skill|Concept.MeleeSkill] is increased when attacking opponents with shorter reach, and reduced against opponents with longer reach. Reach has diminishing returns, starting at <n1:int> and dropping by 1 to a minimum of 1. It only applies when attacking a target adjacent to you or up to 2 tiles away with nothing between you and the target.\n\nAfter a successful hit, the target's [Reach Advantage|Concept.ReachAdvantage] is lost until the attacker misses, swaps an item, waits or ends their turn.\n\nShields can negate some or all of the target's [Reach Advantage|Concept.ReachAdvantage]. Characters who are rooted have their Reach halved. Those without a melee attack have no Reach."
+		de = "Die Schlagweite gibt an, wie weit die Angriffe eines Charakters reichen. Sie macht den Nahkampf gegen Ziele mit geringerer Schlagweite leichter.\n\nBei Angriffen auf Gegner mit geringerer Schlagweite ist der Wert [Nahkampf|Concept.MeleeSkill] erhöht, gegen Gegner mit größerer Schlagweite ist er verringert. Jeder weitere Punkt Unterschied zählt dabei weniger: Der erste zählt <n1>, jeder weitere 1 weniger, aber mindestens 1. Das gilt nur bei Angriffen auf Ziele, die an dich angrenzen oder bis zu 2 Felder entfernt sind, wenn nichts zwischen euch steht.\n\nNach einem erfolgreichen Treffer verliert das Ziel seinen [Schlagweiten-Vorteil|Concept.ReachAdvantage], bis der Angreifer einen Angriff verfehlt, einen Gegenstand wechselt, wartet oder seinen Zug beendet.\n\nSchilde können den [Schlagweiten-Vorteil|Concept.ReachAdvantage] des Ziels ganz oder teilweise aufheben. Wer festgehalten wird, hat nur die halbe Schlagweite. Wer keinen Nahkampfangriff hat, hat keine Schlagweite."
 	}
 	{
 		en = "Offensive Reach Ignore"

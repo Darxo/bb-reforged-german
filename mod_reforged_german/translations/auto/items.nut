@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -18,9 +18,9 @@ local pairs = [
 	}
 	// FILE: mod_reforged/hooks/items/ammo/legendary/quiver_of_coated_arrows.nut
 	{
-		// entry.text = ::Reforged.Mod.Tooltips.parseString("Inflicts " + ::MSU.Text.colorDamage(this.m.BleedDamage / 5) + " + stacks of [$ $|Skill+bleeding_effect]")
+		// entry.text = ::Reforged.Mod.Tooltips.parseString("Inflicts " + ::MSU.Text.colorDamage(this.m.BleedDamage / 5) + " stacks of [$ $|Skill+bleeding_effect]")
 		mode = "pattern"
-		en = "Inflicts <v1:val_tag> + stacks of [$ $|Skill+bleeding_effect]"
+		en = "Inflicts <v1:val_tag> stacks of [$ $|Skill+bleeding_effect]"
 		de = "Verursacht <v1> Stapel [Blutung|Skill+bleeding_effect]"
 	}
 	// FILE: mod_reforged/hooks/items/armor/footman_armor.nut
@@ -178,6 +178,12 @@ local pairs = [
 		mode = "pattern"
 		en = "<::Reforged.Mod.Tooltips.parseString(Has a [reach|Concept.Reach] of ) + this.m.Reach>"
 		de = ""
+	}
+	{
+		// text = "Chance to hit head " + ::MSU.Text.colorNegative(this.m.ChanceToHitHead + "%")
+		mode = "pattern"
+		en = "Chance to hit head <v1:val_tag>"
+		de = "<v1> Chance auf Kopftreffer"
 	}
 	{
 		en = "The first swap every [turn|Concept.Turn] to/from this weapon costs no [Action Points|Concept.ActionPoints]"

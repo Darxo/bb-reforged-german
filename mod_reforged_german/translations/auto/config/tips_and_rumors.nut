@@ -1,5 +1,5 @@
 local rosetta = {
-	mod = {id = "mod_reforged", version = "0.10.0"}
+	mod = {id = "mod_reforged", version = "0.10.1"}
 	author = "Darxo"
 	lang = "de"
 }
@@ -30,11 +30,11 @@ local pairs = [
 		de = "surrealen"
 	}
 	{
-		en = "{I keep hearing talk | Some traveller mentioned something | Some pilgrim mentioned something} about a %legendaryLocationAdjective% {place | location} {%direction% from here | %distance% from here %terrain% }"
+		en = "{I keep hearing talk | Some traveller mentioned something | Some pilgrim mentioned something} about %legendaryLocationAdjectiveWithArticle% {place | location} {%direction% from here | %distance% from here %terrain%}."
 		de = "{Ich höre immer wieder von | Irgendein Reisender sprach von | Irgendein Pilger sprach von} einem %legendaryLocationAdjective% Ort, {%direction% von hier. | %distance% von hier, %terrain%.}"
 	}
 	{
-		en = "{An explorer | A cartographer} just recently came by, said he found {a | some} %legendaryLocationAdjective% {place | location} %distance% from here {that he | } {called | named} %location%. If only some more details slipped out of his mouth..."
+		en = "{An explorer | A cartographer} just recently came by, said he found {%legendaryLocationAdjectiveWithArticle% | some %legendaryLocationAdjective%} {place | location} %distance% from here {that he | } {called | named} %location%. If only some more details slipped out of his mouth..."
 		de = "Erst neulich kam {ein Entdecker | ein Kartograph} vorbei und hat gesagt, er hätte %distance% von hier {einen %legendaryLocationAdjective% Ort namens %location% gefunden. | einen %legendaryLocationAdjective% Ort gefunden, den er %location% nannte.} Wären ihm doch nur noch ein paar Einzelheiten rausgerutscht ..."
 	}
 	{
@@ -46,13 +46,11 @@ local pairs = [
 		de = "Es gibt da eine {alte | weit verbreitete} {Geschichte | Legende | Sage} über einen Ort namens %location%. {Manche | Manche Leute} {sagen, | behaupten,} er liegt {%distance% von hier, %terrain%. Andere meinen, eher %wrongDistance% von hier, %wrongTerrain%. | %wrongDistance% von hier, %wrongTerrain%. Andere meinen, eher %distance% von hier, %terrain%.}"
 	}
 	{
-		en = "Just {the other day | yesterday | this morning} a drunk guy {was talking | came up} to me, said he {discovered | found | stumbled upon} {a | some} {place | location} called %location% on one of his adventures. First he claimed it was {%direction%, then he corrected himself saying it was %wrongDirection% | %wrongDirection%, then he corrected himself saying it was %direction%}. In the end he {insisted | swore} on it being {%direction% | %wrongDirection%}"
+		en = "Just {the other day | yesterday | this morning} a drunk guy {was talking | came up} to me, said he {discovered | found | stumbled upon} {a | some} {place | location} called %location% on one of his adventures. First he claimed it was {%direction%, then he corrected himself saying it was %wrongDirection% | %wrongDirection%, then he corrected himself saying it was %direction%}. In the end he {insisted | swore} on it being {%direction% | %wrongDirection%}."
 		de = "{Erst neulich | Erst gestern | Erst heute Morgen} hat mich ein Betrunkener {angequatscht | angesprochen} und erzählt, er hätte auf einem seiner Abenteuer einen Ort namens %location% {entdeckt. | gefunden.} Zuerst hat er behauptet, der Ort liegt {%direction% von hier, dann hat er sich korrigiert und %wrongDirection% gesagt. | %wrongDirection% von hier, dann hat er sich korrigiert und %direction% gesagt.} Am Ende hat er {darauf beharrt, | geschworen,} dass der Ort {%direction% | %wrongDirection%} von hier liegt."
 	}
 	{
-		// "{Some | %randomname%s} kid told me {this | a} story {the other day | yesterday | this morning}. It was about {a | some} {place | location} {he calls | called} %location%. He told me it\'s supposed to be {%distance% | %wrongDistance%} to the {%direction% | %wrongDirection%} from here, {%terrain% | %wrongTerrain%}. You {know, I think that story is | believe any of this? Me neither, it\'s} a load of {horse | horse | horse | horse | unhold} shit."
-		mode = "pattern"
-		en = "{Some | %randomname%s} kid told me {this | a} story {the other day | yesterday | this morning}. It was about {a | some} {place | location} {he calls | called} %location%. He told me it's supposed to be {%distance% | %wrongDistance%} to the {%direction% | %wrongDirection%} from here, {%terrain% | %wrongTerrain%}. You {know, I think that story is | believe any of this? Me neither, it's} a load of {horse | horse | horse | horse | unhold} shit."
+		en = "{Some | %randomname%'s} kid told me {this | a} story {the other day | yesterday | this morning}. It was about {a | some} {place | location} {he calls | called} %location%. He told me it's supposed to be {%distance% | %wrongDistance%} to the {%direction% | %wrongDirection%} from here, {%terrain% | %wrongTerrain%}. You {know, I think that story is | believe any of this? Me neither, it's} a load of {horse | horse | horse | horse | unhold} shit."
 		de = "{Irgendein Bengel | Der Bengel von %randomname%} hat mir {neulich | gestern | heute Morgen} eine Geschichte über einen Ort namens %location% erzählt. Der soll {%distance% | %wrongDistance%} {%direction% | %wrongDirection%} von hier liegen, {%terrain%. | %wrongTerrain%.} {Wisst Ihr, ich glaube, das ist alles | Glaubt Ihr auch nur ein Wort davon? Ich auch nicht, das ist doch} {Pferdescheiße. | Pferdescheiße. | Pferdescheiße. | Pferdescheiße. | Unholdscheiße.}"
 	}
 	// FILE: mod_reforged/hooks/config/tip_of_the_day.nut
