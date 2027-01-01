@@ -1,8 +1,8 @@
 """Creates or updates the translation files in mod_reforged_german/translations/auto.
 
-    python tools/update_translations.py                   all files
-    python tools/update_translations.py skills/actives    only these files
-    python tools/update_translations.py --unlisted        only list source files that no entry below covers
+    python modtools/update_translations.py                   all files
+    python modtools/update_translations.py skills/actives    only these files
+    python modtools/update_translations.py --unlisted        only list source files that no entry below covers
 
 Existing translations are kept. New texts are added with an empty translation, outdated ones are removed.
 If REFORGED_VERSION is newer than the version in a file, outdated texts move to a block for older versions instead.
