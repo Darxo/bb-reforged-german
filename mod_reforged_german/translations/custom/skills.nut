@@ -7,6 +7,65 @@ local pairs = [
 		en = "Has <v1:val_tag> chance to hit, and <v2:val_tag> per tile of distance. This chance is unaffected by objects or characters in the line of fire"
 		de = "<v1> Trefferchance und <v2> pro Feld Entfernung. Hindernisse und Charaktere in der Schusslinie haben darauf keinen Einfluss"
 	}
+	// FILE: mod_reforged/hooks/skills/actives/throw_golem_skill.nut
+	// Only Ifrits have this skill, so the German can use the masculine form. "Ifrit" is the same in German, so :t?
+	{	// The code joins the line from two pieces, variant for a large Ifrit
+		mode = "pattern"
+		en = "Will reduce your size and spawn one medium and two small <monsters:str> adjacent to you"
+		de = "Verringert deine Größe und lässt angrenzend an dich einen mittleren und zwei kleine <monsters:t?> erscheinen"
+	}
+	{	// The code joins the line from two pieces, variant for a medium Ifrit
+		mode = "pattern"
+		en = "Will reduce your size and spawn one small <monster:str> adjacent to you"
+		de = "Verringert deine Größe und lässt angrenzend an dich einen kleinen <monster:t?> erscheinen"
+	}
+	{	// The code joins the line from two pieces, variant without a known character
+		mode = "pattern"
+		en = "Will reduce your size and spawn smaller <monsters:str> adjacent to you: one medium and two small if you are large, one small if you are medium"
+		de = "Verringert deine Größe und lässt angrenzend an dich kleinere <monsters:t?> erscheinen: einen mittleren und zwei kleine, wenn du groß bist, einen kleinen, wenn du mittelgroß bist"
+	}
+	// FILE: mod_reforged/hooks/skills/effects/gruesome_feast_effect.nut
+	// Only in the nested tooltip. The first value is for growing once, the second for growing twice
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> [Hitpoints|Concept.Hitpoints]"
+		de = "<v1> / <v2> [Lebenspunkte|Concept.Hitpoints]"
+	}
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> [Melee Skill|Concept.MeleeSkill]"
+		de = "<v1> / <v2> [Nahkampf|Concept.MeleeSkill]"
+	}
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> [Melee Defense|Concept.MeleeDefense]"
+		de = "<v1> / <v2> [Nahabwehr|Concept.MeleeDefense]"
+	}
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> [Ranged Defense|Concept.RangeDefense]"
+		de = "<v1> / <v2> [Fernabwehr|Concept.RangeDefense]"
+	}
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> [Resolve|Concept.Bravery]"
+		de = "<v1> / <v2> [Willenskraft|Concept.Bravery]"
+	}
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> Minimum Damage"
+		de = "<v1> / <v2> Mindestschaden"
+	}
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> Maximum Damage"
+		de = "<v1> / <v2> Maximalschaden"
+	}
+	{	// The code joins both values and the attribute
+		mode = "pattern"
+		en = "<v1:val_tag> / <v2:val_tag> [Initiative|Concept.Initiative]"
+		de = "<v1> / <v2> [Initiative|Concept.Initiative]"
+	}
 	// FILE: mod_reforged/hooks/skills/racial/flesh_golem_racial.nut
 	// The space at the start is in the English text
 	{	// Only this end of the line goes through parseString(), so it is translated alone
@@ -30,6 +89,12 @@ local pairs = [
 		mode = "pattern"
 		en = "Costs <ap:str> [Action Points|Concept.ActionPoints] and builds <fatigue:str> [Fatigue|Concept.Fatigue] compared to the movement costs of the starting tile"
 		de = "Kostet <ap> [Aktionspunkte|Concept.ActionPoints] und verursacht <fatigue> [Erschöpfung|Concept.Fatigue] im Vergleich zu den Bewegungskosten des Startfelds"
+	}
+	// FILE: scripts/skills/actives/rf_follow_up_skill.nut
+	{	// The code colors the text while the character is engaged. The extractor only finds the text without color
+		mode = "pattern"
+		en = "<open:tag>Cannot be used while [engaged|Concept.ZoneOfControl] in melee<close:tag>"
+		de = "<open>Nicht einsetzbar, wenn der Charakter in einen Nahkampf [verwickelt|Concept.ZoneOfControl] ist<close>"
 	}
 	// FILE: scripts/skills/actives/rf_passing_step_skill.nut
 	// The two spaces are in the English text
@@ -94,6 +159,24 @@ local pairs = [
 		en = "Sling a pot filled with substances that upon impact will quickly create a dense cloud."
 		de = "Schleudere eine Bombe, deren Inhalt beim Aufprall schnell eine dichte Rauchwolke erzeugt."
 	}
+	{	// Reforged replaces "throw" with "sling" in the name of its own skill
+		en = "Sling Gravedust Pot"
+		de = "Grabstaubbombe schleudern"
+	}
+	{	// Reforged replaces "throw" with "sling" in the description of its own skill
+		en = "Sling a fragile pot filled with nefarious dust towards a target, where it will shatter and release its contents. The dust will affect any target who inhales it - friend and foe alike."
+		de = "Schleudere eine zerbrechliche Bombe voll unheilvollem Staub auf ein Ziel, wo sie zerspringt und ihren Inhalt freisetzt. Der Staub wirkt auf jeden, der ihn einatmet, Freund wie Feind."
+	}
+	{	// The update script doesn't read inherit_helper.nut
+		mode = "pattern"
+		en = "Has a range of <v1:val_tag> tiles on even ground, more if slinging downhill"
+		de = "Reichweite: <v1> Felder auf ebenem Boden, bergab mehr"
+	}
+	{	// The update script doesn't read inherit_helper.nut. Other skills write "Cannot"
+		mode = "pattern"
+		en = "<open:tag>Can not be used because this character is [engaged in melee|Concept.ZoneOfControl]<close:tag>"
+		de = "<open>Nicht einsetzbar, weil dieser Charakter [in einen Nahkampf verwickelt|Concept.ZoneOfControl] ist<close>"
+	}
 	// FILE: scripts/skills/actives/rf_wail_skill.nut
 	// getName() is already German
 	{	// Same code as in rf_ancestral_summons_skill.nut, so the extractor only lists it there
@@ -104,12 +187,12 @@ local pairs = [
 	// FILE: scripts/skills/effects/rf_between_the_eyes_effect.nut
 	{	// The code joins the chance separately, variant without a known character
 		mode = "pattern"
-		en = "The next melee attack has a chance equal to <v1:val_tag> of [Melee Skill|Concept.MeleeSkill] to hit the head and deals <v2:val_tag> <more:word> damage on a such a hit"
+		en = "The next melee attack has a chance equal to <v1:val_tag> of [Melee Skill|Concept.MeleeSkill] to hit the head and deals <v2:val_tag> <more:word> damage on such a hit"
 		de = "Der nächste Nahkampfangriff trifft den Kopf mit einer Chance, die <v1> des Werts [Nahkampf|Concept.MeleeSkill] entspricht, und verursacht dabei <v2> <more:t> Schaden"
 	}
 	{	// The code joins the chance separately, variant for a known character
 		mode = "pattern"
-		en = "The next melee attack has a <v1:val_tag> chance to hit the head and deals <v2:val_tag> <more:word> damage on a such a hit"
+		en = "The next melee attack has a <v1:val_tag> chance to hit the head and deals <v2:val_tag> <more:word> damage on such a hit"
 		de = "<v1> Chance, mit dem nächsten Nahkampfangriff den Kopf zu treffen. Ein solcher Treffer verursacht <v2> <more:t> Schaden"
 	}
 	// FILE: scripts/skills/effects/rf_unnerving_presence_effect.nut
@@ -232,20 +315,19 @@ local pairs = [
 		n2 = "Die nächsten <n> Angriffe in deinem [Zug|Concept.Turn] geben dir je <v1> [Aktionspunkte|Concept.ActionPoints] zurück, wenn sie einen Gegner verstümmeln"
 	}
 	// FILE: scripts/skills/perks/perk_rf_survival_instinct.nut
-	// Without a space in the English text
 	{	// getName() appends the stacks, variant with hits and misses
 		mode = "pattern"
-		en = "Survival Instinct(x<n1:int> hits, x<n2:int> misses)"
+		en = "Survival Instinct (x<n1:int> hits, x<n2:int> misses)"
 		de = "Überlebenswille (x<n1> getroffen, x<n2> verfehlt)"
 	}
 	{	// getName() appends the stacks, variant with hits
 		mode = "pattern"
-		en = "Survival Instinct(x<n1:int> hits)"
+		en = "Survival Instinct (x<n1:int> hits)"
 		de = "Überlebenswille (x<n1> getroffen)"
 	}
 	{	// getName() appends the stacks, variant with misses
 		mode = "pattern"
-		en = "Survival Instinct(x<n1:int> misses)"
+		en = "Survival Instinct (x<n1:int> misses)"
 		de = "Überlebenswille (x<n1> verfehlt)"
 	}
 	// FILE: scripts/skills/perks/perk_rf_swift_stabs.nut
