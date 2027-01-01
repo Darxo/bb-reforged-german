@@ -1,10 +1,10 @@
 ::ReforgedGerman <- {
 	ID = "mod_reforged_german",
 	Name = "Reforged Deutsch",
-	Version = "0.1.0",
+	Version = "1.0.0",
 	GitHubURL = "https://github.com/Darxo/bb-reforged-german",
 	Rosetta = {		// Passed to ::Rosetta.add() by every translation file
-		mod = {id = "mod_reforged", version = "0.10.0"},
+		mod = {id = "mod_reforged", version = "0.10.1"},
 		author = "Darxo",
 		lang = "de",
 	},
@@ -16,7 +16,7 @@
 	"mod_nested_tooltips >= 0.5.7",
 	"mod_rosetta >= 0.6.0",
 	"mod_vanilla_german >= 1.1.0",	// Registers German in Rosetta and activates it. We also use its functions for interface texts
-	"mod_reforged >= 0.10.0",
+	"mod_reforged >= 0.10.1",
 ]);
 
 local loadOrder = [

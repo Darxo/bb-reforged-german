@@ -5,7 +5,7 @@
     python modtools/update_translations.py --unlisted        only list source files that no entry below covers
 
 Existing translations are kept. New texts are added with an empty translation, outdated ones are removed.
-If REFORGED_VERSION is newer than the version in a file, outdated texts move to a block for older versions instead.
+We only support the newest version of Reforged, so the German of outdated texts is only found in the git history.
 Commit before running this, so that git shows what has changed.
 
 Rosetta's extractor drops "id" pairs and free comments, so they belong into translations/custom.
